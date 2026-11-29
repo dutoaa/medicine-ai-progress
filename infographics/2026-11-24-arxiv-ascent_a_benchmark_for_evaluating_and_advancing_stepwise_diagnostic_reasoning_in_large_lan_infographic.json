@@ -1,17 +1,17 @@
 {
-  "key_insight": "ASCENT reveals a gap between answering complete medical questions and updating diagnostic impressions as information arrives, while targeted fine-tuning improves stepwise performance.",
-  "clinical_relevance": "The benchmark evaluates reasoning closer to sequential clinical workflows, but its results do not establish safety or effectiveness in patient care.",
+  "key_insight": "ASCENT reveals a gap between strong medical question-answering performance and stepwise diagnostic reasoning, while targeted fine-tuning improves F1 primarily through precision gains.",
+  "clinical_relevance": "The benchmark evaluates how models revise diagnostic impressions as information accumulates, a workflow closer to clinical practice than fully informed question answering.",
   "method": [
-    "Build 3,078 clinician-annotated stepwise problems from MedQA-USMLE.",
-    "Organize each vignette into EMR-aligned findings, impressions, and supporting rationales.",
-    "Evaluate LLMs, fine-tune Qwen2.5-7B and 32B, and test robustness and error propagation."
+    "Decompose MedQA-USMLE vignettes into clinician-annotated Findings, Impression, and supporting Rationale steps.",
+    "Evaluate intermediate reasoning under incomplete information and fine-tune Qwen2.5-7B and 32B.",
+    "Test robustness with counterfactual perturbations, format-versus-content controls, judge agreement, and rollout analyses."
   ],
-  "evidence_signal": "ASCENT fine-tuning improved F1 over pre-trained and HuatuoGPT-o1 CoT-trained baselines, primarily through precision gains; the abstract does not report effect sizes.",
-  "watch_item": "Errors can propagate across sequential predictions, and evaluation on exam-derived vignettes does not establish real-world clinical reliability.",
+  "evidence_signal": "Across 3,078 stepwise problems, ASCENT fine-tuning improved F1 over pretrained and HuatuoGPT-o1 CoT-trained baselines, though strong reasoning models still showed substantial headroom.",
+  "watch_item": "Errors can propagate across sequential predictions, and results from exam-derived vignettes do not establish safety or effectiveness in clinical deployment.",
   "hashtags": [
     "#ClinicalNLP",
-    "#MedicalAI",
     "#DiagnosticReasoning",
+    "#MedicalAI",
     "#LLMEvaluation",
     "#ASCENT"
   ],
@@ -21,6 +21,6 @@
   "paper_title": "ASCENT: A Benchmark for Evaluating and Advancing Stepwise Diagnostic Reasoning in Large Language Models on Common Clinical Scenarios",
   "paper_date": "2026-11-24",
   "paper_category": "Clinical NLP",
-  "generated_at": "2026-11-28T15:54:02",
+  "generated_at": "2026-11-29T15:56:55",
   "generator": "openai"
 }
