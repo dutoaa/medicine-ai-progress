@@ -1,17 +1,49 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-11-29
+Generated: 2026-11-30
 Public site: https://dutoaa.github.io/medicine-ai-progress/
 
-## 1. Continually pretrained open-weight language models can outperform traditional machine learning in EHR-based clinical prediction
+## 1. How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?
 
-- Date: 2026-11-23
+- Date: 2026-11-26
 - Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.20.26368580v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.20.26368580v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-23-medrxiv-continually_pretrained_open_weight_language_models_can_outperform_traditional_machine_lear_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2611.36621v1
+- PDF: https://arxiv.org/pdf/2611.36621v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-26-arxiv-how_well_do_clinical_foundation_models_leverage_structured_health_data_and_waveforms_infographic.json
 
-## 2. InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories
+## 2. Deep Prototype Learning: A Unified Taxonomy and Survey in Medical Imaging
+
+- Date: 2026-11-27
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2611.37458v1
+- PDF: https://arxiv.org/pdf/2611.37458v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-arxiv-deep_prototype_learning_a_unified_taxonomy_and_survey_in_medical_imaging_infographic.json
+
+## 3. Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models
+
+- Date: 2026-11-27
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2611.37057v1
+- PDF: https://arxiv.org/pdf/2611.37057v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-arxiv-pub2fedie_public_biomedical_adapter_preparation_for_efficient_federated_clinical_informati_infographic.json
+
+## 4. The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding
+
+- Date: 2026-11-26
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2611.36648v1
+- PDF: https://arxiv.org/pdf/2611.36648v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-26-arxiv-the_label_is_not_the_disease_recognition_delay_in_diagnosis_codes_and_its_cost_to_ehr_case_infographic.json
+
+## 5. An agentic system for automated evidence-grounded echocardiography interpretation
+
+- Date: 2026-11-25
+- Category: Diagnostics
+- Source: arXiv - https://arxiv.org/abs/2611.35311v1
+- PDF: https://arxiv.org/pdf/2611.35311v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-an_agentic_system_for_automated_evidence_grounded_echocardiography_interpretation_infographic.json
+
+## 6. InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories
 
 - Date: 2026-11-25
 - Category: Clinical NLP
@@ -19,15 +51,23 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.33788v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-intergenehr_an_interactive_framework_for_natural_language_conditioned_generation_of_longit_infographic.json
 
-## 3. PortalEvent: An Event-Based Ontology for Patient-Initiated Portal Communication
+## 7. Intern-Med: Step-Level Credit Assignment for Medical Reasoning
 
-- Date: 2026-11-23
+- Date: 2026-11-27
 - Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.06.01.26354623v4
-- PDF: https://www.medrxiv.org/content/10.64898/2026.06.01.26354623v4.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-23-medrxiv-portalevent_an_event_based_ontology_for_patient_initiated_portal_communication_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2611.37274v1
+- PDF: https://arxiv.org/pdf/2611.37274v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-arxiv-intern_med_step_level_credit_assignment_for_medical_reasoning_infographic.json
 
-## 4. JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan
+## 8. RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?
+
+- Date: 2026-11-26
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2611.36109v1
+- PDF: https://arxiv.org/pdf/2611.36109v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-26-arxiv-radcontour_can_frozen_multimodal_llms_segment_3d_medical_images_infographic.json
+
+## 9. JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan
 
 - Date: 2026-11-25
 - Category: Clinical NLP
@@ -35,7 +75,7 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.34024v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-jhealthbench_l_clinician_reviewed_localization_of_healthbench_for_rubric_based_medical_llm_infographic.json
 
-## 5. TAT-Det: A Dataset for Testicular Appendage Torsion Detection and Segmentation in Ultrasound Images
+## 10. TAT-Det: A Dataset for Testicular Appendage Torsion Detection and Segmentation in Ultrasound Images
 
 - Date: 2026-11-25
 - Category: Medical Imaging
@@ -43,15 +83,47 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.33940v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-tat_det_a_dataset_for_testicular_appendage_torsion_detection_and_segmentation_in_ultrasoun_infographic.json
 
-## 6. Beyond billing codes: a proof-of-concept study of large language models for pregnancy episode reconstruction from clinical notes
+## 11. Learning Patient Representations from Partial Observations through Reconstruction and Latent Prediction
 
-- Date: 2026-11-23
-- Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.19.26368521v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.19.26368521v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-23-medrxiv-beyond_billing_codes_a_proof_of_concept_study_of_large_language_models_for_pregnancy_episo_infographic.json
+- Date: 2026-11-27
+- Category: Health Systems
+- Source: arXiv - https://arxiv.org/abs/2611.37749v1
+- PDF: https://arxiv.org/pdf/2611.37749v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-arxiv-learning_patient_representations_from_partial_observations_through_reconstruction_and_late_infographic.json
 
-## 7. LLM-generated patient-friendly discharge letters for newly diagnosed rheumatic and musculoskeletal diseases: a prospective feasibility study
+## 12. PHANTESA: Projection Harmonizes Anatomical Non-paired Trajectories, Enforcing Subject-specific Alignment for Synthesizing Missing Scans from Brain MRI
+
+- Date: 2026-11-27
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2611.37448v1
+- PDF: https://arxiv.org/pdf/2611.37448v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-arxiv-phantesa_projection_harmonizes_anatomical_non_paired_trajectories_enforcing_subject_specif_infographic.json
+
+## 13. MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces
+
+- Date: 2026-11-27
+- Category: Health Systems
+- Source: arXiv - https://arxiv.org/abs/2611.37309v1
+- PDF: https://arxiv.org/pdf/2611.37309v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-arxiv-merlin_ddx_learning_clinical_diagnostic_reasoning_from_reference_filtered_traces_infographic.json
+
+## 14. Fake-X-RayVerse: Detecting Subtle Anomalies and Fine-Grained Deepfakes in Medical Radiographs
+
+- Date: 2026-11-27
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2611.37000v1
+- PDF: https://arxiv.org/pdf/2611.37000v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-arxiv-fake_x_rayverse_detecting_subtle_anomalies_and_fine_grained_deepfakes_in_medical_radiograp_infographic.json
+
+## 15. Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&E with IHC, Transcriptomics, and Proteomics
+
+- Date: 2026-11-27
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2611.37768v1
+- PDF: https://arxiv.org/pdf/2611.37768v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-arxiv-staged_contrastive_pretraining_of_heterogeneous_pathology_cohorts_aligning_h_e_with_ihc_tr_infographic.json
+
+## 16. LLM-generated patient-friendly discharge letters for newly diagnosed rheumatic and musculoskeletal diseases: a prospective feasibility study
 
 - Date: 2026-11-24
 - Category: Clinical NLP
@@ -59,106 +131,34 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://www.medrxiv.org/content/10.64898/2026.11.23.26368739v1.full.pdf
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-24-medrxiv-llm_generated_patient_friendly_discharge_letters_for_newly_diagnosed_rheumatic_and_musculo_infographic.json
 
-## 8. Mitigating Hallucinations in Medical Question Answering on ESC Cardiology Guidelines: Evaluation and Retrieval Optimization
+## 17. VESTIGE: What De-identification Leaves Behind in Multilingual Healthcare Communication
+
+- Date: 2026-11-27
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2611.37235v1
+- PDF: https://arxiv.org/pdf/2611.37235v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-arxiv-vestige_what_de_identification_leaves_behind_in_multilingual_healthcare_communication_infographic.json
+
+## 18. Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics
+
+- Date: 2026-11-27
+- Category: Diagnostics
+- Source: arXiv - https://arxiv.org/abs/2611.36759v1
+- PDF: https://arxiv.org/pdf/2611.36759v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-arxiv-benchmarking_eeg_foundation_models_for_decoding_alzheimer_s_disease_relevant_neural_dynami_infographic.json
+
+## 19. Error Propagation in AI Medical Note Transcription: A Controlled Perturbation Study
+
+- Date: 2026-11-26
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2611.36616v1
+- PDF: https://arxiv.org/pdf/2611.36616v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-26-arxiv-error_propagation_in_ai_medical_note_transcription_a_controlled_perturbation_study_infographic.json
+
+## 20. Mitigating Hallucinations in Medical Question Answering on ESC Cardiology Guidelines: Evaluation and Retrieval Optimization
 
 - Date: 2026-11-25
 - Category: Clinical NLP
 - Source: arXiv - https://arxiv.org/abs/2611.34427v1
 - PDF: https://arxiv.org/pdf/2611.34427v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-mitigating_hallucinations_in_medical_question_answering_on_esc_cardiology_guidelines_evalu_infographic.json
-
-## 9. EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages
-
-- Date: 2026-11-25
-- Category: Health Systems
-- Source: arXiv - https://arxiv.org/abs/2611.34539v1
-- PDF: https://arxiv.org/pdf/2611.34539v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-eppc_care_staged_hierarchical_annotation_of_communication_behaviors_in_secure_patient_prov_infographic.json
-
-## 10. Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study
-
-- Date: 2026-11-24
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2611.33012v1
-- PDF: https://arxiv.org/pdf/2611.33012v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-24-arxiv-can_llm_judges_catch_unsafe_clinical_actions_a_fault_injection_study_infographic.json
-
-## 11. Laya-IsoToken: Day-One Clinical Codebook Switching via Closed-Form Operator Compilation
-
-- Date: 2026-11-23
-- Category: Health Systems
-- Source: arXiv - https://arxiv.org/abs/2611.30196v1
-- PDF: https://arxiv.org/pdf/2611.30196v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-23-arxiv-laya_isotoken_day_one_clinical_codebook_switching_via_closed_form_operator_compilation_infographic.json
-
-## 12. Adapting Echocardiographic Foundation Models for Detecting Pulmonary Embolism-Related Right-Heart Strain
-
-- Date: 2026-11-23
-- Category: Health Systems
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.20.26368600v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.20.26368600v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-23-medrxiv-adapting_echocardiographic_foundation_models_for_detecting_pulmonary_embolism_related_righ_infographic.json
-
-## 13. ASCENT: A Benchmark for Evaluating and Advancing Stepwise Diagnostic Reasoning in Large Language Models on Common Clinical Scenarios
-
-- Date: 2026-11-24
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2611.32734v1
-- PDF: https://arxiv.org/pdf/2611.32734v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-24-arxiv-ascent_a_benchmark_for_evaluating_and_advancing_stepwise_diagnostic_reasoning_in_large_lan_infographic.json
-
-## 14. A dataset of clinically similar image pairs from citation-linked case reports for medical image retrieval
-
-- Date: 2026-11-23
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2611.31465v1
-- PDF: https://arxiv.org/pdf/2611.31465v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-23-arxiv-a_dataset_of_clinically_similar_image_pairs_from_citation_linked_case_reports_for_medical_infographic.json
-
-## 15. Privileged On-Policy Distillation for Calibrated Alzheimer's Diagnosis With Missing Modalities
-
-- Date: 2026-11-25
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2611.34721v1
-- PDF: https://arxiv.org/pdf/2611.34721v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-privileged_on_policy_distillation_for_calibrated_alzheimer_s_diagnosis_with_missing_modali_infographic.json
-
-## 16. Sage-Med: Scaling Medical Multimodal Intelligence
-
-- Date: 2026-11-25
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2611.34575v1
-- PDF: https://arxiv.org/pdf/2611.34575v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-sage_med_scaling_medical_multimodal_intelligence_infographic.json
-
-## 17. BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents
-
-- Date: 2026-11-25
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2611.33935v1
-- PDF: https://arxiv.org/pdf/2611.33935v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-bayespath_reliability_aware_bayesian_reasoning_for_whole_slide_pathology_agents_infographic.json
-
-## 18. Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle
-
-- Date: 2026-11-25
-- Category: Drug Discovery
-- Source: arXiv - https://arxiv.org/abs/2611.34247v1
-- PDF: https://arxiv.org/pdf/2611.34247v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-did_the_model_forecast_it_or_already_know_it_evaluating_large_language_models_for_novel_dr_infographic.json
-
-## 19. EATS: Scaling Tool-Use Experience for Medical Reasoning Agents
-
-- Date: 2026-11-25
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2611.33897v1
-- PDF: https://arxiv.org/pdf/2611.33897v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-25-arxiv-eats_scaling_tool_use_experience_for_medical_reasoning_agents_infographic.json
-
-## 20. MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows
-
-- Date: 2026-11-23
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2611.30983v1
-- PDF: https://arxiv.org/pdf/2611.30983v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-23-arxiv-meduigym_evaluating_and_training_gui_agents_for_clinical_workflows_infographic.json
