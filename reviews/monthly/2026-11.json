@@ -1,0 +1,76 @@
+{
+  "repo_title": "AI Medicine",
+  "period": "month",
+  "label": "2026-11",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 283,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026-11",
+    "executive_summary": "The supplied November 2026 papers suggest that AI medicine is moving beyond static question answering toward longitudinal patient modeling, interactive clinical reasoning, and workflow-level evaluation. Adapted EHR foundation models reported predictive gains over established baselines, while generative event models explored forecasting and health-system simulation. Imaging research expanded examination-level interpretation, multimodal learning, and reusable datasets. A parallel emphasis on evidence-traceable benchmarks, fault injection, privacy audits, and appropriate withholding exposed the gap between apparent task success and clinical reliability. These developments support a shift toward clinically grounded evaluation, but not a conclusion of deployment readiness: much of the evidence is retrospective, institution-specific, or benchmark-based. Many supplied abstracts are truncated, so this review distinguishes reported findings from proposed capabilities and does not infer missing results.",
+    "major_themes": [
+      "Longitudinal EHR foundation models: Continued pretraining, clinical vocabulary adaptation, and generative event modeling are becoming central approaches to prediction.",
+      "Clinical reasoning as a process: New benchmarks evaluate information gathering, intermediate judgments, and consistency across care pathways rather than final answers alone.",
+      "Agentic workflow automation: Systems target pharmacovigilance, rare-disease screening, laboratory surveillance, and prior authorization, with increasing attention to operational safeguards.",
+      "Multimodal clinical representation: Research combines imaging, reports, structured records, waveforms, and pathology while addressing scarce or incomplete pairing.",
+      "Evidence-grounded safety evaluation: Traceable criteria, controlled error injection, and human-reviewed verification challenge reliance on automated judges and aggregate scores.",
+      "Reusable data and evaluation infrastructure: Structured note extraction, curated tabular datasets, imaging resources, and reproducible benchmarking platforms reduce duplicated development effort.",
+      "Localization and patient-state fidelity: Bangla referral prediction, Japanese consultation evaluation, and longitudinal graph memory emphasize language, care context, and temporal correctness."
+    ],
+    "notable_papers": [
+      {
+        "title": "Continually pretrained open-weight language models can outperform traditional machine learning in EHR-based clinical prediction",
+        "why_it_matters": "VEX-EHR reported AUROCs of 0.917 for next-24-hour discharge, 0.715 for 30-day readmission, and 0.847 for ICU acute kidney injury, exceeding gradient-boosted trees and CEHR-BERT on the reported tasks. Continued pretraining added 0.031–0.053 AUROC, providing concrete evidence for local adaptation, although the study used one academic center."
+      },
+      {
+        "title": "Toward a digital twin of the ICU patient: Forecasting and treatment response in a generative event model",
+        "why_it_matters": "TWICE derived predictions from simulated futures and reported mean AUROC of 0.836 across 19 outcomes, compared with 0.834 for the best of 144 supervised configurations. This supports generative forecasting as a competitive prediction strategy; the supplied excerpt does not establish valid causal treatment-response simulation."
+      },
+      {
+        "title": "An evidence-traceable benchmark of clinical reasoning in large language models",
+        "why_it_matters": "Med Evidence Bench links medical scoring criteria to versioned source passages. Evidence Trace Scores were substantially lower for clinical scenarios than guideline knowledge, and real-world recommendation scores lagged information identification, exposing limitations concealed by knowledge-focused evaluation."
+      },
+      {
+        "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
+        "why_it_matters": "Using 416 faulty trajectories across eight error categories, this study directly tests whether automated judges recognize dangerous actions. The reported benefit of access to clinical evidence shows why final-answer-only evaluation can miss consequential errors."
+      },
+      {
+        "title": "Hard to Halt: Automation Bias in Agent-Driven Sequencing Prior Authorization Workflows",
+        "why_it_matters": "A sandbox with 836 synthetic patient profiles evaluates appropriate withholding alongside completion and form accuracy. Reported completion rates varied substantially across agents, but the truncated results do not establish withholding performance; its key contribution is treating noncompletion as potentially correct behavior."
+      },
+      {
+        "title": "A frontier machine intelligence for human neuroimaging",
+        "why_it_matters": "Neuro-VL was trained on nearly one million routine-care neuroimaging studies and evaluated on internal and international datasets. Its focus on complete examinations and conversational interpretation extends beyond narrow image classification, though detailed comparative results are unavailable in the excerpt."
+      },
+      {
+        "title": "TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning",
+        "why_it_matters": "The benchmark standardizes evaluation across 94 public datasets and 23 models spanning clinical records and multiple biological domains. It reports the strongest family-level predictive performance for foundation models, while enabling more systematic comparisons than isolated dataset studies."
+      },
+      {
+        "title": "Automating postmarketing pharmacovigilance with large language model agents",
+        "why_it_matters": "MedCheckpoint combines source-traceable knowledge, locked study-design parameters, deterministic statistical tools, and abort rules. This architecture makes methodological constraints explicit rather than allowing agents unrestricted analytical discretion; effectiveness results are not available in the supplied excerpt."
+      }
+    ],
+    "field_progress": [
+      "Reported EHR prediction gains increasingly come from domain adaptation and longitudinal representation, rather than prompting general-purpose models alone.",
+      "Evaluation is becoming more clinically discriminating: inquiry, intermediate reasoning, evidence matching, safe withholding, and episode-level consistency receive explicit attention.",
+      "Generative patient models are connecting clinical forecasting with operational simulation, although prediction accuracy remains distinct from causal validity.",
+      "Shared datasets and standardized infrastructure are broadening reproducible research across notes, tabular biomedicine, ultrasound, pathology, and image retrieval.",
+      "Safety research is extending beyond hallucination rates to action-level errors, verifier limitations, temporal memory failures, and patient-specific memorization."
+    ],
+    "open_questions": [
+      "Do locally adapted EHR foundation models retain their advantages across institutions, changing coding practices, demographic groups, and prospective clinical use?",
+      "Can generative patient models estimate treatment effects under confounding and policy changes, rather than merely reproduce observed care trajectories?",
+      "Which combinations of deterministic checks, evidence-aware judges, clinician review, and abstention reliably prevent harmful agent actions without excessive workflow burden?",
+      "When do additional modalities provide clinically meaningful incremental information, and how robust are those gains to missing data and acquisition differences?",
+      "How should synthetic-data and memory systems be evaluated jointly for utility, temporal fidelity, privacy leakage, and downstream patient safety?",
+      "Can evidence-traceable, localized, and interactive benchmarks predict real clinical benefit better than conventional aggregate accuracy?"
+    ],
+    "outlook": "The next decisive step is prospective, multisite evaluation that connects model performance to patient outcomes, clinician workload, and operational safety. Longitudinal models and constrained agents appear promising, but stronger prediction and successful task execution should not be mistaken for valid treatment recommendations or safe autonomy. Priorities include external validation, subgroup and calibration analyses, reproducible evaluation records, reliable abstention, and safeguards grounded in auditable clinical evidence. The supplied papers collectively point toward more realistic clinical systems and more demanding tests of whether those systems deserve trust.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026-11.md",
+  "generated_at": "2026-12-02T19:59:50"
+}
