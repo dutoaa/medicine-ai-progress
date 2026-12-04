@@ -1,164 +1,164 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-12-02
+Generated: 2026-12-04
 Public site: https://dutoaa.github.io/medicine-ai-progress/
 
-## 1. Automating postmarketing pharmacovigilance with large language model agents
+## 1. Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem
 
-- Date: 2026-11-28
+- Date: 2026-12-01
+- Category: Biomedical AI
+- Source: arXiv - https://arxiv.org/abs/2612.02356v1
+- PDF: https://arxiv.org/pdf/2612.02356v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-01-arxiv-sage_med_harness_scaling_medical_agents_with_a_co_evolving_component_ecosystem_infographic.json
+
+## 2. MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs
+
+- Date: 2026-12-03
 - Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.10.26367711v2
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.10.26367711v2.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-28-medrxiv-automating_postmarketing_pharmacovigilance_with_large_language_model_agents_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.06157v1
+- PDF: https://arxiv.org/pdf/2612.06157v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-medlean_a_modest_step_toward_reviving_formal_medical_verification_as_a_safety_world_model_infographic.json
 
-## 2. Estimating the prevalence of undiagnosed Long COVID using health insurance claims data
+## 3. AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training
 
-- Date: 2026-11-26
+- Date: 2026-12-01
 - Category: Health Systems
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.24.26368867v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.24.26368867v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-26-medrxiv-estimating_the_prevalence_of_undiagnosed_long_covid_using_health_insurance_claims_data_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.02354v1
+- PDF: https://arxiv.org/pdf/2612.02354v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-01-arxiv-autocon_a_multi_agent_system_for_autonomous_clinical_model_post_training_infographic.json
 
-## 3. Development and evaluation of machine learning models for classifying heart failure using clinical and demographic data in Sidama, Ethiopia
+## 4. MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine
 
-- Date: 2026-11-29
+- Date: 2026-12-03
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.05872v1
+- PDF: https://arxiv.org/pdf/2612.05872v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-meddm_bench_multimodal_evaluation_of_decision_models_in_medicine_infographic.json
+
+## 5. Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology
+
+- Date: 2026-12-03
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.05651v1
+- PDF: https://arxiv.org/pdf/2612.05651v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-biomedical_self_supervised_learning_using_sequential_and_action_conditioned_prediction_a_p_infographic.json
+
+## 6. Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models
+
+- Date: 2026-12-03
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.05130v1
+- PDF: https://arxiv.org/pdf/2612.05130v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-normative_anatomical_modelling_for_fair_glaucoma_diagnosis_in_vision_language_models_infographic.json
+
+## 7. HealthOpsBench: Administrative Work in Outpatient Neurology
+
+- Date: 2026-12-03
+- Category: Health Systems
+- Source: arXiv - https://arxiv.org/abs/2612.06078v1
+- PDF: https://arxiv.org/pdf/2612.06078v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-healthopsbench_administrative_work_in_outpatient_neurology_infographic.json
+
+## 8. PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium
+
+- Date: 2026-12-03
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.05509v1
+- PDF: https://arxiv.org/pdf/2612.05509v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-pharmkgpt_a_kg_enhanced_rag_framework_for_reliable_biomedical_question_answering_in_alzhei_infographic.json
+
+## 9. PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation
+
+- Date: 2026-12-03
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.04775v1
+- PDF: https://arxiv.org/pdf/2612.04775v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-psycogsim_creating_and_evaluating_psychiatry_interview_transcript_generation_using_cogniti_infographic.json
+
+## 10. Foundation Model-Enhanced Reliability-Aware Hierarchical Multiple Instance Learning for Lung Ultrasound Diagnosis
+
+- Date: 2026-12-03
 - Category: Diagnostics
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.26.26369031v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.26.26369031v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-29-medrxiv-development_and_evaluation_of_machine_learning_models_for_classifying_heart_failure_using_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.06082v1
+- PDF: https://arxiv.org/pdf/2612.06082v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-foundation_model_enhanced_reliability_aware_hierarchical_multiple_instance_learning_for_lu_infographic.json
 
-## 4. Causal Emergence of Macroscopic Stochastic Dynamics from a Multi-modal Foundation Model of Human Sleep
+## 11. KQT-Med: Medical Question Answering via Knowledge Quantum Transformers
 
-- Date: 2026-11-27
-- Category: Medical Imaging
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.25.26368940v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.25.26368940v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-medrxiv-causal_emergence_of_macroscopic_stochastic_dynamics_from_a_multi_modal_foundation_model_of_infographic.json
-
-## 5. Scalable frameworks for local evaluation of AI-enabled imaging devices using PACS-integrated large language models
-
-- Date: 2026-11-26
-- Category: Medical Imaging
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.25.26368956v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.25.26368956v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-26-medrxiv-scalable_frameworks_for_local_evaluation_of_ai_enabled_imaging_devices_using_pacs_integrat_infographic.json
-
-## 6. Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies in Advanced Solid Tumors: A Multicohort Target Trial Emulation
-
-- Date: 2026-11-29
-- Category: Medical Imaging
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.20.26368610v3
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.20.26368610v3.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-29-medrxiv-baseline_prognosis_and_treatment_benefit_from_first_line_immunotherapy_strategies_in_advan_infographic.json
-
-## 7. LifeLine.ai: A SigLIP-MedGemma Multimodal Framework with KTO Alignment for Open-Vocabulary 12-Lead ECG Report Generation
-
-- Date: 2026-11-26
+- Date: 2026-12-01
 - Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.25.26368934v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.25.26368934v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-26-medrxiv-lifeline_ai_a_siglip_medgemma_multimodal_framework_with_kto_alignment_for_open_vocabulary_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.01114v1
+- PDF: https://arxiv.org/pdf/2612.01114v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-01-arxiv-kqt_med_medical_question_answering_via_knowledge_quantum_transformers_infographic.json
 
-## 8. Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature
+## 12. HealthRouter: Routing Each Image to the Right Collection of Expert Models
 
-- Date: 2026-11-27
-- Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.02.18.26346543v2
-- PDF: https://www.medrxiv.org/content/10.64898/2026.02.18.26346543v2.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-medrxiv-performance_characteristics_of_reasoning_large_language_models_for_evidence_extraction_fro_infographic.json
-
-## 9. SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits of manual counting
-
-- Date: 2026-11-29
+- Date: 2026-12-02
 - Category: Medical Imaging
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.26.26369019v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.26.26369019v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-29-medrxiv-sputnet_expert_level_deep_learning_differential_cell_counts_across_whole_respiratory_cytos_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.03678v1
+- PDF: https://arxiv.org/pdf/2612.03678v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-02-arxiv-healthrouter_routing_each_image_to_the_right_collection_of_expert_models_infographic.json
 
-## 10. Defining diseases from the bottom up with agnostic latent phenotype identification
+## 13. A Generalist World Model of Human Anatomy from Sparse Medical Observations
 
-- Date: 2026-11-29
-- Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.26.26369028v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.26.26369028v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-29-medrxiv-defining_diseases_from_the_bottom_up_with_agnostic_latent_phenotype_identification_infographic.json
-
-## 11. Event-Proximity Organ Clocks in Humans Link Multi-organ Biology to Disease and Mortality
-
-- Date: 2026-11-29
+- Date: 2026-12-03
 - Category: Medical Imaging
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.25.26369010v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.25.26369010v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-29-medrxiv-event_proximity_organ_clocks_in_humans_link_multi_organ_biology_to_disease_and_mortality_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.04833v1
+- PDF: https://arxiv.org/pdf/2612.04833v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-a_generalist_world_model_of_human_anatomy_from_sparse_medical_observations_infographic.json
 
-## 12. Building AI Governance for a Moving Target: A Two-Year Academic Health System Experience
+## 14. Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support
 
-- Date: 2026-11-29
-- Category: Health Systems
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.26.26369100v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.26.26369100v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-29-medrxiv-building_ai_governance_for_a_moving_target_a_two_year_academic_health_system_experience_infographic.json
-
-## 13. Final Days with Advanced Heart Failure: Facility Variation in Home Time and Hospice Enrollment
-
-- Date: 2026-11-27
-- Category: Health Systems
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.24.26368915v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.24.26368915v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-medrxiv-final_days_with_advanced_heart_failure_facility_variation_in_home_time_and_hospice_enrollm_infographic.json
-
-## 14. Figuring out the crisis contact cycle: accumulating phenomena and investigating LLM functions to identify threats and opportunities to help people who remain in the background of a crisis conversation
-
-- Date: 2026-11-27
-- Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.24.26368909v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.24.26368909v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-medrxiv-figuring_out_the_crisis_contact_cycle_accumulating_phenomena_and_investigating_llm_functio_infographic.json
-
-## 15. Circulating protein profiling identifies prognostic biomarkers in amyotrophic lateral Sclerosis
-
-- Date: 2026-11-26
-- Category: Drug Discovery
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.07.20.26354798v4
-- PDF: https://www.medrxiv.org/content/10.64898/2026.07.20.26354798v4.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-26-medrxiv-circulating_protein_profiling_identifies_prognostic_biomarkers_in_amyotrophic_lateral_scle_infographic.json
-
-## 16. Adapting Clinical Event Annotation to Dutch Primary Care: An Event Annotation Framework for Post-Acute Infection Syndromes
-
-- Date: 2026-11-26
-- Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.08.19.26360841v2
-- PDF: https://www.medrxiv.org/content/10.64898/2026.08.19.26360841v2.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-26-medrxiv-adapting_clinical_event_annotation_to_dutch_primary_care_an_event_annotation_framework_for_infographic.json
-
-## 17. ViDAS: Timely and Granular Estimation of Respiratory Virus Distributions in SARI Surveillance in Brazil
-
-- Date: 2026-11-27
-- Category: Health Systems
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.25.26368960v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.25.26368960v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-medrxiv-vidas_timely_and_granular_estimation_of_respiratory_virus_distributions_in_sari_surveillan_infographic.json
-
-## 18. Deformation prior-guided deep learning for post hoc motion deblurring in single-phase cardiac computed tomography
-
-- Date: 2026-11-27
-- Category: Medical Imaging
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.25.26368675v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.25.26368675v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-medrxiv-deformation_prior_guided_deep_learning_for_post_hoc_motion_deblurring_in_single_phase_card_infographic.json
-
-## 19. Reproducible variability: assessing human vs. AI discordance in attempting to reproduce the same observational study
-
-- Date: 2026-11-27
-- Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.25.26369008v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.11.25.26369008v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-27-medrxiv-reproducible_variability_assessing_human_vs_ai_discordance_in_attempting_to_reproduce_the_infographic.json
-
-## 20. Language model-assisted label refinement for accurate sepsis detection from electronic health records
-
-- Date: 2026-11-26
+- Date: 2026-12-03
 - Category: Diagnostics
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.09.08.26362428v2
-- PDF: https://www.medrxiv.org/content/10.64898/2026.09.08.26362428v2.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-26-medrxiv-language_model_assisted_label_refinement_for_accurate_sepsis_detection_from_electronic_hea_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.05874v1
+- PDF: https://arxiv.org/pdf/2612.05874v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-cutivis_multimodal_decision_making_for_dermatological_disease_recognition_and_diagnostic_s_infographic.json
+
+## 15. Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data
+
+- Date: 2026-12-03
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.05538v1
+- PDF: https://arxiv.org/pdf/2612.05538v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-implementation_variability_makes_sepsis_3_an_inconsistent_measuring_model_for_early_ai_pre_infographic.json
+
+## 16. Redefining Emergency Spinal Imaging Pathways: A Feasibility Study using Synthetic MRI from CT in the Diagnosis of Cauda Equina Syndrome
+
+- Date: 2026-12-03
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.05332v1
+- PDF: https://arxiv.org/pdf/2612.05332v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-redefining_emergency_spinal_imaging_pathways_a_feasibility_study_using_synthetic_mri_from_infographic.json
+
+## 17. TRACE: Continual Learning for Pretrained ECG Foundation Models
+
+- Date: 2026-12-03
+- Category: Diagnostics
+- Source: arXiv - https://arxiv.org/abs/2612.05106v1
+- PDF: https://arxiv.org/pdf/2612.05106v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-trace_continual_learning_for_pretrained_ecg_foundation_models_infographic.json
+
+## 18. Real questions, real answers: expert evaluation of a retrieval-augmented medical AI agent on randomly sampled general practice questions in France (ASIMOV-Pilot)
+
+- Date: 2026-11-30
+- Category: Health Systems
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.30.26369044v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.11.30.26369044v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-30-medrxiv-real_questions_real_answers_expert_evaluation_of_a_retrieval_augmented_medical_ai_agent_on_infographic.json
+
+## 19. Evaluation of Large Language Models for Clinical Decision Support in Emergency Medicine: A study of contextual awareness, safety, and accuracy in Tanzania
+
+- Date: 2026-11-30
+- Category: Clinical NLP
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.29.26368995v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.11.29.26368995v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-11-30-medrxiv-evaluation_of_large_language_models_for_clinical_decision_support_in_emergency_medicine_a_infographic.json
+
+## 20. Privacy-Preserving Classification of German Thoracic CT Reports Under Resource Constraints Using Large Language Models and Fine-Tuned Encoders
+
+- Date: 2026-12-03
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.05382v1
+- PDF: https://arxiv.org/pdf/2612.05382v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-03-arxiv-privacy_preserving_classification_of_german_thoracic_ct_reports_under_resource_constraints_infographic.json
