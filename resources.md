@@ -1,6 +1,6 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-12-05
+Generated: 2026-12-06
 Public site: https://dutoaa.github.io/medicine-ai-progress/
 
 ## 1. Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem
