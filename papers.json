@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-03-arxiv-bayesian_models_for_clinical_decisions_over_multi_modal_data_in_oncology",
+    "arxiv_id": "2612.06564v1",
+    "date": "2026-12-03",
+    "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+    "authors": "Marija Pizurica, Max Van Puyvelde, Ibrahim Gulluk, Olivier Gevaert",
+    "abstract": "Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYCE, a small Bayesian network that integrates multimodal clinical modalities through modality-specific foundation models. We compare BRYCE with MedGemma in an agentic setup, where they are evaluated on two costly decisions in oncology: adjuvant pembrolizumab after surgery for clear-cell renal cell carcinoma (ccRCC), and standard or short-course chemoradiation for glioblastoma (GBM). They start from clinical parameters (e.g., stage/grade) and CT/MRI imaging where available, and decide whether further modalities are worth their price to improve prediction performance: virtual RNA, predicted from a digitized pathology slide (USD~25), or sequenced RNA (USD~1,500). Both agents receive the same evidence, harms and prices. Across all combinations of modalities, MedGemma predicts the clinical outcome less accurately than BRYCE (on average, by 0.05 in AUC and 0.05 in C-index on TCGA). In addition, MedGemma overestimates the risk in both cancers: it treats 78% of ccRCC patients against 30%, and gives 99% of GBM patients the short course against 26%. When it chooses which modalities to acquire, MedGemma's decisions cost USD~19.6k more per ccRCC patient than BRYCE's, and 2.1k more per GBM patient. While medical knowledge present within MedGemma enables it to predict clinical outcomes to a good extent, it cannot decide whom to treat or when a modality is worth paying for.",
+    "category": "Medical Imaging",
+    "source": "arXiv",
+    "published": "2026-12-03T21:48:50Z",
+    "updated": "2026-12-03T21:48:50Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.06564v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.06564v1"
+      }
+    ],
+    "score": 100,
+    "infographic": {
+      "key_insight": "In this oncology evaluation, BRYCE, a small Bayesian network, outperformed agentic MedGemma in outcome prediction and made less costly treatment and testing decisions.",
+      "clinical_relevance": "The findings suggest that medical knowledge alone may not support reliable AI decisions about treatment selection or whether additional testing is worth its cost.",
+      "method": [
+        "BRYCE integrates multimodal evidence through modality-specific foundation models.",
+        "Compared BRYCE with agentic MedGemma for postoperative pembrolizumab in ccRCC and standard versus short-course chemoradiation in GBM.",
+        "Both received the same evidence, harms and prices, with options to acquire virtual RNA (~$25) or sequenced RNA (~$1,500)."
+      ],
+      "evidence_signal": "Across modality combinations on TCGA, BRYCE exceeded MedGemma by an average 0.05 AUC and 0.05 C-index; MedGemma's decisions cost approximately $19,600 more per ccRCC patient and $2,100 more per GBM patient.",
+      "watch_item": "The abstract reports dataset-based evaluation, not prospective clinical validation; real-world safety, benefit and cost savings remain unproven.",
+      "hashtags": [
+        "#MedicalAI",
+        "#BayesianNetworks",
+        "#MultimodalAI",
+        "#Oncology",
+        "#ClinicalDecisionSupport"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-03-arxiv-bayesian_models_for_clinical_decisions_over_multi_modal_data_in_oncology",
+      "paper_title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+      "paper_date": "2026-12-03",
+      "paper_category": "Medical Imaging",
+      "generated_at": "2026-12-07T20:21:33",
+      "generator": "openai"
+    }
+  },
+  {
     "id": "2026-12-01-arxiv-sage_med_harness_scaling_medical_agents_with_a_co_evolving_component_ecosystem",
     "arxiv_id": "2612.02356v1",
     "date": "2026-12-01",
@@ -24,21 +77,21 @@
         "url": "https://arxiv.org/pdf/2612.02356v1"
       }
     ],
-    "score": 97,
+    "score": 87,
     "infographic": {
-      "key_insight": "Sage-Med-Harness assembles task-specific medical AI agents from a reusable ecosystem of over 10,000 components and improves configurations through trial-run evaluation.",
-      "clinical_relevance": "The framework could support biomedical research and clinical AI workflows, but the abstract does not establish readiness for patient-care deployment.",
+      "key_insight": "Sage-Med-Harness assembles task-specific medical AI agents from a shared component ecosystem and refines their configurations through trial-run evaluation.",
+      "clinical_relevance": "The framework could support reusable AI workflows across biomedical research and clinical tasks, but the reported results do not establish readiness for patient care.",
       "method": [
-        "Standardizes medical resources and runtime controls, auditing components for runnability and safety.",
-        "Uses a relation graph of dependencies, compatibility, and alternatives to assemble agents.",
-        "Refines agents through independent trial-run evaluation and returns verified configurations for reuse."
+        "Standardizes over 10,000 medical resources and runtime controls, auditing components for runnability and safety.",
+        "Uses a relation graph of dependencies, compatibility, and alternatives to assemble candidate agents.",
+        "Refines agents through independent evaluation of trial runs and returns verified configurations to the ecosystem."
       ],
-      "evidence_signal": "Across five case studies, assembled agents achieved 85.8% Macro-F1 on ViroBench versus a 76.0% per-rank-best comparator drawn from 74 nucleotide models, and 0.930 intraclass correlation with pathologist PD-L1 scores.",
-      "watch_item": "Component audits and case-study performance do not establish clinical safety or generalizability across deployment settings.",
+      "evidence_signal": "Across five case studies, assembled agents achieved 85.8% Macro-F1 on ViroBench versus 76.0% for the per-rank best of 74 nucleotide foundation models, and reproduced PD-L1 whole-slide scoring with 0.930 intraclass correlation against pathologist scores.",
+      "watch_item": "Component audits and case-study performance do not establish prospective clinical safety or generalizability across deployment settings.",
       "hashtags": [
         "#MedicalAI",
-        "#AIAgents",
         "#BiomedicalResearch",
+        "#AIAgents",
         "#DigitalPathology",
         "#OpenScience"
       ],
@@ -48,7 +101,7 @@
       "paper_title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
       "paper_date": "2026-12-01",
       "paper_category": "Biomedical AI",
-      "generated_at": "2026-12-06T16:03:04",
+      "generated_at": "2026-12-07T20:21:35",
       "generator": "openai"
     }
   },
@@ -77,23 +130,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.06.24.26356357v4.full.pdf"
       }
     ],
-    "score": 92,
+    "score": 87,
     "infographic": {
-      "key_insight": "RESCUE uses four specialized LLM agents to implement complementary machine-learning and rule-based EHR screening for patients who may benefit from rare-disease genomic evaluation.",
-      "clinical_relevance": "The workflow could help identify overlooked candidates for exome or genome sequencing, supporting clinician review rather than establishing diagnoses.",
+      "key_insight": "RESCUE combines four specialized LLM agents with machine-learning and rule-based screening to identify potentially overlooked candidates for rare-disease genomic assessment in EHR data.",
+      "clinical_relevance": "The workflow could help health systems surface patients who may warrant evaluation for exome or genome sequencing, while retaining clinical review.",
       "method": [
-        "Ontology Agent maps clinical data into four tiers of genetic evidence.",
-        "Modeling and Screening Agents build a positive-unlabeled XGBoost classifier and apply model-based and rule-based screening.",
+        "Ontology Agent maps clinical data into a four-tier genetic-evidence taxonomy.",
+        "Modeling Agent builds a positive-unlabeled XGBoost classifier; Screening Agent applies model-based and rule-based screening.",
         "Review Agent samples clinical notes to assess medical necessity and operational feasibility."
       ],
-      "evidence_signal": "In a retrospective pediatric-hospital evaluation, holdout AUC was 0.808 (n=12,591); among 175,842 screening-eligible patients, flagged patients were 7.4-fold more likely than controls to receive subsequent genomic assessments, and blinded chart review found 80% precision for appropriate sequencing candidates after accounting for prior testing.",
-      "watch_item": "Single-hospital retrospective results do not establish prospective clinical benefit or generalizability to other EHR settings.",
+      "evidence_signal": "In a retrospective pediatric-hospital evaluation, holdout AUC was 0.808 (n=12,591); among 175,842 screening-eligible patients, flagged patients were 7.4-fold more likely than controls to receive subsequent genomic assessments, and blinded chart review found 80% precision for appropriate ES/GS candidacy after accounting for prior testing.",
+      "watch_item": "Single-hospital retrospective results do not establish prospective diagnostic benefit or generalizability to other settings.",
       "hashtags": [
-        "#ClinicalNLP",
         "#RareDiseases",
+        "#ClinicalNLP",
         "#AgenticAI",
         "#GenomicMedicine",
-        "#EHR"
+        "#EHRScreening"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,21 +154,21 @@
       "paper_title": "RESCUE: An end-to-end multi-agent LLM system for proactive rare-disease patient screening in the EHR",
       "paper_date": "2026-12-01",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-06T16:03:06",
+      "generated_at": "2026-12-07T20:21:38",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-03-arxiv-medlean_a_modest_step_toward_reviving_formal_medical_verification_as_a_safety_world_model",
-    "arxiv_id": "2612.06157v1",
-    "date": "2026-12-03",
-    "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
-    "authors": "Zhihao Tang, Chao Li, Jun Zhao",
-    "abstract": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their interactive safety world model. Focusing on oncology, we introduce MedLean, a two-stage Lean 4 framework comprising an offline compiler and Z3 full-space auditor (MedLean-Compiler) over four NCCN and CSCO guidelines (1,861 executable rules) and an online verification kernel proved across 23 machine-checked theorems (MedLean-Verifier). Static auditing uncovers 362 binary negative-default leaks alongside genuine published-guideline contradictions. Across 428 multi-cancer cases with DeepSeek-V4.1-Flash and GPT-6.2-Astra, MedLean drives high-risk releases to 0% and lifts whole-plan certification to 98.4% and 100%. Binary rule engines actively degrade mandatory-duty completion below unverified LLMs, and safety-first models achieve full base certification partly through conservative omission unless paired with consultation-target accountability.",
+    "id": "2026-12-04-arxiv-frontierdrugbench_benchmarking_intrinsic_llm_capabilities_across_drug_discovery_and_develo",
+    "arxiv_id": "2612.06918v1",
+    "date": "2026-12-04",
+    "title": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+    "authors": "Duo An, Lei Bai, Mingchen Chen, Yongxing Dai, Guoping Fan, Qiang Gao",
+    "abstract": "General-purpose large language models (LLMs) are beginning to predict biological outcomes directly from sequences and experimental context, yet whether these intrinsic capabilities extend across end-to-end drug discovery and development remains unclear. We introduce FrontierDrugBench, an expert-designed benchmark of 1,154 tasks across five domains from disease biology to clinical research, grounded in experimental measurements, structural references and clinical annotations. We evaluate 12 frontier LLMs without retrieval, code execution or specialist prediction tools. Leading models outperform the evaluated specialist pipelines on selected ADMET, pharmacokinetic and binding-site tasks. On pharmacokinetic tasks, the highest-scoring LLM achieves a normalized score of 52.4, compared with 43.9 for the strongest specialized model. However, LLMs remain far behind specialized models in challenging tasks like protein structure prediction, potency ranking and quantitative in vivo prediction. Notably, newer LLMs score approximately 8% higher on average than those released six months earlier, reflecting greater emphasis on biomedical data during training. FrontierDrugBench provides a common framework for tracking these capabilities and testing whether advances on individual tasks translate into broader competence across drug discovery and development.",
     "category": "Clinical NLP",
     "source": "arXiv",
-    "published": "2026-12-03T17:44:48Z",
-    "updated": "2026-12-03T17:44:48Z",
+    "published": "2026-12-04T06:02:02Z",
+    "updated": "2026-12-04T06:02:02Z",
     "primary_category": "cs.AI",
     "categories": [
       "cs.AI"
@@ -123,91 +176,91 @@
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.06157v1"
+        "url": "https://arxiv.org/abs/2612.06918v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.06157v1"
+        "url": "https://arxiv.org/pdf/2612.06918v1"
       }
     ],
-    "score": 82,
+    "score": 85,
     "infographic": {
-      "key_insight": "MedLean pairs language models with formal guideline verification to flag unsafe care plans and enforce required clinical duties.",
-      "clinical_relevance": "The framework could support oncology care-plan auditing, but these research results do not establish clinical safety or patient benefit.",
+      "key_insight": "Frontier LLMs outperformed evaluated specialist pipelines on selected drug-development tasks but lagged substantially on protein structure prediction, potency ranking and quantitative in vivo prediction.",
+      "clinical_relevance": "These findings suggest potential research utility across drug development, not readiness for clinical decision-making.",
       "method": [
-        "Compiles four NCCN and CSCO oncology guidelines into 1,861 executable rules using Lean 4.",
-        "Uses Z3 to audit rule behavior, identifying 362 binary negative-default leaks and published-guideline contradictions.",
-        "Checks proposed plans with an online verification kernel supported by 23 machine-checked theorems."
+        "Built an expert-designed benchmark of 1,154 tasks across five drug-discovery and development domains.",
+        "Grounded tasks in experimental measurements, structural references and clinical annotations.",
+        "Evaluated 12 frontier LLMs without retrieval, code execution or specialist prediction tools."
       ],
-      "evidence_signal": "Across 428 multi-cancer cases with two language models, the abstract reports 0% high-risk releases and whole-plan certification rates of 98.4% and 100% with MedLean.",
-      "watch_item": "Certification depends on encoded guidelines and accountability checks; conservative omissions can satisfy base checks without fulfilling all clinical duties.",
+      "evidence_signal": "On pharmacokinetic tasks, the highest-scoring LLM achieved a normalized score of 52.4 versus 43.9 for the strongest evaluated specialized model.",
+      "watch_item": "Success on selected benchmark tasks does not establish reliable end-to-end drug-development performance or clinical safety.",
       "hashtags": [
-        "#ClinicalNLP",
-        "#MedicalAI",
-        "#FormalVerification",
-        "#Oncology",
-        "#AISafety"
+        "#FrontierDrugBench",
+        "#DrugDiscovery",
+        "#BiomedicalAI",
+        "#LLMBenchmarking",
+        "#ClinicalResearch"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-medlean_a_modest_step_toward_reviving_formal_medical_verification_as_a_safety_world_model",
-      "paper_title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
-      "paper_date": "2026-12-03",
+      "paper_id": "2026-12-04-arxiv-frontierdrugbench_benchmarking_intrinsic_llm_capabilities_across_drug_discovery_and_develo",
+      "paper_title": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+      "paper_date": "2026-12-04",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-06T16:03:08",
+      "generated_at": "2026-12-07T20:21:39",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-01-arxiv-autocon_a_multi_agent_system_for_autonomous_clinical_model_post_training",
-    "arxiv_id": "2612.02354v1",
-    "date": "2026-12-01",
-    "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
-    "authors": "Akshat Choube, Mohsen Sharifi Renani, Meysam Ghaffari, Junda Wang, Varun Mishra, Carlos Morato",
-    "abstract": "Autonomous post-training has the potential to reduce the manual effort required to adapt foundation models to specialized clinical tasks, but it must operate under practical deployment constraints common in healthcare, including restricted internet access, reliance on open-source tooling, fixed computational budgets, and the need for reproducible experimentation. We present AutoCon, a multi-agent framework for autonomous post-training that separates experiment proposal, budget admission, execution, and diagnosis while preserving the ability to implement open-ended methods. Within this constrained setting, we compare three autonomy regimes under a common five-hour wall-clock budget: an unconstrained coding-agent baseline, literature-open AutoCon-OE, and template-based AutoCon-T. We evaluate a Sparse-EHR mixture-of-experts model for longitudinal ICD-code prediction on MIMIC-IV, running for each target metric (macro $F_1$, precision, and recall). AutoCon-T achieves the highest mean result across all three metrics. The baseline fails to produce a score for 48% of initiated experiments, compared with 9% for AutoCon-OE and 0% for AutoCon-T. AutoCon-T and AutoCon-OE also consume approximately $72\\times$ and $11\\times$ fewer LLM tokens than the baseline, respectively. Our findings suggest that, in this clinical post-training task, structured orchestration improved operational reliability and resource efficiency relative to a fully autonomous coding-agent baseline. Within the controlled workflow, template access encouraged exploitation of working methods, whereas literature access encouraged broader exploration.",
-    "category": "Health Systems",
-    "source": "arXiv",
-    "published": "2026-12-01T18:12:05Z",
-    "updated": "2026-12-01T18:12:05Z",
-    "primary_category": "cs.AI",
+    "id": "2026-12-02-medrxiv-hard_to_halt_automation_bias_in_agent_driven_sequencing_prior_authorization_workflows",
+    "doi": "10.64898/2026.06.16.26355782",
+    "date": "2026-12-02",
+    "title": "Hard to Halt: Automation Bias in Agent-Driven Sequencing Prior Authorization Workflows",
+    "authors": "Nie, M.; Chung, W.; Waxler, J.; Lee, M.; Weng, C.; Lewis, R.; Ahimaz, P.; Wang, K.; Liu, C.",
+    "abstract": "PurposePrior authorization (PA) for exome or genome sequencing (ES/GS) is a time-consuming process that impedes timely rare disease diagnosis. Large language model (LLM)- based browser agents offer potential for automating these workflows, but their clinical reliability remains uncharacterized. MethodsWe built a sandbox with a simulated ES/GS payer portal and a synthetic electronic health record (EHR) of 836 patient profiles, including compliant profiles and deficient profiles with designed issues. Gemini 3 Pro, Gemini 3 Flash, and Claude Opus 4.5 were evaluated on task completion, form accuracy, and appropriate withholding. Two replication experiments were run on 100 profiles to assess run-to-run variability of agent performance. ResultsGemini 3 Pro (95.5%) and Claude Opus 4.5 (93.7%) completed far more tasks than Gemini 3 Flash (56.1%), consistently across runs. In the first run, all models rarely withheld deficient profiles for the correct reason (Gemini 3 Pro 0%, Gemini 3 Flash 17.3%, Claude Opus 4.5 5.2%). Replication revealed substantial variability: Gemini 3 Pros correct withholding rose to 28.8-36.8%, and only 18.0-48.0% of tasks yielded identical outcomes across all three runs. Without agentic scaffolding, Gemini 3 Pro flagged designed issues in 91.3% of deficient profiles but also halted on all compliant profiles. ConclusionCurrent LLM-based browser agents show a systematic bias toward form submission. A modular, multi-agent architecture with human supervision may be warranted for safe clinical deployment.",
+    "category": "Clinical NLP",
+    "source": "medRxiv",
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "primary_category": "health informatics",
     "categories": [
-      "cs.AI"
+      "health informatics"
     ],
     "links": [
       {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.02354v1"
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.06.16.26355782v3"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.02354v1"
+        "url": "https://www.medrxiv.org/content/10.64898/2026.06.16.26355782v3.full.pdf"
       }
     ],
-    "score": 81,
+    "score": 84,
     "infographic": {
-      "key_insight": "Structured AutoCon workflows improved experiment reliability and token efficiency over an unconstrained coding agent, with template-based AutoCon-T achieving the highest mean results across all three target metrics.",
-      "clinical_relevance": "AutoCon may reduce the effort needed to adapt clinical prediction models under constrained computing and internet access, but patient-care benefits were not evaluated.",
+      "key_insight": "High task completion did not ensure appropriate stopping: browser agents frequently submitted sequencing prior authorizations despite designed deficiencies.",
+      "clinical_relevance": "Automating exome/genome sequencing prior authorization may reduce administrative burden, but unreliable withholding could undermine submission quality.",
       "method": [
-        "Separated experiment proposal, budget admission, execution, and diagnosis across agents.",
-        "Compared an unconstrained coding agent, literature-open AutoCon-OE, and template-based AutoCon-T under a common five-hour budget.",
-        "Post-trained a Sparse-EHR mixture-of-experts model for longitudinal ICD-code prediction."
+        "Built a simulated payer portal and synthetic EHR with 836 patient profiles, including compliant and deliberately deficient cases.",
+        "Evaluated Gemini 3 Pro, Gemini 3 Flash, and Claude Opus 4.5 for task completion, form accuracy, and appropriate withholding.",
+        "Ran two replication experiments on 100 profiles to assess run-to-run variability."
       ],
-      "evidence_signal": "On MIMIC-IV evaluations targeting macro F1, precision, and recall, unscored experiment rates were 48% for the baseline, 9% for AutoCon-OE, and 0% for AutoCon-T; AutoCon-OE and AutoCon-T used approximately 11× and 72× fewer LLM tokens, respectively.",
-      "watch_item": "Findings are limited to one clinical prediction task and a fixed time budget; generalizability and clinical deployment safety remain unestablished.",
+      "evidence_signal": "Task completion ranged from 56.1% to 95.5%, but first-run correct withholding on deficient profiles was only 0–17.3%; just 18–48% of tasks had identical outcomes across three runs.",
+      "watch_item": "Synthetic sandbox results do not establish real-world safety; inconsistent stopping behavior warrants validation and human oversight before deployment.",
       "hashtags": [
-        "#ClinicalAI",
-        "#MultiAgentSystems",
-        "#ModelPostTraining",
-        "#MIMICIV",
-        "#ReproducibleAI"
+        "#ClinicalNLP",
+        "#PriorAuthorization",
+        "#AIAgents",
+        "#AutomationBias",
+        "#GenomicMedicine"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-01-arxiv-autocon_a_multi_agent_system_for_autonomous_clinical_model_post_training",
-      "paper_title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
-      "paper_date": "2026-12-01",
-      "paper_category": "Health Systems",
-      "generated_at": "2026-12-06T16:03:10",
+      "paper_id": "2026-12-02-medrxiv-hard_to_halt_automation_bias_in_agent_driven_sequencing_prior_authorization_workflows",
+      "paper_title": "Hard to Halt: Automation Bias in Agent-Driven Sequencing Prior Authorization Workflows",
+      "paper_date": "2026-12-02",
+      "paper_category": "Clinical NLP",
+      "generated_at": "2026-12-07T20:21:41",
       "generator": "openai"
     }
   },
@@ -236,22 +289,22 @@
         "url": "https://arxiv.org/pdf/2612.05872v1"
       }
     ],
-    "score": 80,
+    "score": 75,
     "infographic": {
-      "key_insight": "Fast single-pass decision models showed strong radiographic finding detection, but the top generative vision-language model achieved better clinical risk discrimination and probability accuracy after calibration.",
-      "clinical_relevance": "The findings suggest that speed and finding detection alone are insufficient for selecting models for time-sensitive clinical workflows; calibrated risk estimates and robustness also matter.",
+      "key_insight": "Single-pass decision models were faster and competitive on radiographic findings, but the strongest generative VLM performed better on clinical risk discrimination and Brier error after calibration.",
+      "clinical_relevance": "Fast medical AI scoring may support time-sensitive workflows, but speed and raw accuracy do not establish reliable risk probabilities.",
       "method": [
-        "Linked chest radiographs and clinical records within explicit time windows across 14 finding, risk, and visit-attribute tasks.",
-        "Compared three decision models with six general and medical generative vision-language models.",
-        "Tested patient-grouped calibration, text-mediated pipelines, missing visual content, and conflicting reports."
+        "Linked chest radiographs and clinical records within explicit encounter time windows.",
+        "Compared 3 decision models with 6 general and medical generative VLMs across 14 tasks.",
+        "Tested patient-grouped calibration, image-to-text pipelines, missing images, and conflicting reports."
       ],
       "evidence_signal": "Across 7,515 encounters and 10,021 records, the leading decision model had 10× lower direct-query latency under official APIs and the highest AUROC point estimates on 6 of 8 radiographic findings.",
-      "watch_item": "Missing images and conflicting reports produced unreliable confidence or degraded discrimination, warranting explicit input-integrity checks before clinical deployment.",
+      "watch_item": "Missing visual content and conflicting reports destabilized predictions, underscoring the need for input-integrity checks and calibrated evaluation before clinical deployment.",
       "hashtags": [
         "#MedicalAI",
-        "#ClinicalNLP",
         "#MultimodalAI",
-        "#ModelCalibration",
+        "#ClinicalNLP",
+        "#AICalibration",
         "#AIEvaluation"
       ],
       "model": "gpt-6.1-sol",
@@ -260,7 +313,7 @@
       "paper_title": "MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine",
       "paper_date": "2026-12-03",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-06T16:03:12",
+      "generated_at": "2026-12-07T20:21:43",
       "generator": "openai"
     }
   },
@@ -290,23 +343,23 @@
         "url": "https://arxiv.org/pdf/2612.05651v1"
       }
     ],
-    "score": 80,
+    "score": 75,
     "infographic": {
-      "key_insight": "Sequential, action-conditioned self-supervision with zoom improved histopathology representations, bringing tissue classification accuracy closer to a contrastive baseline.",
-      "clinical_relevance": "This proof of concept may support future learning across spatial scales in whole-slide pathology images, but clinical utility has not been established.",
+      "key_insight": "Adding zoom to sequential, action-conditioned self-supervision enabled a histopathology proof of concept, with dense prediction improving tissue classification accuracy toward a contrastive baseline.",
+      "clinical_relevance": "The approach may support future representation learning across spatial scales in pathology images, but clinical utility has not been established.",
       "method": [
-        "Adapted seq-JEPA to 256×256-pixel histopathology images by adding zoom to its action space.",
+        "Adapted seq-JEPA to 256×256-pixel histopathology images with a zoom-extended action space.",
         "Introduced seq-JEPA-dense to predict the next representation at every sequence step.",
-        "Evaluated representations using tissue classification linear probes and action-conditioned held-out crop recovery."
+        "Evaluated tissue classification with linear probes and action-conditioned held-out crop retrieval."
       ],
-      "evidence_signal": "With matched per-crop augmentations and one run per method, seq-JEPA-dense increased aggregated linear-probe accuracy from 88.3% to 91.9% versus 93.3% for SimCLR; both sequential variants recovered held-out crops at roughly twice chance within the same image.",
-      "watch_item": "Single-run results require replication, and the separate contributions of position and zoom remain unresolved.",
+      "evidence_signal": "With matched per-crop augmentations and one run per method, aggregated linear-probe accuracy rose from 88.3% to 91.9% with dense prediction versus 93.3% for SimCLR; both sequential variants retrieved held-out crops at roughly twice chance within the same image.",
+      "watch_item": "Single-run, small-image results require replication and whole-slide evaluation; the separate contributions of position and zoom remain unresolved.",
       "hashtags": [
-        "#SelfSupervisedLearning",
-        "#Histopathology",
         "#MedicalImaging",
-        "#ComputationalPathology",
-        "#RepresentationLearning"
+        "#Histopathology",
+        "#SelfSupervisedLearning",
+        "#RepresentationLearning",
+        "#ComputationalPathology"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -314,7 +367,7 @@
       "paper_title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
       "paper_date": "2026-12-03",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-06T16:03:14",
+      "generated_at": "2026-12-07T20:21:45",
       "generator": "openai"
     }
   },
@@ -344,17 +397,17 @@
         "url": "https://arxiv.org/pdf/2612.05130v1"
       }
     ],
-    "score": 80,
+    "score": 75,
     "infographic": {
-      "key_insight": "Accounting for optic disc size helped vision-language models distinguish normal anatomical variation from glaucoma while improving diagnostic performance and fairness.",
-      "clinical_relevance": "Anatomy-conditioned assessment could reduce false alarms for healthy eyes with naturally large optic cups and discs.",
+      "key_insight": "Conditioning glaucoma predictions on optic disc size can help vision-language models distinguish normal anatomical variation from disease while reducing measured disparities.",
+      "clinical_relevance": "Anatomy-aware interpretation may reduce false glaucoma flags in healthy eyes with large optic discs and physiologically large cups.",
       "method": [
-        "Physio-MoE infers optic disc-size phenotype directly from fundus images.",
-        "The inferred phenotype soft-gates phenotype-specific LoRA experts over a frozen backbone.",
-        "No explicit demographic labels are required at inference."
+        "Infer the optic disc-size phenotype directly from fundus images.",
+        "Soft-gate phenotype-specific LoRA experts over a frozen vision-language backbone.",
+        "Use anatomical context without explicit demographic labels at inference."
       ],
-      "evidence_signal": "Across three cohorts totaling nearly 30,000 images and three backbones, Physio-MoE improved AUC and demographic-parity difference in all nine configurations; the reported TPR gap across eight intersectional subgroups narrowed from 40.9% to 21.0%.",
-      "watch_item": "Prospective clinical validation is still needed to establish real-world reliability and whether fairness gains persist across imaging devices and patient populations.",
+      "evidence_signal": "Across three cohorts totaling nearly 30,000 images and three backbones, Physio-MoE improved AUC and demographic-parity difference in all nine configurations; the TPR gap across eight demographic subgroups fell from 40.9% to 21.0%.",
+      "watch_item": "Prospective clinical validation is still needed to establish whether these retrospective improvements translate into safer, more equitable care.",
       "hashtags": [
         "#MedicalAI",
         "#Glaucoma",
@@ -368,62 +421,7 @@
       "paper_title": "Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models",
       "paper_date": "2026-12-03",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-06T16:03:15",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-03-arxiv-healthopsbench_administrative_work_in_outpatient_neurology",
-    "arxiv_id": "2612.06078v1",
-    "date": "2026-12-03",
-    "title": "HealthOpsBench: Administrative Work in Outpatient Neurology",
-    "authors": "Umang Malik, Sohil Bhagat, Mayank Kumar, Shuvi Shrivastava, Suhana Bedi, Aditya Narayan",
-    "abstract": "Agent benchmarks in healthcare have focused largely on clinical work, yet much of what lets a practice treat and bill its patients is administrative. We introduce HealthOpsBench, 40 administrative tasks from US outpatient neurology built from de-identified records of real practices: 6 prior authorizations by fax, 13 by payer portal, 12 claim decisions and 9 referral intakes. To finish a task, an agent must find and reconcile evidence across visit notes, administrative notes, scanned documents and billing history, then deliver the output the next person needs, such as a payer form ready for submission or a justified decision to file or hold a claim. Agents work through a file system, a FHIR-compatible server, and a simulated EHR and payer portal that they operate by computer use. Six frontier models each made three attempts on every task. Gemini 4 Neon had the highest combined completion rate (46.7%), followed by Claude Opus 5.5 (42.1%), but no model led everywhere: Neon was strongest at finding the evidence that matters, Opus at resolving conflicting records and GPT-6.2 Astra on the tasks that require computer use. In an ablation that replaces the EHR screens with API access to the same charts, the models weakest at computer use improved the most, but other failures remained and the best completion rate on these tasks reached 56%.",
-    "category": "Health Systems",
-    "source": "arXiv",
-    "published": "2026-12-03T17:03:40Z",
-    "updated": "2026-12-03T17:03:40Z",
-    "primary_category": "cs.AI",
-    "categories": [
-      "cs.AI",
-      "cs.CL",
-      "cs.LG"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.06078v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.06078v1"
-      }
-    ],
-    "score": 78,
-    "infographic": {
-      "key_insight": "HealthOpsBench reveals substantial gaps in AI agents’ ability to complete outpatient neurology administrative work, with the top model achieving 46.7% overall completion.",
-      "clinical_relevance": "The benchmark targets administrative workflows that support patient access and practice reimbursement, rather than clinical decision-making.",
-      "method": [
-        "Built 40 tasks from de-identified US neurology practice records: 19 prior authorizations, 12 claim decisions and 9 referral intakes.",
-        "Required agents to reconcile records and produce actionable outputs using files, a FHIR-compatible server and simulated EHR and payer interfaces.",
-        "Evaluated six frontier models with three attempts per task and tested replacing EHR screens with API access."
-      ],
-      "evidence_signal": "Gemini 4 Neon led overall at 46.7%, followed by Claude Opus 5.5 at 42.1%; API access improved weaker computer-use models, but the best completion rate on those tasks reached only 56%.",
-      "watch_item": "This small benchmark with simulated interfaces does not establish safe or reliable autonomous performance in live practice workflows.",
-      "hashtags": [
-        "#HealthOpsBench",
-        "#HealthcareAI",
-        "#AdministrativeAutomation",
-        "#Neurology",
-        "#AIEvaluation"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-healthopsbench_administrative_work_in_outpatient_neurology",
-      "paper_title": "HealthOpsBench: Administrative Work in Outpatient Neurology",
-      "paper_date": "2026-12-03",
-      "paper_category": "Health Systems",
-      "generated_at": "2026-12-06T16:03:17",
+      "generated_at": "2026-12-07T20:21:47",
       "generator": "openai"
     }
   },
@@ -452,21 +450,21 @@
         "url": "https://arxiv.org/pdf/2612.05509v1"
       }
     ],
-    "score": 78,
+    "score": 73,
     "infographic": {
       "key_insight": "PharmkGPT combines knowledge graphs with retrieval-augmented generation to improve evidence-grounded biomedical question answering about Alzheimer’s disease and delirium.",
-      "clinical_relevance": "The framework may support literature exploration of these clinically overlapping conditions, but the reported results do not establish benefits for diagnosis or patient care.",
+      "clinical_relevance": "The framework may support disease-research literature synthesis, but the abstract does not establish benefit for clinical decisions or patient outcomes.",
       "method": [
-        "Built domain-specific knowledge graphs from 284,698 PubMed abstracts.",
-        "Combined graph-enhanced evidence retrieval with language-model answer generation.",
-        "Evaluated on 1,045 expert-reviewed questions and an independent PubMedQA subset."
+        "Built disease-focused knowledge graphs from 284,698 PubMed abstracts.",
+        "Combined knowledge-graph retrieval with LLM-generated answers.",
+        "Evaluated on 1,045 expert-reviewed questions and the independent PubMedQA PQA-L subset."
       ],
-      "evidence_signal": "On a curated 5,059-abstract corpus, PharmkGPT achieved 95.62% answer accuracy versus HippoRAG2’s 88.38%, with 97.13% exact-source Recall@10; PubMedQA accuracy rose from 14.4% to 54.0% using the same generator.",
-      "watch_item": "Strong curated-benchmark performance does not establish generalization to routine clinical questions or guarantee that retrieved evidence supports every generated claim.",
+      "evidence_signal": "On a curated 5,059-abstract corpus, PharmkGPT achieved 95.62% accuracy versus HippoRAG2’s 88.38%, with 97.13% exact-source Recall@10; on PQA-L, retrieved evidence raised the same generator’s accuracy from 14.4% to 54.0%.",
+      "watch_item": "Strong curated-benchmark performance does not establish reliability in clinical use; broader validation and source verification remain necessary.",
       "hashtags": [
         "#ClinicalNLP",
-        "#RetrievalAugmentedGeneration",
         "#KnowledgeGraphs",
+        "#RetrievalAugmentedGeneration",
         "#AlzheimersResearch",
         "#DeliriumResearch"
       ],
@@ -476,7 +474,7 @@
       "paper_title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
       "paper_date": "2026-12-03",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-06T16:03:19",
+      "generated_at": "2026-12-07T20:21:49",
       "generator": "openai"
     }
   },
@@ -505,23 +503,23 @@
         "url": "https://arxiv.org/pdf/2612.04775v1"
       }
     ],
-    "score": 78,
+    "score": 73,
     "infographic": {
-      "key_insight": "CBT-informed cognitive modeling improved LLM-rated psychological coherence and depth of synthetic psychiatric interviews in 10 of 11 evaluated dimensions.",
-      "clinical_relevance": "More coherent simulated patients could support psychiatric interview research and training, but clinical usefulness remains unvalidated.",
+      "key_insight": "CBT-informed cognitive modeling improved LLM-rated psychological coherence and depth in synthetic psychiatric interviews across 10 of 11 evaluation dimensions.",
+      "clinical_relevance": "More psychologically consistent simulated patients could support psychiatric interview research and training, but clinical usefulness remains unvalidated.",
       "method": [
-        "Built a multi-agent patient simulator guided by a CBT-informed cognitive model.",
-        "Compared matched transcripts generated with and without cognitive-model conditioning from identical patient profiles.",
-        "Used LLM judges and ordinal mixed models accounting for profile clustering, evaluation temperature, and transcript length."
+        "Built PsyCogSim, a multi-agent simulator guided by a CBT-informed cognitive model.",
+        "Generated matched interviews with and without cognitive-model conditioning from identical patient profiles.",
+        "Used LLM judges and ordinal mixed models, accounting for profile clustering, evaluation temperature, and transcript length."
       ],
-      "evidence_signal": "Cognitive-model conditioning was associated with higher ratings in 10 of 11 dimensions (odds ratios 1.78–15.29; median 2.94), while comparisons with Carl Rogers psychotherapy transcripts were mixed.",
-      "watch_item": "Reliance on LLM judges and small comparator samples limits interpretation; independent evaluation by clinical raters is needed.",
+      "evidence_signal": "Cognitive-model conditioning was associated with higher ratings in 10 of 11 dimensions (odds ratios 1.78–15.29; median 2.94), while comparisons with Carl Rogers transcripts were mixed.",
+      "watch_item": "Reliance on LLM judges and small comparator samples means independent clinical-rater validation is needed.",
       "hashtags": [
         "#ClinicalNLP",
         "#SyntheticPatients",
-        "#Psychiatry",
+        "#PsychiatryResearch",
         "#MedicalEducation",
-        "#AIValidation"
+        "#ResponsibleAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -529,60 +527,113 @@
       "paper_title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
       "paper_date": "2026-12-03",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-06T16:03:21",
+      "generated_at": "2026-12-07T20:21:50",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-03-arxiv-foundation_model_enhanced_reliability_aware_hierarchical_multiple_instance_learning_for_lu",
-    "arxiv_id": "2612.06082v1",
-    "date": "2026-12-03",
-    "title": "Foundation Model-Enhanced Reliability-Aware Hierarchical Multiple Instance Learning for Lung Ultrasound Diagnosis",
-    "authors": "Jin Yang, Benjamin Tran, Jing Wang, Ming Chao, Tian Liu",
-    "abstract": "Lung ultrasound (LUS) has considerable potential for assessing pulmonary abnormalities and diagnosing lung diseases. However, automated patient-level LUS diagnosis remains challenging because clinical examinations involve variable numbers of video clips acquired from different anatomical regions, each containing temporally ordered frames with varying diagnostic relevance and representation reliability. Existing approaches often fail to capture this hierarchical spatiotemporal structure and to account for the heterogeneous quality of ultrasound observations. We propose a Reliability-Aware Hierarchical Multiple Instance Learning (RA-HMIL) framework for weakly supervised patient-level LUS diagnosis. A pretrained ultrasound foundation model extracts domain-specific frame representations, a temporal Transformer models within-clip dependencies, and a spatial Transformer captures relationships among clips from different anatomical regions. To account for the heterogeneity of ultrasound observations, we introduce energy-based relative reliability estimation at the frame and clip levels, which is incorporated into attention-based aggregation so that diagnostic relevance and evidence strength are considered jointly. RA-HMIL is trained using only patient-level labels and handles variable numbers of frames and clips through masked hierarchical aggregation. We evaluated it on two public datasets and two binary diagnostic tasks: COVID-19 detection among suspected patients and discrimination of abnormal from healthy lungs. RA-HMIL outperformed seven representative MIL methods, and ultrasound-specific foundation model features outperformed three conventional backbones. These results indicate the potential of combining ultrasound-specific foundation models, hierarchical spatiotemporal modeling, and reliability-aware aggregation for robust and interpretable patient-level LUS diagnosis.",
-    "category": "Diagnostics",
+    "id": "2026-12-04-arxiv-an_ontology_guided_chest_ct_foundation_model_with_large_scale_radiology_report_supervision",
+    "arxiv_id": "2612.07933v1",
+    "date": "2026-12-04",
+    "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+    "authors": "Han Liu, Bogdan Georgescu, Pranjal Sahu, Michael Baumgartner, Ramona Muecke, Ankith Guruprasad",
+    "abstract": "Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We propose a compositional clinical ontology that organizes varied report descriptions into structured clinical knowledge at multiple levels of granularity. The ontology defines shared clinical categories that provide consistent targets for vision-language pretraining. We introduce an ontology agent that constructs this ontology from bottom-up report observations and top-down clinical knowledge and guidelines. Report observations establish the range of clinical properties covered by the reports, while clinical knowledge guides their definitions and category boundaries. The ontology then guides joint alignment of image features with reports, anatomy, findings and attributes to learn a unified image representation. We present a chest CT FM pretrained on about 250K CT images with supervision from 1.7M findings, 1.8M attributes and 12.7M anatomical structures. We evaluate the model on three in-house benchmarks comprising about 41K CT images from lung cancer screening and diagnostic cohorts at multiple institutions, with radiologist annotations and report-derived labels. Our model substantially outperforms existing CT FMs in finding detection and clinical characterization. It also leads the public CT-RATE benchmark under frozen-encoder probing. These results highlight the value of principled ontology design for learning from routine reports and its potential to build medical FMs at scale.",
+    "category": "Medical Imaging",
     "source": "arXiv",
-    "published": "2026-12-03T17:07:30Z",
-    "updated": "2026-12-03T17:07:30Z",
-    "primary_category": "eess.IV",
+    "published": "2026-12-04T18:34:30Z",
+    "updated": "2026-12-04T18:34:30Z",
+    "primary_category": "cs.CV",
     "categories": [
-      "eess.IV"
+      "cs.CV"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.06082v1"
+        "url": "https://arxiv.org/abs/2612.07933v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.06082v1"
+        "url": "https://arxiv.org/pdf/2612.07933v1"
       }
     ],
-    "score": 77,
+    "score": 72,
     "infographic": {
-      "key_insight": "RA-HMIL combines ultrasound-specific foundation model features with reliability-aware hierarchical learning to improve patient-level lung ultrasound classification.",
-      "clinical_relevance": "The approach could support analysis of lung ultrasound examinations containing variable numbers of clips and frames with uneven diagnostic value.",
+      "key_insight": "An ontology-guided chest CT foundation model uses structured report knowledge to improve finding detection and clinical characterization over existing CT foundation models.",
+      "clinical_relevance": "More detailed CT representations could support imaging research on clinically relevant findings, anatomy and attributes, but clinical benefit remains unproven.",
       "method": [
-        "Extract frame features using a pretrained ultrasound foundation model.",
-        "Model within-clip timing and between-clip relationships using temporal and spatial Transformers.",
-        "Combine diagnostic relevance with energy-based relative reliability in hierarchical aggregation, trained only on patient-level labels."
+        "An ontology agent combines report observations with clinical knowledge and guidelines.",
+        "The ontology organizes report descriptions into anatomy, findings and attributes.",
+        "Pretraining jointly aligns CT image features with full reports and ontology-defined concepts."
       ],
-      "evidence_signal": "Across two public datasets covering COVID-19 detection and abnormal-versus-healthy lung classification, RA-HMIL outperformed seven MIL methods, while ultrasound-specific features outperformed three conventional backbones.",
-      "watch_item": "The abstract reports no numerical performance estimates or prospective clinical validation, leaving the size and real-world generalizability of the gains uncertain.",
+      "evidence_signal": "Pretrained on about 250K CT images, the model outperformed existing CT foundation models on three in-house benchmarks totaling about 41K CT images and led public CT-RATE evaluation under frozen-encoder probing.",
+      "watch_item": "The abstract reports benchmark performance, not prospective clinical utility or safety in routine workflows.",
       "hashtags": [
-        "#LungUltrasound",
         "#MedicalAI",
+        "#ChestCT",
         "#FoundationModels",
-        "#MultipleInstanceLearning",
-        "#ReliabilityAwareAI"
+        "#ClinicalOntology",
+        "#RadiologyResearch"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-foundation_model_enhanced_reliability_aware_hierarchical_multiple_instance_learning_for_lu",
-      "paper_title": "Foundation Model-Enhanced Reliability-Aware Hierarchical Multiple Instance Learning for Lung Ultrasound Diagnosis",
+      "paper_id": "2026-12-04-arxiv-an_ontology_guided_chest_ct_foundation_model_with_large_scale_radiology_report_supervision",
+      "paper_title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+      "paper_date": "2026-12-04",
+      "paper_category": "Medical Imaging",
+      "generated_at": "2026-12-07T20:21:52",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-03-arxiv-medlean_a_modest_step_toward_reviving_formal_medical_verification_as_a_safety_world_model",
+    "arxiv_id": "2612.06157v1",
+    "date": "2026-12-03",
+    "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+    "authors": "Zhihao Tang, Chao Li, Jun Zhao",
+    "abstract": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their interactive safety world model. Focusing on oncology, we introduce MedLean, a two-stage Lean 4 framework comprising an offline compiler and Z3 full-space auditor (MedLean-Compiler) over four NCCN and CSCO guidelines (1,861 executable rules) and an online verification kernel proved across 23 machine-checked theorems (MedLean-Verifier). Static auditing uncovers 362 binary negative-default leaks alongside genuine published-guideline contradictions. Across 428 multi-cancer cases with DeepSeek-V4.1-Flash and GPT-6.2-Astra, MedLean drives high-risk releases to 0% and lifts whole-plan certification to 98.4% and 100%. Binary rule engines actively degrade mandatory-duty completion below unverified LLMs, and safety-first models achieve full base certification partly through conservative omission unless paired with consultation-target accountability.",
+    "category": "Clinical NLP",
+    "source": "arXiv",
+    "published": "2026-12-03T17:44:48Z",
+    "updated": "2026-12-03T17:44:48Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.06157v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.06157v1"
+      }
+    ],
+    "score": 72,
+    "infographic": {
+      "key_insight": "MedLean pairs language models with formal guideline verification to detect unsafe treatment releases and missing clinical duties.",
+      "clinical_relevance": "The framework could support oncology care-plan auditing, but its reported certification results do not establish clinical effectiveness or patient safety.",
+      "method": [
+        "Compiled four NCCN and CSCO guidelines into 1,861 executable rules using Lean 4.",
+        "Audited rule logic with Z3 and built an online verifier supported by 23 machine-checked theorems.",
+        "Evaluated model-generated plans across 428 multi-cancer cases."
+      ],
+      "evidence_signal": "The abstract reports 362 binary negative-default leaks and, with MedLean, 0% high-risk releases and whole-plan certification rates of 98.4% and 100% for two evaluated models.",
+      "watch_item": "Certification depends on encoded guidelines and accountability for required actions; conservative omissions can otherwise make plans appear safe.",
+      "hashtags": [
+        "#MedicalAI",
+        "#FormalVerification",
+        "#ClinicalNLP",
+        "#Oncology",
+        "#AISafety"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-03-arxiv-medlean_a_modest_step_toward_reviving_formal_medical_verification_as_a_safety_world_model",
+      "paper_title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
       "paper_date": "2026-12-03",
-      "paper_category": "Diagnostics",
-      "generated_at": "2026-12-06T16:03:23",
+      "paper_category": "Clinical NLP",
+      "generated_at": "2026-12-07T20:21:54",
       "generator": "openai"
     }
   },
@@ -611,20 +662,20 @@
         "url": "https://arxiv.org/pdf/2612.01114v1"
       }
     ],
-    "score": 77,
+    "score": 72,
     "infographic": {
-      "key_insight": "KQT-Med combines LLM generation with specialized quantum machine learning to support medical question answering.",
+      "key_insight": "KQT-Med combines LLM generation with specialized quantum machine learning for medical question answering, reporting strong benchmark performance.",
       "clinical_relevance": "The approach targets factual accuracy and multi-step medical reasoning, but benchmark results do not establish safety or effectiveness in clinical care.",
       "method": [
         "Integrates LLM generative capabilities with quantum-based structured reasoning.",
         "Retrieves information, generates answers, and checks their accuracy."
       ],
-      "evidence_signal": "The abstract reports scores of 90.40% on MedQA-USMLE and 81.40% on MedMCQA, without detailing comparators or uncertainty.",
-      "watch_item": "Real-world clinical validity and the practical requirements of the quantum component remain unclear from the abstract.",
+      "evidence_signal": "The abstract reports scores of 90.40% on MedQA-USMLE and 81.40% on MedMCQA, without specifying evaluation details or comparators.",
+      "watch_item": "The abstract does not describe the quantum implementation or real-world clinical validation, limiting assessment of reproducibility and deployment readiness.",
       "hashtags": [
         "#MedicalAI",
         "#ClinicalNLP",
-        "#MedicalQA",
+        "#MedicalQuestionAnswering",
         "#QuantumMachineLearning",
         "#LLMs"
       ],
@@ -634,7 +685,332 @@
       "paper_title": "KQT-Med: Medical Question Answering via Knowledge Quantum Transformers",
       "paper_date": "2026-12-01",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-06T16:03:24",
+      "generated_at": "2026-12-07T20:21:56",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-context_aware_generative_imputation_for_robust_multimodal_learning_in_missing_modality_sce",
+    "arxiv_id": "2612.07894v1",
+    "date": "2026-12-04",
+    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+    "authors": "Jungwon Choi, Juho Lee",
+    "abstract": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive latent prediction prone to degenerate or collapsed solutions. We propose Cross-modal Embedding Prediction and Alignment (CEPA), a framework that addresses missing modalities through task-driven latent representation imputation rather than raw input synthesis. CEPA employs masked representation learning with data-driven masking patterns and a context-conditional distribution alignment objective that stabilizes latent prediction and mitigates representation collapse. We evaluate CEPA on the MIMIC multimodal benchmark spanning EHR time-series, chest X-rays, and radiology reports, across three clinical prediction tasks under controlled missing-modality patterns, and on the CMU-MOSEI sentiment benchmark. CEPA achieves comparable or better performance than prior missing-modality methods, with ablations confirming the contribution of adaptive masking and context-conditional alignment. Code is available at https://github.com/jungwon-choi/CEPA.",
+    "category": "Medical Imaging",
+    "source": "arXiv",
+    "published": "2026-12-04T18:01:50Z",
+    "updated": "2026-12-04T18:01:50Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.07894v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.07894v1"
+      }
+    ],
+    "score": 71,
+    "infographic": {
+      "key_insight": "CEPA predicts missing modality embeddings rather than synthesizing raw inputs, helping multimodal models remain robust when data sources are unavailable.",
+      "clinical_relevance": "The approach could support more resilient clinical prediction when EHR time-series, chest X-rays, or radiology reports are missing, but clinical utility remains unestablished.",
+      "method": [
+        "Impute task-relevant latent representations from available modalities.",
+        "Train with data-driven modality masking patterns.",
+        "Use context-conditional distribution alignment to mitigate representation collapse."
+      ],
+      "evidence_signal": "Across three clinical prediction tasks on the MIMIC multimodal benchmark and sentiment prediction on CMU-MOSEI, CEPA achieved comparable or better performance than prior missing-modality methods.",
+      "watch_item": "Controlled missing-modality evaluations may not reflect real-world missingness; prospective clinical validation is not reported in the abstract.",
+      "hashtags": [
+        "#MultimodalAI",
+        "#MedicalAI",
+        "#MissingModalities",
+        "#RepresentationLearning",
+        "#ClinicalPrediction"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-context_aware_generative_imputation_for_robust_multimodal_learning_in_missing_modality_sce",
+      "paper_title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+      "paper_date": "2026-12-04",
+      "paper_category": "Medical Imaging",
+      "generated_at": "2026-12-07T20:21:57",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-01-arxiv-autocon_a_multi_agent_system_for_autonomous_clinical_model_post_training",
+    "arxiv_id": "2612.02354v1",
+    "date": "2026-12-01",
+    "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+    "authors": "Akshat Choube, Mohsen Sharifi Renani, Meysam Ghaffari, Junda Wang, Varun Mishra, Carlos Morato",
+    "abstract": "Autonomous post-training has the potential to reduce the manual effort required to adapt foundation models to specialized clinical tasks, but it must operate under practical deployment constraints common in healthcare, including restricted internet access, reliance on open-source tooling, fixed computational budgets, and the need for reproducible experimentation. We present AutoCon, a multi-agent framework for autonomous post-training that separates experiment proposal, budget admission, execution, and diagnosis while preserving the ability to implement open-ended methods. Within this constrained setting, we compare three autonomy regimes under a common five-hour wall-clock budget: an unconstrained coding-agent baseline, literature-open AutoCon-OE, and template-based AutoCon-T. We evaluate a Sparse-EHR mixture-of-experts model for longitudinal ICD-code prediction on MIMIC-IV, running for each target metric (macro $F_1$, precision, and recall). AutoCon-T achieves the highest mean result across all three metrics. The baseline fails to produce a score for 48% of initiated experiments, compared with 9% for AutoCon-OE and 0% for AutoCon-T. AutoCon-T and AutoCon-OE also consume approximately $72\\times$ and $11\\times$ fewer LLM tokens than the baseline, respectively. Our findings suggest that, in this clinical post-training task, structured orchestration improved operational reliability and resource efficiency relative to a fully autonomous coding-agent baseline. Within the controlled workflow, template access encouraged exploitation of working methods, whereas literature access encouraged broader exploration.",
+    "category": "Health Systems",
+    "source": "arXiv",
+    "published": "2026-12-01T18:12:05Z",
+    "updated": "2026-12-01T18:12:05Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.02354v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.02354v1"
+      }
+    ],
+    "score": 71,
+    "infographic": {
+      "key_insight": "Under a shared five-hour budget, template-based AutoCon achieved the highest mean scores across three prediction metrics, with fewer failed experiments and lower LLM token use than an unconstrained coding agent.",
+      "clinical_relevance": "Structured automation could reduce the effort and computing resources needed to adapt clinical prediction models, but patient-care benefits were not evaluated.",
+      "method": [
+        "Separated experiment proposal, budget admission, execution, and diagnosis across agents.",
+        "Compared unconstrained coding, literature-open AutoCon-OE, and template-based AutoCon-T.",
+        "Post-trained a Sparse-EHR mixture-of-experts model for longitudinal ICD-code prediction on MIMIC-IV."
+      ],
+      "evidence_signal": "Across runs targeting macro F1, precision, and recall, experiment failure rates were 48% for the baseline, 9% for AutoCon-OE, and 0% for AutoCon-T; the AutoCon variants used approximately 11× and 72× fewer LLM tokens, respectively.",
+      "watch_item": "Results come from one clinical prediction task under a fixed budget; generalizability and clinical deployment safety remain unestablished.",
+      "hashtags": [
+        "#ClinicalAI",
+        "#MultiAgentSystems",
+        "#ModelPostTraining",
+        "#MIMICIV",
+        "#ReproducibleAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-01-arxiv-autocon_a_multi_agent_system_for_autonomous_clinical_model_post_training",
+      "paper_title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+      "paper_date": "2026-12-01",
+      "paper_category": "Health Systems",
+      "generated_at": "2026-12-07T20:21:59",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-agent_one_technical_report",
+    "arxiv_id": "2612.07771v1",
+    "date": "2026-12-04",
+    "title": "Agent One Technical Report",
+    "authors": "Trinidad Monreal, Paula Riba, Hernán Chaves, Diego Fernández Slezak, Mauricio F. Farez",
+    "abstract": "Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intelligence (AI) tools. This technical report describes its three AI modules: Agent Mammo for digital screening mammography, Agent X-Ray for chest radiography, and Agent Neuro for volumetric brain MRI. Each module separates image analysis from report drafting. Deep learning models first detect, localize, segment, or quantify findings, and a second stage then drafts a structured report for the radiologist. In Agent X-Ray and Agent Neuro, this report is built from fixed templates by deterministic rules. In Agent Mammo, a vision-language model describes the study and deterministic safety rules decide whether that description is used: a report is drafted only for studies classified as negative or benign, and every other study receives a fixed report that defers interpretation to the radiologist. We evaluated the malignancy and breast density outputs of Agent Mammo on five cohorts that differ in geography, acquisition equipment, disease prevalence, and reference standard; Agent X-Ray in a multi-reader observer study of COVID-19 pneumonia and against three radiologists on 200 CheXpert studies; and Agent Neuro in studies of volumetric concordance, scanner robustness, lesion segmentation, atrophy prevalence, and clinical decision impact. Agent One is an assistive tool: every AI output and draft report must be reviewed, edited, and signed by a qualified physician. We describe the operating boundaries and limitations of each module.",
+    "category": "Medical Imaging",
+    "source": "arXiv",
+    "published": "2026-12-04T16:37:01Z",
+    "updated": "2026-12-04T16:37:01Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.07771v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.07771v1"
+      }
+    ],
+    "score": 70,
+    "infographic": {
+      "key_insight": "Agent One integrates imaging analysis and report drafting across mammography, chest X-ray, and brain MRI while keeping every output subject to physician review.",
+      "clinical_relevance": "The platform supports radiology workflows with AI-generated findings, measurements, and draft reports, but does not replace physician interpretation or sign-off.",
+      "method": [
+        "Combines PACS, RIS, and a DICOM viewer with three specialized AI modules.",
+        "Separates deep learning image analysis from report drafting; chest X-ray and brain MRI reports use deterministic templates.",
+        "Mammography uses vision-language descriptions only for studies classified as negative or benign; other studies receive a fixed report deferring interpretation to the radiologist."
+      ],
+      "evidence_signal": "Evaluation included five mammography cohorts, chest X-ray reader studies including 200 CheXpert cases, and multiple brain MRI assessments; the abstract reports no numerical performance results.",
+      "watch_item": "Generalizability and clinical benefit cannot be established from the abstract alone, and all AI outputs and draft reports require qualified physician review, editing, and signature.",
+      "hashtags": [
+        "#MedicalImaging",
+        "#RadiologyAI",
+        "#Mammography",
+        "#BrainMRI",
+        "#HumanOversight"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-agent_one_technical_report",
+      "paper_title": "Agent One Technical Report",
+      "paper_date": "2026-12-04",
+      "paper_category": "Medical Imaging",
+      "generated_at": "2026-12-07T20:22:01",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-gaitdiffusion_diffusion_based_gait_generation_conditioned_on_parkinson_s_severity",
+    "arxiv_id": "2612.07329v1",
+    "date": "2026-12-04",
+    "title": "GaitDiffusion: Diffusion-based Gait Generation Conditioned on Parkinson's Severity",
+    "authors": "Damián Benasco, Abián Torres, David Rodriguez-Cianca, Pablo Lanillos",
+    "abstract": "Generating full-body gait that reflects Parkinson's disease severity is challenging due to its heterogeneity and the complex underlying causes. Moreover, clinical motion datasets are small and imbalanced. We present GaitDiffusion, a generative model for synthesizing full-body pathological gait conditioned on an ambulatory medical scale, i.e., the Unified Parkinson's Disease Rating Scale. GaitDiffusion is a two-stage latent diffusion framework, where i) a convolutional variational autoencoder compresses motion into a compact latent space with embedded clinical structure, and ii) a Diffusion Transformer denoises the resulting latents with classifier-free guidance towards the right severity level. A range-of-motion (ROM) loss supervises sagittal joint amplitudes in the decoded motion, endorsing realistic gait patterns. We evaluated the model under the multi-site CARE-PD dataset and compared against other methods in the literature. Results show that GaitDiffusion achieves a mean sagittal lower-limb ROM that decreases monotonically with severity, with a mean absolute relative ROM error of 5.3\\% and yields 84.4\\% correct severity classification with a classifier trained on real gait and tested on generated synthetic gaits. GaitDiffusion performs competitively with state-of-the-art non-diffusion approaches while providing a more parsimonious, easy-to-train, and extendable model, as its continuous latent representation enables differentiable biomechanical supervision, such as ROM.",
+    "category": "Medical Imaging",
+    "source": "arXiv",
+    "published": "2026-12-04T11:36:24Z",
+    "updated": "2026-12-04T11:36:24Z",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.07329v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.07329v1"
+      }
+    ],
+    "score": 70,
+    "infographic": {
+      "key_insight": "GaitDiffusion generates full-body synthetic gait conditioned on Parkinson’s severity, with lower-limb range of motion decreasing as severity increases.",
+      "clinical_relevance": "Severity-conditioned synthetic gait could support research using small, imbalanced clinical motion datasets, but clinical utility remains unproven.",
+      "method": [
+        "A convolutional variational autoencoder compresses motion into clinically structured latent representations.",
+        "A Diffusion Transformer generates latents conditioned on Unified Parkinson’s Disease Rating Scale severity using classifier-free guidance.",
+        "A range-of-motion loss supervises sagittal joint amplitudes in decoded motion."
+      ],
+      "evidence_signal": "On the multi-site CARE-PD dataset, evaluation showed 5.3% mean absolute relative range-of-motion error and 84.4% severity classification accuracy using a classifier trained on real gait and tested on synthetic gait.",
+      "watch_item": "Synthetic-gait classification accuracy does not establish clinical validity or generalizability beyond CARE-PD.",
+      "hashtags": [
+        "#ParkinsonsResearch",
+        "#GaitAnalysis",
+        "#GenerativeAI",
+        "#DiffusionModels",
+        "#SyntheticData"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-gaitdiffusion_diffusion_based_gait_generation_conditioned_on_parkinson_s_severity",
+      "paper_title": "GaitDiffusion: Diffusion-based Gait Generation Conditioned on Parkinson's Severity",
+      "paper_date": "2026-12-04",
+      "paper_category": "Medical Imaging",
+      "generated_at": "2026-12-07T20:22:02",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-conflict_aware_neuro_symbolic_fusion_for_interpretable_multi_omics_cancer_prognosis",
+    "arxiv_id": "2612.06695v1",
+    "date": "2026-12-04",
+    "title": "Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis",
+    "authors": "Ahmad Hussein, Mukesh Prasad, Ali Braytee",
+    "abstract": "Multimodal cancer prognosis integrates molecular and histopathological evidence, yet disagreement between modality-specific predictions remains poorly characterised. We present a conflict-aware neuro-symbolic framework to quantify patient-level disagreement, examine its biological associations, and assess constrained refinement. Twelve predefined cancer-related concepts guide interpretable representations of five molecular modalities, complemented by histopathology embeddings. Modality-specific subtype and survival predictions are combined using Reliability, Confidence and Agreement (RCA) fusion. High-conflict cases undergo bounded deterministic or large language model (LLM)-guided weight refinement. Across four TCGA-derived cohorts (breast cancer, glioma, kidney cancer and lung adenocarcinoma), RCA achieved subtype macro F1-scores of 0.390, 0.488, 0.900 and 0.329, respectively, and survival C-indices of 0.641, 0.755, 0.753 and 0.617. Refinement changed fusion weights for 282 of 352 high-conflict survival patients but only one of 368 subtype patients. Some survival cases showed modest reductions in disagreement, without consistent improvements in discrimination; deterministic and LLM-guided variants yielded equivalent reported outcomes. Model-derived biological concept contributions differed between conflict and non-conflict patients, including significant inflammation enrichment in kidney survival prognosis (log2 fold-change = 1.00, FDR < 0.001). These findings support quantifying and interpreting cross-modal disagreement as potentially informative evidence, without assuming a biological cause or improved predictive accuracy.",
+    "category": "Clinical NLP",
+    "source": "arXiv",
+    "published": "2026-12-04T01:34:14Z",
+    "updated": "2026-12-04T01:34:14Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.06695v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.06695v1"
+      }
+    ],
+    "score": 70,
+    "infographic": {
+      "key_insight": "Cross-modal disagreement may offer interpretable signals in cancer prognosis, but refining fusion weights did not consistently improve predictive discrimination.",
+      "clinical_relevance": "Characterizing conflicting molecular and histopathology predictions could support research into prognostic uncertainty, without establishing clinical utility.",
+      "method": [
+        "Represent five molecular modalities using 12 predefined cancer-related concepts, alongside histopathology embeddings.",
+        "Combine modality-specific subtype and survival predictions using Reliability, Confidence and Agreement (RCA) fusion.",
+        "Apply bounded deterministic or LLM-guided weight refinement to high-conflict cases."
+      ],
+      "evidence_signal": "Across four TCGA-derived cancer cohorts, subtype macro F1 ranged from 0.329 to 0.900 and survival C-index from 0.617 to 0.755; deterministic and LLM-guided refinement yielded equivalent reported outcomes.",
+      "watch_item": "Conflict-associated biological concept contributions do not establish biological causation, and refinement showed no consistent discrimination benefit.",
+      "hashtags": [
+        "#CancerPrognosis",
+        "#MultiOmics",
+        "#NeuroSymbolicAI",
+        "#InterpretableAI",
+        "#MultimodalAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-conflict_aware_neuro_symbolic_fusion_for_interpretable_multi_omics_cancer_prognosis",
+      "paper_title": "Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis",
+      "paper_date": "2026-12-04",
+      "paper_category": "Clinical NLP",
+      "generated_at": "2026-12-07T20:22:04",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-03-arxiv-evaluating_the_efficacy_of_emotion_steering_in_large_language_model_based_virtual_patients",
+    "arxiv_id": "2612.06575v1",
+    "date": "2026-12-03",
+    "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+    "authors": "Yining Wu, Reyhaneh Hosseinpour, Max Bareither, Tianshu Du, Caitlyn Pratt, Richard M. Golden",
+    "abstract": "Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional scenarios, but it remains unclear whether they can be steered to express specific emotions at different intensities while preserving the underlying clinical case. We evaluate the efficacy of emotion steering along two primary dimensions: target-emotion alignment and intensity control. We compare three prompt-based strategies (zero-shot, descriptive, and few-shot prompting) with activation-based vector injection for fear, sadness, and anger at mild and strong intensities in respiratory history-taking dialogues. The comparison is conducted on Qwen2.5-7B-Instruct (Qwen), with prompting additionally evaluated on two other models. Across 927 held-out clinician turns, GPT-5 evaluation shows higher overall target-emotion alignment for vector injection than the best prompt-based strategy on Qwen (51.4% versus 34.8%). However, few-shot prompting achieves higher intensity distinguishability for fear (83.0% versus 43.8%) and anger (78.9% versus 64.3%), whereas vector injection performs better for sadness. Steering efficacy also varies with dialogue position and emotion compatibility. Supplementary evaluation reveals lower clinical faithfulness under vector injection than the uninstructed baseline. These findings show that emotion-steering efficacy varies across methods, emotions, and dialogue contexts, and that stronger emotion alignment does not necessarily translate into better intensity control or clinical faithfulness.",
+    "category": "Clinical NLP",
+    "source": "arXiv",
+    "published": "2026-12-03T21:59:11Z",
+    "updated": "2026-12-03T21:59:11Z",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.HC"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.06575v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.06575v1"
+      }
+    ],
+    "score": 70,
+    "infographic": {
+      "key_insight": "Activation-based emotion steering improved target-emotion alignment in virtual patients, but did not consistently improve intensity control or clinical faithfulness.",
+      "clinical_relevance": "Emotion-steered virtual patients could support communication training, but emotional realism must be balanced with fidelity to the clinical case.",
+      "method": [
+        "Compared zero-shot, descriptive, and few-shot prompting with activation-based vector injection on Qwen2.5-7B-Instruct.",
+        "Tested fear, sadness, and anger at mild and strong intensities in respiratory history-taking dialogues.",
+        "Additionally evaluated prompting on two other models."
+      ],
+      "evidence_signal": "Across 927 held-out clinician turns, GPT-5 evaluation found 51.4% target-emotion alignment for vector injection versus 34.8% for the best prompting strategy on Qwen, while few-shot prompting better distinguished fear and anger intensities.",
+      "watch_item": "Supplementary evaluation found lower clinical faithfulness with vector injection than with the uninstructed baseline, raising concerns about preserving case details.",
+      "hashtags": [
+        "#ClinicalNLP",
+        "#VirtualPatients",
+        "#MedicalEducation",
+        "#EmotionSteering",
+        "#LLMEvaluation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-03-arxiv-evaluating_the_efficacy_of_emotion_steering_in_large_language_model_based_virtual_patients",
+      "paper_title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+      "paper_date": "2026-12-03",
+      "paper_category": "Clinical NLP",
+      "generated_at": "2026-12-07T20:22:05",
       "generator": "openai"
     }
   },
@@ -664,22 +1040,22 @@
         "url": "https://arxiv.org/pdf/2612.03678v1"
       }
     ],
-    "score": 75,
+    "score": 70,
     "infographic": {
       "key_insight": "HealthRouter selects and weights expert models for each image, outperforming a ten-model ensemble while calling 82% fewer models per image.",
-      "clinical_relevance": "Adaptive model selection could make medical image analysis more computationally efficient across imaging types, though clinical benefit remains unproven.",
+      "clinical_relevance": "Adaptive routing could make medical-image AI more computationally efficient across imaging types, though clinical benefit remains unestablished.",
       "method": [
+        "Routes each image to a collection drawn from ten frozen encoders without test-time task or modality labels.",
         "Ranks model collections using estimated likelihood on similar training images.",
-        "Runs models in score order and stops when predictions meet a confidence threshold.",
-        "Routes images without task or modality labels at test time."
+        "Runs models in score order and stops when predictions meet a confidence threshold."
       ],
-      "evidence_signal": "Across chest radiography, histopathology, retinal grading and mammography, HealthRouter achieved the highest or tied-highest in-distribution macro score among 20 methods; external point estimates matched or exceeded both mixture-of-experts gates under four acquisition shifts.",
-      "watch_item": "Confidence-based stopping needs validation under deployment shifts; fewer model calls do not necessarily translate into proportional latency or cost savings.",
+      "evidence_signal": "Across four imaging areas, HealthRouter achieved the highest or tied-highest in-distribution macro score among 20 methods; external-cohort point estimates matched or exceeded both mixture-of-experts gates under four acquisition shifts.",
+      "watch_item": "Confidence-based stopping needs validation under deployment-specific shifts; external point estimates alone do not establish clinical safety or superiority.",
       "hashtags": [
         "#MedicalImaging",
-        "#HealthRouter",
+        "#MedicalAI",
         "#FoundationModels",
-        "#AdaptiveAI",
+        "#ModelRouting",
         "#EfficientAI"
       ],
       "model": "gpt-6.1-sol",
@@ -688,382 +1064,7 @@
       "paper_title": "HealthRouter: Routing Each Image to the Right Collection of Expert Models",
       "paper_date": "2026-12-02",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-06T16:03:26",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-03-arxiv-a_generalist_world_model_of_human_anatomy_from_sparse_medical_observations",
-    "arxiv_id": "2612.04833v1",
-    "date": "2026-12-03",
-    "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
-    "authors": "Ziqi Wen, Ting Xu, Aidi Lin, Kai Yu, Jiawei Liang, Jiayu Feng",
-    "abstract": "Medical images provide partial observations of human anatomy, yet whether artificial intelligence can model the underlying anatomy of an individual patient from incomplete observations remains largely unexplored. Here we introduce VESALIUS, a generalist anatomical world model that infers a spatially grounded, patient-specific anatomical state from sparse medical observations. This shared representation supports prediction of unobserved views across space, imaging conditions and time, clinical measurement, reliability assessment and acquisition guidance. The 1.4-billion-parameter model was pretrained on 918,998 single-acquisition records and 60,302 multi-examination sets from 547 datasets spanning 18 anatomical regions, the whole body and seven imaging categories. VESALIUS performed better in all 118 reported head-to-head comparisons with 45 published methods under sparse-input conditions. From six brain magnetic resonance imaging (MRI) slices spaced 30 mm apart, peak signal-to-noise ratio (PSNR) was 4.77-6.35 dB higher than with three established methods. From three cardiac cine MRI views, left ventricular ejection fraction was estimated with a mean absolute error of 2.47 percentage points relative to automated measurements of complete examinations. Examination-level reliability scores correlated with observed PSNRs (Spearman's $ρ$=0.86-0.95 across 16 settings). In retrospective slice-selection experiments, two additional slices selected using model-derived scores reduced volume-measurement errors by up to 56% relative to largest-gap sampling. These findings establish a foundation for anatomical world modelling that connects what can be inferred about a patient with what should be observed next. Supplementary materials, an interactive demonstration and an introductory video are available on the project page: https://vesalius.pai-healthcare.com.",
-    "category": "Medical Imaging",
-    "source": "arXiv",
-    "published": "2026-12-03T02:13:15Z",
-    "updated": "2026-12-03T02:13:15Z",
-    "primary_category": "eess.IV",
-    "categories": [
-      "eess.IV",
-      "cs.AI"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.04833v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.04833v1"
-      }
-    ],
-    "score": 74,
-    "infographic": {
-      "key_insight": "VESALIUS infers a patient-specific anatomical representation from sparse medical images to predict unobserved views and support measurement and acquisition guidance.",
-      "clinical_relevance": "The model could support anatomical assessment from limited imaging and help prioritize additional views, but clinical benefit remains unproven.",
-      "method": [
-        "Uses a 1.4-billion-parameter generalist anatomical world model.",
-        "Pretrained on 918,998 single-acquisition records and 60,302 multi-examination sets across 547 datasets.",
-        "Predicts across space, imaging conditions and time, with reliability scoring and slice-selection guidance."
-      ],
-      "evidence_signal": "The abstract reports better performance in all 118 comparisons with 45 methods under sparse-input conditions, plus up to 56% lower volume-measurement errors with model-guided selection of two additional slices in retrospective experiments.",
-      "watch_item": "Prospective validation is needed to establish whether inferred anatomy and acquisition guidance remain reliable in clinical workflows.",
-      "hashtags": [
-        "#MedicalAI",
-        "#MedicalImaging",
-        "#WorldModels",
-        "#AnatomicalModeling",
-        "#ImagingResearch"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-a_generalist_world_model_of_human_anatomy_from_sparse_medical_observations",
-      "paper_title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
-      "paper_date": "2026-12-03",
-      "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-06T16:03:27",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-03-arxiv-cutivis_multimodal_decision_making_for_dermatological_disease_recognition_and_diagnostic_s",
-    "arxiv_id": "2612.05874v1",
-    "date": "2026-12-03",
-    "title": "Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support",
-    "authors": "Shuming Jiang, Hao Xie, Xiandong Li, Zheng Zhang, Yiyi Yao, Feng Tang",
-    "abstract": "Skin diseases are common, and patients often assess skin lesions themselves before deciding whether to seek medical care. We frame this initial assessment as a set of closed-ended questions about a dermatological photograph, each requiring an answer together with an associated confidence. In this work, we present Cutivis, the first decision model specialized for dermatology. It is obtained by further post-training JEV-27B-VL, a decision model built on the Qwen3.8-27B backbone. For each user-submitted image-based query, Cutivis computes a probability distribution over the candidate answers in a single causal forward pass. We evaluate Cutivis on six question types built from Derm1M: three in a multiple-choice format and three in a yes/no format. Extensive experiments demonstrate that our Cutivis achieves the highest overall accuracy in both formats and the best calibration across all reported calibration metrics. Moreover, under an answer-or-defer rule, Cutivis answers only the 50% of multiple-choice questions for which its predictions have the highest confidence, achieving 98.96% accuracy on this subset. For the remaining questions, it recommends clinical consultation. These findings suggest that confidence-guided responses could support dermatological triage and help patients with mild skin conditions assess and manage their symptoms.",
-    "category": "Diagnostics",
-    "source": "arXiv",
-    "published": "2026-12-03T15:09:29Z",
-    "updated": "2026-12-03T15:09:29Z",
-    "primary_category": "cs.CV",
-    "categories": [
-      "cs.CV",
-      "cs.AI",
-      "cs.CL"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.05874v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.05874v1"
-      }
-    ],
-    "score": 73,
-    "infographic": {
-      "key_insight": "Cutivis pairs dermatology image-question answers with confidence estimates, achieving 98.96% accuracy on the most-confident 50% of multiple-choice questions.",
-      "clinical_relevance": "Confidence-guided answering could support initial skin-image assessment, but clinical triage benefits remain unproven.",
-      "method": [
-        "Further post-trains JEV-27B-VL, built on the Qwen3.8-27B backbone, for dermatology.",
-        "Computes probabilities over candidate answers in a single causal forward pass.",
-        "Uses an answer-or-defer rule to recommend clinical consultation for lower-confidence questions."
-      ],
-      "evidence_signal": "Across six Derm1M-derived question types—three multiple-choice and three yes/no—Cutivis reported the highest overall accuracy in both formats and best calibration on all reported metrics.",
-      "watch_item": "Benchmark performance does not establish safety or reliability for real-world patient-submitted images; prospective clinical validation is needed.",
-      "hashtags": [
-        "#DermatologyAI",
-        "#MultimodalAI",
-        "#DiagnosticSupport",
-        "#ModelCalibration",
-        "#MedicalAIResearch"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-cutivis_multimodal_decision_making_for_dermatological_disease_recognition_and_diagnostic_s",
-      "paper_title": "Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support",
-      "paper_date": "2026-12-03",
-      "paper_category": "Diagnostics",
-      "generated_at": "2026-12-06T16:03:30",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-03-arxiv-implementation_variability_makes_sepsis_3_an_inconsistent_measuring_model_for_early_ai_pre",
-    "arxiv_id": "2612.05538v1",
-    "date": "2026-12-03",
-    "title": "Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data",
-    "authors": "Jan Mackensen, Michael Staniek, Yutong He, Verena Schneider-Lindner, Stefan Riezler",
-    "abstract": "Electronic health records (EHRs) have enabled AI-assisted early disease prediction. Most approaches apply consensus definitions to future clinical values and train models to predict the resulting labels from earlier observations. Using Sepsis-3 as example, we show that measurement variability limits consensus-based approaches. We distinguish variability in fundamental clinical measurements from implementation variability in derived measurement functions, including suspected infection (SI), organ dysfunction (OD), and sepsis onset. A variance component analysis of an inter-definition comparison identifies SI as primary contributor, followed by sepsis onset and OD. Similar patterns emerge when comparing Sepsis-3 implementations with site-specific expert labels. This disagreement propagates to machine learning: models trained on Sepsis-3 labels significantly underperform expert-trained models by up to 18 AUROC and 13 F1 points against ground-truth labels. Measurement variability has two consequences: Published AI results are difficult to compare because seemingly identical Sepsis-3 labels differ across studies. Discrepancies between Sepsis-3 and expert labels reduce predictive performance on site-specific ground-truth. We show that aligning implementations with expert labels reduces the gap to 3 AUROC points and 2 F1 points, however, there is no unique best definition for diagnostic and prognostic tasks. Thus, transparent reporting of implementations is essential for reproducibility and comparability in AI research.",
-    "category": "Clinical NLP",
-    "source": "arXiv",
-    "published": "2026-12-03T11:53:16Z",
-    "updated": "2026-12-03T11:53:16Z",
-    "primary_category": "cs.AI",
-    "categories": [
-      "cs.AI",
-      "cs.LG"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.05538v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.05538v1"
-      }
-    ],
-    "score": 72,
-    "infographic": {
-      "key_insight": "Different implementations of Sepsis-3 produce inconsistent labels, limiting comparability and reducing early AI prediction performance against site-specific expert labels.",
-      "clinical_relevance": "For clinical AI evaluation, how sepsis labels are constructed can substantially affect apparent performance and agreement with local expert assessments.",
-      "method": [
-        "Compared Sepsis-3 implementations and site-specific expert labels.",
-        "Used variance component analysis to assess suspected infection, organ dysfunction, and sepsis onset.",
-        "Evaluated prediction models trained on Sepsis-3 versus expert labels."
-      ],
-      "evidence_signal": "Suspected infection contributed most to label variability; Sepsis-3-trained models underperformed expert-trained models by up to 18 AUROC and 13 F1 points, with gaps reduced to 3 and 2 points after implementation alignment.",
-      "watch_item": "No single implementation was best for both diagnostic and prognostic tasks; transparent label definitions are essential for reproducible comparisons.",
-      "hashtags": [
-        "#ClinicalAI",
-        "#Sepsis",
-        "#EHR",
-        "#LabelVariability",
-        "#Reproducibility"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-implementation_variability_makes_sepsis_3_an_inconsistent_measuring_model_for_early_ai_pre",
-      "paper_title": "Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data",
-      "paper_date": "2026-12-03",
-      "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-06T16:03:31",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-03-arxiv-redefining_emergency_spinal_imaging_pathways_a_feasibility_study_using_synthetic_mri_from",
-    "arxiv_id": "2612.05332v1",
-    "date": "2026-12-03",
-    "title": "Redefining Emergency Spinal Imaging Pathways: A Feasibility Study using Synthetic MRI from CT in the Diagnosis of Cauda Equina Syndrome",
-    "authors": "Paul Banahan, Prateek Mathur, Jane Burns, Aonghus Lawlor, Peter MacMahon",
-    "abstract": "Suspected Cauda Equina Syndrome (CES) is a time-critical emergency in which delayed diagnosis and intervention can result in severe neurological harm. MRI is the reference standard for assessment, but access may be limited by scanner availability, acquisition time, cost, and patient-specific constraints. CT is more widely available in emergency settings, but the soft-tissue information required to support diagnostic and surgical decision-making in suspected CES may not be reliably available from CT alone. This creates an unmet clinical need for approaches that bridge accessible CT imaging and MRI-level anatomical information. We present a pilot feasibility study of synthetic MRI generation from CT using a real-world emergency spine imaging dataset. Our contributions are threefold: first, we evaluate representative off-the-shelf generative paradigms, including paired GAN-based translation, diffusion-based synthesis, unpaired translation, and bridge-diffusion approaches; second, we assess outputs using quantitative metrics spanning pixel fidelity, structural similarity, perceptual similarity, and distributional similarity; and third, we conduct a blinded, randomised comparative reader study evaluating overall quality, anatomical plausibility, pathological clarity, and model preference. Our findings demonstrate the technical feasibility of CT-to-MRI synthesis in this constrained clinical setting, while highlighting discrepancies between quantitative metrics and expert judgement. These results support further investigation of synthetic MRI as a feasible adjunct for addressing the unmet need for MRI-like information in emergency spine imaging pathways.",
-    "category": "Medical Imaging",
-    "source": "arXiv",
-    "published": "2026-12-03T09:27:05Z",
-    "updated": "2026-12-03T09:27:05Z",
-    "primary_category": "cs.CV",
-    "categories": [
-      "cs.CV"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.05332v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.05332v1"
-      }
-    ],
-    "score": 72,
-    "infographic": {
-      "key_insight": "This pilot study supports the technical feasibility of generating synthetic MRI from emergency spine CT, but does not establish diagnostic reliability for cauda equina syndrome.",
-      "clinical_relevance": "Synthetic MRI could potentially add MRI-like anatomical information when emergency MRI access is limited, pending further validation.",
-      "method": [
-        "Compared paired GAN, diffusion, unpaired translation, and bridge-diffusion approaches.",
-        "Evaluated pixel fidelity, structural similarity, perceptual similarity, and distributional similarity.",
-        "Used a blinded, randomised reader study to assess quality, anatomy, pathological clarity, and model preference."
-      ],
-      "evidence_signal": "Evaluation used a real-world emergency spine imaging dataset and expert readers, with discrepancies between quantitative metrics and expert judgement; the abstract reports no sample size or numerical results.",
-      "watch_item": "Diagnostic accuracy and safety require validation before synthetic MRI can inform clinical decisions or substitute for reference-standard MRI.",
-      "hashtags": [
-        "#MedicalImaging",
-        "#SyntheticMRI",
-        "#GenerativeAI",
-        "#CaudaEquinaSyndrome",
-        "#EmergencyRadiology"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-redefining_emergency_spinal_imaging_pathways_a_feasibility_study_using_synthetic_mri_from",
-      "paper_title": "Redefining Emergency Spinal Imaging Pathways: A Feasibility Study using Synthetic MRI from CT in the Diagnosis of Cauda Equina Syndrome",
-      "paper_date": "2026-12-03",
-      "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-06T16:03:33",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-03-arxiv-trace_continual_learning_for_pretrained_ecg_foundation_models",
-    "arxiv_id": "2612.05106v1",
-    "date": "2026-12-03",
-    "title": "TRACE: Continual Learning for Pretrained ECG Foundation Models",
-    "authors": "Wenhao Zhao, Kanglei Zhou, Yuyang Miao, Liyuan Wang",
-    "abstract": "Electrocardiogram (ECG) foundation models have shown strong transferability, yet real clinical deployment requires continual learning (CL) of evolving diagnostic labels, patient populations, and acquisition conditions. In this work, we study replay-free multi-label CL for pretrained ECG foundation models, where new diagnoses arrive sequentially and historical ECG records cannot be stored. Our analysis shows that this setting differs from classical vision-oriented pretrained CL: task-level prompts are too coarse for highly similar ECG diagnoses, frozen analytic classifiers provide stable but incomplete boundaries, and representation drift disrupts fine-grained waveform discrimination. Motivated by these findings, we propose Task-invariant Representation Augmentation for Continual ECG Diagnosis (TRACE). TRACE enriches frozen foundation representations with clinical morphology and lead-resolved multiscale waveform priors while maintaining a shared feature space throughout the task stream. It further introduces two analytic operating-point strategies: rank-preserving target-balanced regression for default decisions and label-wise operating-point refinement for final multi-label predictions. Experiments on a variety of ECG benchmarks and pretrained backbones show that TRACE consistently improves Macro-AUC and multi-label decision quality over representative CL baselines (e.g., improving Macro-AUC by 6.09-8.28 points on HuBERT-ECG).",
-    "category": "Diagnostics",
-    "source": "arXiv",
-    "published": "2026-12-03T06:55:26Z",
-    "updated": "2026-12-03T06:55:26Z",
-    "primary_category": "cs.LG",
-    "categories": [
-      "cs.LG"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.05106v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.05106v1"
-      }
-    ],
-    "score": 72,
-    "infographic": {
-      "key_insight": "TRACE improves continual learning of new ECG diagnoses without storing historical ECG records by augmenting frozen foundation-model representations with waveform-informed features.",
-      "clinical_relevance": "The approach could help ECG AI adapt to evolving diagnostic labels and clinical settings while reducing reliance on retaining past patient recordings.",
-      "method": [
-        "Augment frozen representations with clinical morphology and lead-resolved, multiscale waveform priors.",
-        "Maintain a shared feature space across sequential learning tasks.",
-        "Use rank-preserving, target-balanced regression and label-wise operating-point refinement for multi-label predictions."
-      ],
-      "evidence_signal": "Across multiple ECG benchmarks and pretrained backbones, TRACE improved Macro-AUC and multi-label decision quality over representative continual-learning baselines, including 6.09–8.28 Macro-AUC points on HuBERT-ECG.",
-      "watch_item": "The abstract does not establish prospective clinical performance or how operating-point refinement generalizes across deployment settings.",
-      "hashtags": [
-        "#ECG",
-        "#ContinualLearning",
-        "#FoundationModels",
-        "#MedicalAI",
-        "#CardiologyResearch"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-trace_continual_learning_for_pretrained_ecg_foundation_models",
-      "paper_title": "TRACE: Continual Learning for Pretrained ECG Foundation Models",
-      "paper_date": "2026-12-03",
-      "paper_category": "Diagnostics",
-      "generated_at": "2026-12-06T16:03:35",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-30-medrxiv-real_questions_real_answers_expert_evaluation_of_a_retrieval_augmented_medical_ai_agent_on",
-    "doi": "10.64898/2026.11.30.26369044",
-    "date": "2026-11-30",
-    "title": "Real questions, real answers: expert evaluation of a retrieval-augmented medical AI agent on randomly sampled general practice questions in France (ASIMOV-Pilot)",
-    "authors": "Martin, G. L.; Thiebaud, P.-C.; Joseph, J.-P.; Berdai, D.; Letinier, L.",
-    "abstract": "Abstract/SummaryO_ST_ABSObjectivesC_ST_ABSMost evaluations of generative artificial intelligence (AI) decision support used by healthcare professionals are based on questions or clinical scenarios in English. To our knowledge, no study has assessed such tools on the questions that French healthcare professionals actually ask. We assessed the quality of the answers of MedGPT, a retrieval-augmented medical AI agent, to real general practice questions asked by its users. Study Design and SettingWe included anonymised questions posted on MedGPT by healthcare professionals from January to May 2026. MedGPTs answers are based on over 200 reference materials, including French national guidance and learned-society guidelines. Each answer was independently assessed for clinical utility, completeness and for errors and hallucinations by three senior physicians. Answers with at least one potentially severe rating were then reviewed jointly by the three physicians. The main outcome measure was a \"clinically acceptable answer\", defined as useful, at least nearly complete, and which did not contain any major error or major hallucination. ResultsWe included 150 question-answer pairs, among which 144 were analysed (432 assessments). Most questions concerned treatment (56% of assessments) or diagnosis (34%). Following adjudication, 132/143 (92.3%, 95% CI 86.8-95.7) answers were deemed clinically acceptable. No major error was confirmed (0/144, 95% CI 0-2.6). One answer contained a major hallucination and another was potentially dangerous because of how it prioritised its advice. The proportion of answers rated useful and exhaustive decreased with the complexity of the questions (77% to 54% of assessments), whereas the proportion of acceptable answers remained stable. ConclusionIn this evaluation of a medical AI agent on real questions from French healthcare professionals, most answers were clinically acceptable and potentially severe problems were rare. As performance approaches a ceiling, evaluations based solely on the quality of answers to clinical questions are likely to become increasingly unable to differentiate between tools. The next step is therefore to assess their impact on clinical decision-making. Plain language summaryDuring consultations, doctors and other healthcare professionals have questions and many of these remain unanswered due to the time required for searching. Artificial intelligence (AI) assistants that answer questions in plain language are widely used for this purpose. However, most studies so far have tested AI on exam questions or made-up scenarios, in English, and none had studied the questions that French professionals actually ask. We randomly selected 150 real questions that French healthcare professionals had asked MedGPT, an AI assistant that builds its answers from official and scientific documents. Of these, 144 could be analysed. Each answer was independently judged by three experienced physicians. Most questions were related to diagnosis and treatment. Approximately 92% of the answers were considered clinically acceptable, that is useful and without major error or hallucination. A serious problem was confirmed in two answers. Answers to complex questions were less exhaustive. As most answers were already good, future studies should assess whether these answers help professionals make better decisions. What is new?O_ST_ABSKey findingsC_ST_ABSO_LIIn a random sample of 150 real general practice questions from French healthcare professionals, 92.3% of the answers of a retrieval-augmented medical AI agent were clinically acceptable after adjudication by three senior physicians. C_LIO_LISix answers (4.2%) received a potentially severe rating from at least one reviewer. Adjudication confirmed a potentially severe problem in two of them. C_LIO_LIFor complex questions, answers were less likely to be exhaustive. C_LI What this adds to what is knownO_LITo our knowledge, no study had evaluated a generative AI tool on the questions that French healthcare professionals ask in practice, against French guidelines and drug labels. C_LI What is the implication and what should change now?O_LIRetrieval-augmented AI agents grounded in national references can answer most real general practice questions acceptably, but rare potentially severe failures remain hard to detect. C_LIO_LIEvaluation of medical AI should progress from the quality of single answers (Answer) to the effect of answers on clinicians decisions (Assist), then to tools that carry out tasks (Agent). C_LI",
-    "category": "Health Systems",
-    "source": "medRxiv",
-    "published": "2026-11-30",
-    "updated": "2026-11-30",
-    "primary_category": "health informatics",
-    "categories": [
-      "health informatics"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369044v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369044v1.full.pdf"
-      }
-    ],
-    "score": 71,
-    "infographic": {
-      "key_insight": "In this French general-practice evaluation, 92.3% of adjudicated MedGPT answers met the study’s definition of clinical acceptability.",
-      "clinical_relevance": "The findings suggest potential value for clinician-facing information support, but do not establish improved patient outcomes or safety in routine care.",
-      "method": [
-        "Sampled 150 anonymised question–answer pairs from healthcare professionals using MedGPT; 144 were analysed.",
-        "MedGPT retrieved information from over 200 reference materials, including French national and specialty guidelines.",
-        "Three senior physicians independently assessed utility, completeness, errors and hallucinations, then jointly reviewed potentially severe issues."
-      ],
-      "evidence_signal": "After adjudication, 132/143 answers were clinically acceptable (92.3%; 95% CI 86.8–95.7); no major error was confirmed among 144 answers, but one major hallucination and one potentially dangerous prioritisation were identified.",
-      "watch_item": "This small, answer-level evaluation does not establish real-world clinical impact, and the abstract reports different denominators for acceptability and major errors.",
-      "hashtags": [
-        "#MedicalAI",
-        "#RetrievalAugmentedGeneration",
-        "#GeneralPractice",
-        "#ClinicalAIEvaluation",
-        "#PatientSafety"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-30-medrxiv-real_questions_real_answers_expert_evaluation_of_a_retrieval_augmented_medical_ai_agent_on",
-      "paper_title": "Real questions, real answers: expert evaluation of a retrieval-augmented medical AI agent on randomly sampled general practice questions in France (ASIMOV-Pilot)",
-      "paper_date": "2026-11-30",
-      "paper_category": "Health Systems",
-      "generated_at": "2026-12-06T16:03:37",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-30-medrxiv-evaluation_of_large_language_models_for_clinical_decision_support_in_emergency_medicine_a",
-    "doi": "10.64898/2026.11.29.26368995",
-    "date": "2026-11-30",
-    "title": "Evaluation of Large Language Models for Clinical Decision Support in Emergency Medicine: A study of contextual awareness, safety, and accuracy in Tanzania",
-    "authors": "Mapunda, E. G.; Mussa, R. Y.; Woodbury, S.; Sonnay, Y.; Mfinanga, J.; Kalabashanga, A.; Mahende, M. K.; Mfinanga, P.; Masanja, M.; Ntracha, A.; Essuman, W.; Ahumuza, P.; Duron, B.; Henriet, M.; Azgaoui, O. Z.; Rousset, V.; Elhassan, F.; Srinath, S.; Lipsitz, S.; Semrau, K. E. A.; Klein, L.; Mhalu, G.; Keitel, K.; Hartley, M.-A.; Kulunkina, A.; Sawe, H. R.; Clinical Expert Group, h.",
-    "abstract": "Large language models (LLMs) could support clinical decision-making in emergency care, where decisions are time-critical and errors costly. They may be most valuable in low- and middle-income countries, where specialist emergency physicians are scarce. However, most LLMs are trained on data from high-resource settings, evidence remains limited on their performance in emergency scenarios that reflect local resource constraints. In a fully crossed repeated-measures comparative evaluation in Dar es Salaam, Tanzania (December 2025), 35 clinicians with emergency care experience (74% emergency physicians) wrote care plans for 263 hypothetical emergency vignettes reflecting local guidelines and resources. Five LLMs (GPT-5.2, GPT-OSS-120B, Meditron-CHUV, DeepSeek-V3.2, MedGemma-27B) generated plans for the same vignettes. Six clinicians per vignette compared plans side by side, with source labels concealed, scoring each on ten domains (-2 to +2). Go/no-go criteria were a mean score above zero on every domain and safety non-inferior to clinicians (margin -0.2), analyzed with mixed-effects models. All five LLMs met both criteria. GPT-5.2, Meditron-CHUV and GPT-OSS-120B scored highest on most domains and were rated significantly safer than clinicians; DeepSeek-V3.2 and MedGemma-27B were similar to clinicians. The top three also won 61-65% of head-to-head comparisons, versus less than 42% for the other models and clinicians (35% ties). All models scored lowest on context seeking and uncertainty management, the domains on which reviewers agreed least. After participating, clinicians reported higher trust in LLM outputs (2.9 to 3.8 on a 6-point scale, p<0.001), while their reported vigilance in reviewing outputs was unchanged (3.8 to 4.0, p>0.05). On hypothetical emergency cases in Tanzania, several LLMs, including two open-weights models, were rated as safe as or safer than clinicians, supporting progression to evaluation on real-world data. As clinicians plans may have been recognizable, this does not show LLMs outperforming clinicians in practice. Weaknesses in context seeking and uncertainty management need attention before clinical use. Key messagesO_ST_ABSWhat is already known on this topicC_ST_ABSO_LILarge language models perform well on medical licensing examinations and in emergency care evaluations from high-resource settings. C_LIO_LIMost large language models are trained on data from high-resource settings, so their recommendations may be infeasible or unsafe where resources are limited. C_LIO_LIEvidence from African medical benchmarks and emergency-scenario evaluations is emerging, but the performance of LLM-generated care plans under Tanzanian emergency-care guidelines and resource constraints remains insufficiently characterized. C_LI What this study addsO_LIOn 263 emergency vignettes developed for Tanzania, all five LLMs met prespecified performance and safety thresholds, and three, including two open-weights models, were rated safer than clinician-written care plans. C_LIO_LIAll models performed worst at seeking missing clinical context and managing uncertainty, the domains on which clinician reviewers also agreed least. C_LIO_LIParticipants reported higher trust in LLM outputs after the evaluation. No statistically significant change was detected in self-reported vigilance, which was already high at baseline. C_LI How this study might affect research, practice, or policyO_LIEvaluation frameworks such as MOOVE, which are clinician-led, specific to the local context and phased, can generate the local evidence the WHO calls for before LLMs are used in clinical care. C_LIO_LIOpen-weights models that perform as well as proprietary ones could let low- and middle-income countries deploy and govern clinical AI locally, at lower cost. C_LIO_LIThe next step is validation on real-world patient data, with particular attention to how models handle incomplete information and whether clinicians stay vigilant as their trust grows. C_LI",
-    "category": "Clinical NLP",
-    "source": "medRxiv",
-    "published": "2026-11-30",
-    "updated": "2026-11-30",
-    "primary_category": "emergency medicine",
-    "categories": [
-      "emergency medicine"
-    ],
-    "links": [
-      {
-        "title": "medRxiv",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26368995v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26368995v1.full.pdf"
-      }
-    ],
-    "score": 71,
-    "infographic": {
-      "key_insight": "All five LLMs met prespecified performance and safety criteria on hypothetical Tanzanian emergency cases, with three rated safer than clinician-written plans.",
-      "clinical_relevance": "The findings support real-world evaluation of LLM decision support in resource-constrained emergency care, not clinical deployment or claims of superiority in practice.",
-      "method": [
-        "Compared five LLMs with plans written by 35 clinicians across 263 locally grounded emergency vignettes.",
-        "Six clinicians per vignette assessed source-concealed plans across ten domains.",
-        "Applied mixed-effects models and prespecified domain-score and safety non-inferiority criteria."
-      ],
-      "evidence_signal": "GPT-5.2, Meditron-CHUV and GPT-OSS-120B received significantly higher safety ratings than clinicians; DeepSeek-V3.2 and MedGemma-27B received similar ratings.",
-      "watch_item": "Hypothetical cases and potentially recognizable clinician plans limit real-world conclusions; context seeking and uncertainty management were the weakest domains.",
-      "hashtags": [
-        "#ClinicalNLP",
-        "#EmergencyMedicine",
-        "#AIEvaluation",
-        "#GlobalHealth",
-        "#PatientSafety"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-30-medrxiv-evaluation_of_large_language_models_for_clinical_decision_support_in_emergency_medicine_a",
-      "paper_title": "Evaluation of Large Language Models for Clinical Decision Support in Emergency Medicine: A study of contextual awareness, safety, and accuracy in Tanzania",
-      "paper_date": "2026-11-30",
-      "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-06T16:03:39",
+      "generated_at": "2026-12-07T20:22:07",
       "generator": "openai"
     }
   }
