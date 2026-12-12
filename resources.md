@@ -1,6 +1,6 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-12-11
+Generated: 2026-12-12
 Public site: https://dutoaa.github.io/medicine-ai-progress/
 
 ## 1. PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale
@@ -115,7 +115,15 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.16005v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-comel_core_entity_driven_medical_knowledge_extraction_with_large_language_models_infographic.json
 
-## 15. MedSliM: Adaptive Routing of Heterogeneous 2D Foundation Model Features for Volumetric Representation Learning in Medicine
+## 15. Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge
+
+- Date: 2026-12-09
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.15914v1
+- PDF: https://arxiv.org/pdf/2612.15914v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-09-arxiv-accelerating_qsar_modeling_with_human_ai_collaboration_a_case_study_from_a_computational_b_infographic.json
+
+## 16. MedSliM: Adaptive Routing of Heterogeneous 2D Foundation Model Features for Volumetric Representation Learning in Medicine
 
 - Date: 2026-12-09
 - Category: Medical Imaging
@@ -123,7 +131,7 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.14169v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-09-arxiv-medslim_adaptive_routing_of_heterogeneous_2d_foundation_model_features_for_volumetric_repr_infographic.json
 
-## 16. A reliable AI-powered Kaplan-Meier estimator
+## 17. A reliable AI-powered Kaplan-Meier estimator
 
 - Date: 2026-12-10
 - Category: Medical Imaging
@@ -131,7 +139,7 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.17321v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-a_reliable_ai_powered_kaplan_meier_estimator_infographic.json
 
-## 17. Do LLMs Notice Implausible Tabular Values During Prediction?
+## 18. Do LLMs Notice Implausible Tabular Values During Prediction?
 
 - Date: 2026-12-10
 - Category: Health Systems
@@ -139,7 +147,7 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.17152v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-do_llms_notice_implausible_tabular_values_during_prediction_infographic.json
 
-## 18. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence
+## 19. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence
 
 - Date: 2026-12-10
 - Category: Health Systems
@@ -147,18 +155,10 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.16318v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-lingsante_3_1_flash_pushing_the_frontier_of_medical_intelligence_infographic.json
 
-## 19. ProstCam: Interpretable Prostate Cancer Detection in Micro-Ultrasound under Weak Concept Supervision
+## 20. ProstCam: Interpretable Prostate Cancer Detection in Micro-Ultrasound under Weak Concept Supervision
 
 - Date: 2026-12-07
 - Category: Medical Imaging
 - Source: arXiv - https://arxiv.org/abs/2612.10694v1
 - PDF: https://arxiv.org/pdf/2612.10694v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-07-arxiv-prostcam_interpretable_prostate_cancer_detection_in_micro_ultrasound_under_weak_concept_su_infographic.json
-
-## 20. How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns
-
-- Date: 2026-12-10
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.16910v1
-- PDF: https://arxiv.org/pdf/2612.16910v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-how_much_eeg_is_in_an_eeg_foundation_model_a_first_principles_measure_of_what_pretraining_infographic.json
