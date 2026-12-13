@@ -1,19 +1,19 @@
 {
-  "key_insight": "Medical-imaging deployment monitors can miscalibrate alarms when thresholds are set using patients already seen by either the model or the monitoring score.",
-  "clinical_relevance": "Unreliable alarm rates may undermine deployment monitoring even for in-distribution images from new patients.",
+  "key_insight": "Medical imaging OOD monitors can misfire on new patients when their alarm thresholds are calibrated on patients already seen by the model or scoring method.",
+  "clinical_relevance": "Patient overlap can distort deployment alerts, so apparent calibration on familiar patients may not translate to reliable monitoring of new patients.",
   "method": [
-    "Compared monitor calibration on previously seen patients versus patients held out from both model and score fitting.",
-    "Evaluated frozen foundation models and fine-tuned backbones to separate score-fitting and model-training overlap.",
-    "Measured coverage variability across calibration draws and patients."
+    "Evaluated patient-overlap effects on OOD scores and alarm thresholds across medical imaging datasets.",
+    "Separated leakage from score fitting and backbone fine-tuning.",
+    "Tested calibration on patients unseen by both the model and score, including variability across calibration draws."
   ],
-  "evidence_signal": "Across 16 dataset–backbone–score combinations, patient-held-out calibration achieved median coverage of 94–96%; a capsule-endoscopy monitor calibrated on seen videos instead flagged about 37% of new-patient ID frames against a 5% target.",
-  "watch_item": "Near-target median coverage does not guarantee reliable individual calibrations: 5th-percentile coverage across draws fell to 61% for Camelyon17 CNNs and 75% for capsule CNNs.",
+  "evidence_signal": "In capsule endoscopy, a nominal 5% alarm threshold flagged about 37% of new-patient ID frames; patient-held-out calibration achieved median coverage of 94–96% across 16 dataset–backbone–score combinations.",
+  "watch_item": "Near-target median coverage can hide substantial variability: individual calibration draws may fall well short, especially with correlated images from the same patient.",
   "hashtags": [
+    "#MedicalAI",
     "#MedicalImaging",
     "#OODDetection",
     "#PatientLevelSplits",
-    "#ModelCalibration",
-    "#AIValidation"
+    "#ModelCalibration"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging",
   "paper_date": "2026-12-10",
   "paper_category": "Medical Imaging",
-  "generated_at": "2026-12-12T22:50:18",
+  "generated_at": "2026-12-13T22:25:42",
   "generator": "openai"
 }

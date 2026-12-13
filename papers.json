@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-08-medrxiv-ai_assisted_pneumonia_detection_localisation_and_report_generation_from_chest_x_rays",
+    "doi": "10.64898/2026.03.20.26348879",
+    "date": "2026-12-08",
+    "title": "AI-Assisted Pneumonia Detection, Localisation and Report Generation from Chest X-rays",
+    "authors": "Boiardi, F. E.; Kusuma, A. V. P.; Agarwal, G.; Murchison, A. G.; Chen, M.; Lain, A. D.; Posma, J. M.",
+    "abstract": "Pneumonia detection in chest X-rays (CXRs) is complicated by high inter-observer variability and overlapping radiographic patterns. While deep learning (DL) solutions show promise, limitations in generalisability and explainability hinder clinical adoption. We address these challenges by introducing a holistic DL-based computer-aided diagnosis (CAD) pipeline for pneumonia detection, localisation, and structured report generation from CXRs. We curated the largest composite of publicly available CXRs to date (N=935,961), of which [Formula] with high-quality labels were used for training. MIMIC-CXR radiology reports were relabelled using a local large language model (LLM), positing that LLM-derived pneumonia labels would yield higher diagnostic sensitivity than the provided rule-based natural language processing (rNLP) labels. DenseNet-121 classifiers were trained on four configurations: MIMIC-CXR (rNLP), MIMIC-CXR (LLM), and each supplemented with VinDr-CXR data. Gradient-weighted Class Activation Mapping (Grad-CAM) provided visual explainability and lung zone-based localisation. LLM-driven relabelling significantly improved human-label agreement (96.5% vs 72.5%, P=1.66 x 10-11). The best-performing model (MIMIC-CXR (LLM) + VinDr-CXR) achieved 82.08% sensitivity and 81.97% precision, surpassing both radiologist sensitivity ranges (64-77.7%) and CheXNets pneumonia F1-score (43.5%). Grad-CAM localisation attained a moderate F1-score of 52.9% (sensitivity=65.7%, precision=44.3%), confirming focus alignment with pathological lung regions while highlighting areas for refinement. Secondary radiologist double-reading of 250 images demonstrated higher agreement between radiologists and the model than between radiologists. These findings demonstrate that LLM-driven label curation, combined with DL, can exceed conventional rNLP and radiologist performance, advancing high-quality data integration in predictive medical imaging. Clinically, our pipeline offers rapid triage, automated report drafting, and real-time pneumonia surveillance; tools that can streamline radiology workflows and mitigate diagnostic errors.",
+    "category": "Medical Imaging",
+    "source": "medRxiv",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "primary_category": "radiology and imaging",
+    "categories": [
+      "radiology and imaging"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.03.20.26348879v2"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.03.20.26348879v2.full.pdf"
+      }
+    ],
+    "score": 96,
+    "infographic": {
+      "key_insight": "LLM-based training-label curation improved agreement with human labels and supported a pneumonia detection model achieving 82.08% sensitivity and 81.97% precision.",
+      "clinical_relevance": "The research pipeline could support chest X-ray triage, pneumonia localisation and report drafting, but clinical benefit remains unproven.",
+      "method": [
+        "Relabelled MIMIC-CXR reports using a local LLM versus rule-based NLP.",
+        "Trained DenseNet-121 classifiers with and without added VinDr-CXR data.",
+        "Used Grad-CAM for visual explanations and lung-zone localisation within a report-generation pipeline."
+      ],
+      "evidence_signal": "From a curated pool of 935,961 X-rays, an unspecified high-quality-labelled subset supported training; LLM labels achieved 96.5% human-label agreement versus 72.5% for rule-based labels, and 250 images underwent radiologist double-reading.",
+      "watch_item": "Localisation remained moderate (F1 52.9%); generalisability and real-world workflow benefits require further validation.",
+      "hashtags": [
+        "#MedicalAI",
+        "#ChestXray",
+        "#PneumoniaDetection",
+        "#LabelCuration",
+        "#ExplainableAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-08-medrxiv-ai_assisted_pneumonia_detection_localisation_and_report_generation_from_chest_x_rays",
+      "paper_title": "AI-Assisted Pneumonia Detection, Localisation and Report Generation from Chest X-rays",
+      "paper_date": "2026-12-08",
+      "paper_category": "Medical Imaging",
+      "generated_at": "2026-12-13T22:25:22",
+      "generator": "openai"
+    }
+  },
+  {
     "id": "2026-12-08-arxiv-pm1_a_multimodal_foundation_model_for_genomes_phenotypes_and_images_at_biobank_scale",
     "arxiv_id": "2612.12226v1",
     "date": "2026-12-08",
@@ -25,21 +78,21 @@
         "url": "https://arxiv.org/pdf/2612.12226v1"
       }
     ],
-    "score": 97,
+    "score": 92,
     "infographic": {
       "key_insight": "PM1 learns shared patient representations from genetic, clinical, and imaging data, improving prediction over unimodal baselines and competing methods despite incomplete modality coverage.",
-      "clinical_relevance": "Integrating these data types could support precision-medicine research on ocular and systemic traits, but clinical utility is not established by the abstract.",
+      "clinical_relevance": "Integrating these data types could support research into ocular and systemic traits, but clinical utility remains unestablished.",
       "method": [
         "Modality-specific encoders feed a shared transformer backbone.",
-        "A pathway-based genotype encoder compresses genetic variation while preserving trait-relevant information.",
-        "Missingness-robust contrastive learning aligns patient representations across available modalities."
+        "A pathway-based genotype encoder compresses genetic variation into trait-relevant representations.",
+        "A missingness-robust contrastive loss enables learning from incomplete patient data."
       ],
-      "evidence_signal": "Evaluated using data from 337,129 UK Biobank participants, with fewer than 14% having complete modality coverage, across phenotype prediction, conditional image generation, and attribution analyses.",
-      "watch_item": "The abstract does not report external validation, leaving generalizability beyond UK Biobank uncertain.",
+      "evidence_signal": "PM1 was developed using 337,129 UK Biobank participants and evaluated on phenotype prediction, conditional image generation, and attribution analyses; fewer than 14% had complete modality coverage.",
+      "watch_item": "The abstract does not establish external validation or readiness for clinical deployment beyond the UK Biobank setting.",
       "hashtags": [
         "#MultimodalAI",
-        "#PrecisionMedicine",
         "#FoundationModels",
+        "#PrecisionMedicine",
         "#MedicalImaging",
         "#Genomics"
       ],
@@ -49,7 +102,7 @@
       "paper_title": "PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale",
       "paper_date": "2026-12-08",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-12T22:50:06",
+      "generated_at": "2026-12-13T22:25:24",
       "generator": "openai"
     }
   },
@@ -79,22 +132,22 @@
         "url": "https://arxiv.org/pdf/2612.10515v1"
       }
     ],
-    "score": 92,
+    "score": 87,
     "infographic": {
-      "key_insight": "BioMedEureka uses real-world clinical outcomes as reinforcement-learning rewards to discover patient subgroups and candidate biological mechanisms associated with survival.",
-      "clinical_relevance": "The framework could generate hypotheses for biomarker-guided oncology research, but its findings do not establish treatment benefit or support clinical decisions.",
+      "key_insight": "BioMedEureka uses reinforcement learning rewarded by real-world clinical outcomes to discover patient subgroups and candidate biological mechanisms.",
+      "clinical_relevance": "Its findings could guide research on cancer prognosis and treatment-response differences, but do not establish treatment recommendations.",
       "method": [
-        "Analyze multimodal patient data, including clinical records, laboratory values, genomics, and pathology-derived features.",
-        "Use outcome-based reinforcement learning to improve an LLM’s search for survival-associated patient subgroups.",
-        "Assess statistical support and search scientific literature for previously reported associations."
+        "Explore multimodal clinical, laboratory, genomic and pathology-derived patient data.",
+        "Reward an open-weight language model for finding statistically supported survival associations.",
+        "Search scientific literature for prior reports of discovered associations."
       ],
-      "evidence_signal": "In 51 cancer type–treatment cohorts drawn from over 36,000 patients, the authors report more than twice as many statistically supported associations as frontier-model comparators, with 82% lacking prior reports in their literature search.",
-      "watch_item": "Observational associations may reflect confounding; independent validation and prospective evaluation are needed before clinical use.",
+      "evidence_signal": "Across 51 cancer–treatment cohorts drawn from over 36,000 patients, the abstract reports more than twice as many supported associations as frontier-model comparators and no prior report for 82% of discoveries.",
+      "watch_item": "Observational survival associations may reflect confounding and require independent validation before clinical use.",
       "hashtags": [
+        "#BiomedicalAI",
         "#ClinicalNLP",
-        "#AIInMedicine",
         "#RealWorldData",
-        "#PrecisionOncology",
+        "#CancerResearch",
         "#ReinforcementLearning"
       ],
       "model": "gpt-6.1-sol",
@@ -103,7 +156,7 @@
       "paper_title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
       "paper_date": "2026-12-07",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-12T22:50:09",
+      "generated_at": "2026-12-13T22:25:26",
       "generator": "openai"
     }
   },
@@ -133,23 +186,23 @@
         "url": "https://arxiv.org/pdf/2612.16976v1"
       }
     ],
-    "score": 89,
+    "score": 84,
     "infographic": {
-      "key_insight": "OmniPathBench shows that overall scores and H&E-focused testing can mask substantial differences in pathology MLLM performance across modalities and tasks.",
-      "clinical_relevance": "Modality- and task-specific evaluation can better characterize potential pathology applications, but benchmark performance does not establish clinical readiness.",
+      "key_insight": "OmniPathBench shows that pathology MLLM performance varies substantially by modality and task, making H&E-focused evaluation and pooled scores insufficient.",
+      "clinical_relevance": "Modality- and task-specific evaluation can reveal capability gaps relevant to pathology workflows, without establishing readiness for clinical use.",
       "method": [
-        "Built a benchmark spanning 11 pathology modalities in four visual-evidence groups.",
-        "Covered 15 tasks across Perception, Diagnosis, and Clinical Decision Support.",
-        "Used PathVQALoop to iteratively refine question–answer construction using audit feedback."
+        "Benchmark 11 pathology modalities across four visual-evidence groups.",
+        "Assess 15 tasks spanning Perception, Diagnosis, and Clinical Decision Support.",
+        "Use PathVQALoop to iteratively improve question construction through automated audit feedback."
       ],
-      "evidence_signal": "Evaluation of 11 MLLMs and three medical agents on 5,662 images and 8,386 questions found Gemini-3.1-Pro scored highest overall at 58.20%, with all systems performing better on Perception than Diagnosis.",
-      "watch_item": "The abstract does not establish prospective clinical validity; aggregate benchmark scores should not be interpreted as evidence of safe diagnostic deployment.",
+      "evidence_signal": "Evaluation on 5,662 images and 8,386 questions covered 11 MLLMs and three medical agents; Gemini-3.1-Pro led at 58.20% overall, and all systems performed better on Perception than Diagnosis.",
+      "watch_item": "Benchmark performance does not establish clinical safety or effectiveness; real-world workflow validation remains necessary.",
       "hashtags": [
         "#OmniPathBench",
-        "#PathologyAI",
+        "#DigitalPathology",
         "#MultimodalAI",
-        "#MedicalAIEvaluation",
-        "#ClinicalAI"
+        "#MedicalAI",
+        "#AIEvaluation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -157,7 +210,7 @@
       "paper_title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
       "paper_date": "2026-12-10",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-12T22:50:12",
+      "generated_at": "2026-12-13T22:25:28",
       "generator": "openai"
     }
   },
@@ -187,21 +240,21 @@
         "url": "https://arxiv.org/pdf/2612.15061v1"
       }
     ],
-    "score": 84,
+    "score": 79,
     "infographic": {
-      "key_insight": "Near-perfect AI performance on the Bonn EEG dataset did not translate to epilepsy classification in new participants.",
-      "clinical_relevance": "High Bonn benchmark scores should not be treated as evidence that an AI system can diagnose epilepsy from routine scalp EEG.",
+      "key_insight": "Near-perfect AI performance on the Bonn EEG dataset did not translate into epilepsy diagnosis in new participants.",
+      "clinical_relevance": "High benchmark accuracy alone does not establish that an EEG model can diagnose epilepsy in clinical practice.",
       "method": [
-        "Trained 10 open-source models to distinguish healthy from interictal Bonn EEG using 10-fold cross-validation.",
-        "Tested transfer to independent scalp EEG from 10 participants: five with epilepsy and five controls.",
-        "Trained models on 20 clinical participants, comparing testing on new segments from those participants versus held-out participants."
+        "Compared 10 open-source models: four feature-based classifiers and six neural networks.",
+        "Trained on healthy versus interictal Bonn EEG and tested on independent clinical scalp EEG.",
+        "Compared clinical EEG testing on training participants versus held-out participants."
       ],
-      "evidence_signal": "All models achieved Bonn AUCs of 0.99–1.00 but only 0.30–0.38 on independent clinical EEG; clinical-data training yielded up to 97.0% accuracy with participant overlap versus 42.7–49.0% in held-out participants.",
-      "watch_item": "Bonn confounds diagnosis with recording modality and permits participant leakage; the independent test cohort was also small, limiting precision.",
+      "evidence_signal": "All models achieved Bonn AUCs of 0.99–1.00, but accuracy fell to 36.0–43.5% on independent clinical EEG; clinical-trained models reached up to 97.0% with participant overlap versus 42.7–49.0% on new participants.",
+      "watch_item": "Bonn confounds diagnosis with recording modality and permits participant overlap across training and testing; the independent clinical test included only 10 participants.",
       "hashtags": [
         "#MedicalAI",
+        "#Epilepsy",
         "#EEG",
-        "#EpilepsyResearch",
         "#DataLeakage",
         "#ExternalValidation"
       ],
@@ -211,7 +264,166 @@
       "paper_title": "The Bonn EEG dataset was never designed for epilepsy diagnosis",
       "paper_date": "2026-12-09",
       "paper_category": "Diagnostics",
-      "generated_at": "2026-12-12T22:50:14",
+      "generated_at": "2026-12-13T22:25:32",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-08-medrxiv-clinicians_vibe_coding_their_own_tools_to_monitor_patients_with_type_1_diabetes",
+    "doi": "10.64898/2026.12.06.26369507",
+    "date": "2026-12-08",
+    "title": "Clinicians Vibe Coding Their Own Tools to Monitor Patients with Type 1 Diabetes",
+    "authors": "Healey, E.; Lee, S.; Ashour, M.; Garber, M. H.; Sikina, L.; Gottlieb, D.; Mandl, K. D.",
+    "abstract": "BackgroundArtificial intelligence (AI) coding agents enable individuals without programming knowledge to generate working software (\"vibe coding\"). We sought to measure whether clinicians who care for patients with type 1 diabetes can use vibe coding to build new functions for monitoring a patient panel, their perceptions of the utility, and their concerns related to these tools. MethodsEach clinician had one vibe coding session of up to 30 minutes. Participants began with a template showing electronic health record (EHR) data, retrieved through a Fast Healthcare Interoperability Resources (FHIR) API, alongside continuous glucose monitoring (CGM) data for 200 synthetic patients. Participants completed pre- and post-session surveys and a post-session interview. We characterized the features built during sessions and evaluated the software produced in each session. Themes were identified from participant responses using inductive analysis. ResultsEight clinicians participated, including five pediatric endocrinologists and three diabetes nurse educators. Four clinicians reported no prior programming experience. Each participant built at least six new features (mean, 9.9). The most common new features were panel columns (38 features in eight sessions), individual patient component edits (10 features in four sessions), and new filtering options (9 features in four sessions). Common data types used were clinical CGM metrics (six participants), past diabetes visits (five participants), and sensor wear time (five participants). Common subthemes expressed in the post-session survey responses and interviews included trust in agent explanations (five participants), recognizing difficulty in ensuring accuracy (six participants), and positive views on customization (five participants). All applications passed the security checks; three applications had unhandled edge cases, mostly in timestamp handling, and one had a data-handling issue. ConclusionClinicians, some without programming experience, used a coding agent to build custom panel management tools combining EHR and CGM data. With engineering review and validation on real data, this approach could give clinicians views of patient data that fit their practice, instead of one design for all users.",
+    "category": "Health Systems",
+    "source": "medRxiv",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "primary_category": "endocrinology",
+    "categories": [
+      "endocrinology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369507v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369507v1.full.pdf"
+      }
+    ],
+    "score": 78,
+    "infographic": {
+      "key_insight": "Eight clinicians, including four with no prior programming experience, each built at least six new patient-monitoring features using an AI coding agent.",
+      "clinical_relevance": "AI-assisted coding could help clinicians customize type 1 diabetes panel-management tools that combine EHR and continuous glucose monitoring data.",
+      "method": [
+        "Five pediatric endocrinologists and three diabetes nurse educators completed one coding session of up to 30 minutes.",
+        "Participants modified a template combining FHIR-retrieved EHR data and CGM data for 200 synthetic patients.",
+        "Researchers evaluated the software and analyzed pre/post surveys and post-session interviews."
+      ],
+      "evidence_signal": "Participants built a mean of 9.9 features; all eight applications passed security checks, but three had unhandled edge cases and one had a data-handling issue.",
+      "watch_item": "This small synthetic-data study does not establish clinical safety or benefit; engineering review and real-data validation remain necessary.",
+      "hashtags": [
+        "#AICoding",
+        "#Type1Diabetes",
+        "#ClinicalInformatics",
+        "#DigitalHealth",
+        "#HealthSystems"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-08-medrxiv-clinicians_vibe_coding_their_own_tools_to_monitor_patients_with_type_1_diabetes",
+      "paper_title": "Clinicians Vibe Coding Their Own Tools to Monitor Patients with Type 1 Diabetes",
+      "paper_date": "2026-12-08",
+      "paper_category": "Health Systems",
+      "generated_at": "2026-12-13T22:25:34",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-08-medrxiv-insomnia_synucleinopathy_risk_and_orexin_antagonist_treatment",
+    "doi": "10.64898/2026.12.07.26369854",
+    "date": "2026-12-08",
+    "title": "Insomnia, Synucleinopathy Risk, and Orexin Antagonist Treatment",
+    "authors": "Sadeghian, S.; Cheung, K.; Vetter, K.; Ladner, K.; Cai, D.; Lucey, B. P.; Zhang, B.; Howell, M.",
+    "abstract": "Importance: Synucleinopathies, including Parkinson disease (PD), dementia with Lewy bodies (DLB), and rapid eye movement (REM) sleep behavior disorder (RBD), are characterized by alpha-synuclein aggregation. Sleep fragmentation and glymphatic dysfunction may accelerate this pathology. Dual orexin receptor antagonists (DORAs), including suvorexant, improve sleep consolidation; however, their potential to delay synucleinopathies remains unknown. Objective: To determine whether DORA exposure is associated with a lower incidence and a delayed onset of a synucleinopathy diagnosis. Design: Retrospective cohort study using a claims-based emulated clinical trial design and 1:1 propensity-score matching to compare DORA-exposed individuals with insomnia to matched active comparators receiving hypnotics. Setting: Nationwide US insurance claims data from the IBM MarketScan Commercial and Medicare Supplemental databases, spanning 2013 to 2021. Participants: Adults aged 45 to 120 years with continuous health plan enrollment and a confirmed diagnosis of insomnia. Using prescription claims, 11,087 suvorexant-exposed individuals were matched 1:1 to active comparators using propensity scores. Exposures: Incident use of suvorexant (5-20 mg) compared with non-DORA traditional hypnotics (Z-drugs and benzodiazepines). Main Outcomes and Measures: The primary outcome was the incidence of the synucleinopathy composite (PD, DLB, or RBD). Secondary outcomes included time to first recorded diagnosis and exposure-response associations by prescription frequency. Negative binomial and Cox regression models were used to estimate adjusted rate ratios (RRs) and hazard ratios (HRs). Results: A total of 22,174 patients were included (mean age 58.6 years; 14,206 females [64.1%]). Synucleinopathy incidence was lower with suvorexant use than in the non-DORA group (0.96% vs 1.76%; HR, 0.53; 95% CI, 0.42-0.67; P < .001). This association was strongest in the 66-120-year age group (incidence 3.04% vs 6.02%; rate ratio 0.50). Prescription refills predicted delayed disease onset more accurately than cumulative medication dose. Conclusions and Relevance: Suvorexant use was associated with a lower risk of the composite synucleinopathy outcome among adults with insomnia, driven predominantly by lower PD incidence. These findings suggest that orexin antagonism may influence neurodegenerative disease risk, perhaps by improving sleep consolidation and glymphatic clearance. Prospective trials in high-risk individuals are needed to assess causality. Key PointsQuestion: Does treatment of insomnia with a dual orexin receptor antagonist (DORA) reduce the risk of developing synucleinopathies in adults with insomnia? Findings: In this retrospective cohort study of individuals with continuous health plan enrollment (22,174 propensity-score-matched participants aged 45 to 120 years), the cumulative incidence of composite synucleinopathies was lower in the DORA-exposed group (0.96%) than in the non-exposed matched comparator group (1.76%). Meaning: DORA use was associated with a reduced risk of synuclein-related disease, and interference with orexin signaling could be a disease-modifying target warranting validation in prospective randomized virtual clinical trials.",
+    "category": "Drug Discovery",
+    "source": "medRxiv",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "primary_category": "neurology",
+    "categories": [
+      "neurology"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369854v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369854v1.full.pdf"
+      }
+    ],
+    "score": 76,
+    "infographic": {
+      "key_insight": "Among adults with insomnia, suvorexant use was associated with fewer recorded synucleinopathy diagnoses than use of Z-drugs or benzodiazepines.",
+      "clinical_relevance": "The findings support further trials of suvorexant for potential neuroprotective effects but do not establish that it prevents or delays disease.",
+      "method": [
+        "Retrospective, claims-based emulated trial using US MarketScan data from 2013–2021.",
+        "Matched 11,087 suvorexant users 1:1 with users of non-DORA hypnotics.",
+        "Compared diagnoses of Parkinson disease, dementia with Lewy bodies, or REM sleep behavior disorder."
+      ],
+      "evidence_signal": "Among 22,174 matched patients, recorded synucleinopathy incidence was 0.96% with suvorexant versus 1.76% with comparators (HR 0.53; 95% CI 0.42–0.67).",
+      "watch_item": "Observational claims data remain vulnerable to residual confounding and diagnostic misclassification; a later recorded diagnosis does not necessarily mean later biological disease onset.",
+      "hashtags": [
+        "#DrugDiscovery",
+        "#Suvorexant",
+        "#InsomniaResearch",
+        "#Synucleinopathy",
+        "#RealWorldEvidence"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-08-medrxiv-insomnia_synucleinopathy_risk_and_orexin_antagonist_treatment",
+      "paper_title": "Insomnia, Synucleinopathy Risk, and Orexin Antagonist Treatment",
+      "paper_date": "2026-12-08",
+      "paper_category": "Drug Discovery",
+      "generated_at": "2026-12-13T22:25:36",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-08-medrxiv-a_modular_multiagent_ai_explanation_framework_and_causal_association_study_for_risk_analys",
+    "doi": "10.64898/2026.12.05.26369743",
+    "date": "2026-12-08",
+    "title": "A Modular Multiagent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer's Disease",
+    "authors": "Chen, S.; Mostafa, F.",
+    "abstract": "ImportanceAlzheimers disease (AD) is the leading cause of dementia worldwide and represents a major public health challenge. Although machine learning (ML) models can achieve strong predictive performance, prediction alone does not distinguish clinical predictors from potentially modifiable factors. Clinical translation therefore requires transparent risk stratification, individualized explanation, and integration of complementary statistical, predictive, and causal-association analyses within an interpretable framework. ObjectiveTo develop and validate ML models for AD classification, identify global and patient-specific determinants using explainable artificial intelligence (XAI), evaluate covariate-adjusted associations of lifestyle exposures using double machine learning (DML), and integrate these components within a modular multiagent analytical framework. MethodsThis cross-sectional study analyzed a publicly available dataset of 2,149 individuals aged 60-90 years. The primary outcome was binary AD diagnosis. Model performance was evaluated using AUROC, AUPRC, sensitivity, specificity, precision, F1 score, and accuracy. Risk-factor analyses incorporated LASSO, Elastic Net, Random Forest, Gradient Boosting, and SHAP. Cross-fitted DML with Random Forest nuisance models evaluated lifestyle-related associations. The multiagent framework comprised coordinated analytical modules for data preprocessing, model development and evaluation, risk-factor identification, explainability, and causal-association assessment; these modules were predefined computational components rather than autonomous or large language model-based agents. ResultsGradient Boosting achieved the highest predictive performance (AUROC, 0.946; 95% CI, 0.92-0.97; AUPRC, 0.938), while Random Forest demonstrated comparable discrimination (AUROC, 0.943; 95% CI, 0.91-0.97) and the highest specificity (0.971). Functional Assessment, activities of daily living (ADL), MMSE, Memory Complaints, and Behavioral Problems consistently emerged as dominant predictors across ML and explainability analyses. SHAP demonstrated substantial patient-level heterogeneity despite stable global feature rankings. DML did not identify complementary evidence regarding associations between lifestyle exposures and AD-related outcomes. The coordinated multiagent framework integrated population-level prediction, individualized explanation, and lifestyle-association evidence while preserving the distinction between predictive importance and potential modifiability. ConclusionsThe framework combines population-level predictive performance with patient-specific explanations and complementary lifestyle-association analyses, supporting development of reproducible and clinically interpretable decision-support approaches.",
+    "category": "Diagnostics",
+    "source": "medRxiv",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "primary_category": "health informatics",
+    "categories": [
+      "health informatics"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369743v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369743v1.full.pdf"
+      }
+    ],
+    "score": 74,
+    "infographic": {
+      "key_insight": "An interpretable, modular AI framework classified Alzheimer’s disease with high discrimination, with functional and cognitive measures dominating predictions.",
+      "clinical_relevance": "Patient-specific explanations could support research on transparent risk stratification, but predictive importance does not establish modifiable causes.",
+      "method": [
+        "Compared machine-learning classifiers for binary Alzheimer’s diagnosis.",
+        "Combined feature-selection methods and SHAP for global and patient-specific explanations.",
+        "Integrated cross-fitted double machine learning within predefined analytical modules, not autonomous AI agents."
+      ],
+      "evidence_signal": "In a cross-sectional dataset of 2,149 adults aged 60–90, Gradient Boosting achieved AUROC 0.946 (95% CI, 0.92–0.97) and AUPRC 0.938.",
+      "watch_item": "Cross-sectional classification does not establish future risk or causality; the supplied abstract is truncated before the double-machine-learning findings.",
+      "hashtags": [
+        "#AlzheimersResearch",
+        "#ExplainableAI",
+        "#MachineLearning",
+        "#RiskStratification",
+        "#CausalInference"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-08-medrxiv-a_modular_multiagent_ai_explanation_framework_and_causal_association_study_for_risk_analys",
+      "paper_title": "A Modular Multiagent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer's Disease",
+      "paper_date": "2026-12-08",
+      "paper_category": "Diagnostics",
+      "generated_at": "2026-12-13T22:25:38",
       "generator": "openai"
     }
   },
@@ -240,23 +452,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369602v1.full.pdf"
       }
     ],
-    "score": 78,
+    "score": 73,
     "infographic": {
-      "key_insight": "Higher estimated pollution exposure was associated with greater hypertrophic cardiomyopathy (HCM) prevalence, with stronger associations in genotype-negative patients.",
+      "key_insight": "Higher estimated pollution exposure was associated with greater hypertrophic cardiomyopathy (HCM) prevalence, with a stronger association in genotype-negative patients.",
       "clinical_relevance": "The findings suggest environmental exposures may contribute to HCM heterogeneity alongside genetic factors, but do not establish causation.",
       "method": [
-        "Used large language models to extract patient-level data from a Maryland health system, 2016–2024.",
-        "Mapped residences and 663 regulated pollution facilities to estimate exposure and analyze population-normalized HCM prevalence.",
-        "Applied network medicine analyses to a separate set of 18 HCM heart specimens."
+        "Retrospective Maryland health-system cohort (2016–2024), using large language models to extract patient-level data.",
+        "Mapped patient residences and 663 regulated pollution facilities to estimate exposure and census-normalized HCM prevalence.",
+        "Analyzed cardiotoxic compounds using network medicine in a separate set of 18 HCM heart specimens."
       ],
-      "evidence_signal": "Among 884 adults with HCM, prevalence correlated with estimated pollution exposure (r=0.20; P<0.001; analysis N=757); matched-case analysis found an odds ratio of 1.08 per exposure SD (95% CI, 1.0004–1.17).",
-      "watch_item": "Retrospective associations and geographically estimated exposure cannot establish causality; the supplied abstract does not report validation of LLM-extracted data.",
+      "evidence_signal": "Among 884 patients with HCM, the reported relative risk per standard-deviation increase in pollution exposure was 3.16 (95% CI, 1.28–7.78); matched-case analysis found an odds ratio of 1.08 (95% CI, 1.0004–1.17).",
+      "watch_item": "Retrospective associations based on modeled residential exposure may reflect confounding; the supplied abstract does not report validation of the language-model extraction.",
       "hashtags": [
         "#ClinicalNLP",
-        "#AIMedicine",
         "#HypertrophicCardiomyopathy",
         "#EnvironmentalHealth",
-        "#ObservationalResearch"
+        "#CardiovascularResearch",
+        "#AIMedicine"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -264,7 +476,7 @@
       "paper_title": "The Association Between Pollution and Hypertrophic Cardiomyopathy Prevalence",
       "paper_date": "2026-12-07",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-12T22:50:16",
+      "generated_at": "2026-12-13T22:25:40",
       "generator": "openai"
     }
   },
@@ -293,23 +505,23 @@
         "url": "https://arxiv.org/pdf/2612.16298v1"
       }
     ],
-    "score": 77,
+    "score": 72,
     "infographic": {
-      "key_insight": "Medical-imaging deployment monitors can miscalibrate alarms when thresholds are set using patients already seen by either the model or the monitoring score.",
-      "clinical_relevance": "Unreliable alarm rates may undermine deployment monitoring even for in-distribution images from new patients.",
+      "key_insight": "Medical imaging OOD monitors can misfire on new patients when their alarm thresholds are calibrated on patients already seen by the model or scoring method.",
+      "clinical_relevance": "Patient overlap can distort deployment alerts, so apparent calibration on familiar patients may not translate to reliable monitoring of new patients.",
       "method": [
-        "Compared monitor calibration on previously seen patients versus patients held out from both model and score fitting.",
-        "Evaluated frozen foundation models and fine-tuned backbones to separate score-fitting and model-training overlap.",
-        "Measured coverage variability across calibration draws and patients."
+        "Evaluated patient-overlap effects on OOD scores and alarm thresholds across medical imaging datasets.",
+        "Separated leakage from score fitting and backbone fine-tuning.",
+        "Tested calibration on patients unseen by both the model and score, including variability across calibration draws."
       ],
-      "evidence_signal": "Across 16 dataset–backbone–score combinations, patient-held-out calibration achieved median coverage of 94–96%; a capsule-endoscopy monitor calibrated on seen videos instead flagged about 37% of new-patient ID frames against a 5% target.",
-      "watch_item": "Near-target median coverage does not guarantee reliable individual calibrations: 5th-percentile coverage across draws fell to 61% for Camelyon17 CNNs and 75% for capsule CNNs.",
+      "evidence_signal": "In capsule endoscopy, a nominal 5% alarm threshold flagged about 37% of new-patient ID frames; patient-held-out calibration achieved median coverage of 94–96% across 16 dataset–backbone–score combinations.",
+      "watch_item": "Near-target median coverage can hide substantial variability: individual calibration draws may fall well short, especially with correlated images from the same patient.",
       "hashtags": [
+        "#MedicalAI",
         "#MedicalImaging",
         "#OODDetection",
         "#PatientLevelSplits",
-        "#ModelCalibration",
-        "#AIValidation"
+        "#ModelCalibration"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -317,7 +529,7 @@
       "paper_title": "Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging",
       "paper_date": "2026-12-10",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-12T22:50:18",
+      "generated_at": "2026-12-13T22:25:42",
       "generator": "openai"
     }
   },
@@ -346,22 +558,22 @@
         "url": "https://arxiv.org/pdf/2612.16520v1"
       }
     ],
-    "score": 76,
+    "score": 71,
     "infographic": {
-      "key_insight": "In Sepia’s evaluation of 22 pathology foundation models on immunohistochemistry (IHC), all seven highest-ranked models were pretrained on both H&E and IHC images.",
-      "clinical_relevance": "Scanner-related shifts in predicted HER2 grades highlight a robustness concern for AI systems intended to support biomarker assessment.",
+      "key_insight": "In Sepia’s evaluation of 22 pathology foundation models on immunohistochemistry (IHC), all seven highest-ranked models were pretrained on both H&E and IHC.",
+      "clinical_relevance": "Scanner-related shifts in predicted HER2 grades highlight a robustness concern for models intended to support biomarker assessment.",
       "method": [
-        "Benchmark models across seven task families, from cell detection and segmentation to slide-level clinical endpoints.",
-        "Use standardised splits, training seeds and bootstrap confidence intervals.",
-        "Assess cross-scanner HER2 grading agreement and feature similarity using paired AT2 and GT450 scans."
+        "Benchmarked 22 models across seven task families, from cell detection to slide-level clinical endpoints.",
+        "Standardised data splits, training seeds and bootstrap confidence intervals.",
+        "Used paired HER2 images from AT2 and GT450 scanners to assess grading agreement and feature similarity."
       ],
-      "evidence_signal": "Sepia includes 17 public datasets and four external test sets spanning 33 markers and 11 organ and tissue groups; scanner changes moved a median 8% of predictions across the HER2-0 versus HER2-low boundary.",
-      "watch_item": "Benchmark rankings and scanner robustness results do not establish clinical readiness; performance requires validation in intended deployment settings.",
+      "evidence_signal": "The framework includes 17 public datasets and four external test sets spanning 33 markers and 11 organ and tissue groups, organised into 22 evaluation columns.",
+      "watch_item": "A scanner change shifted HER2 grades upward in 16 of 22 models and moved a median 8% of predictions across the HER2-0 versus HER2-low boundary; benchmark results do not establish clinical readiness.",
       "hashtags": [
-        "#MedicalAI",
-        "#DigitalPathology",
+        "#ComputationalPathology",
         "#Immunohistochemistry",
         "#FoundationModels",
+        "#HER2",
         "#AIRobustness"
       ],
       "model": "gpt-6.1-sol",
@@ -370,7 +582,7 @@
       "paper_title": "Sepia: A Public Framework for Evaluating Pathology Foundation Models on Immunohistochemistry",
       "paper_date": "2026-12-10",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-12T22:50:20",
+      "generated_at": "2026-12-13T22:25:44",
       "generator": "openai"
     }
   },
@@ -399,17 +611,17 @@
         "url": "https://arxiv.org/pdf/2612.14933v1"
       }
     ],
-    "score": 76,
+    "score": 71,
     "infographic": {
-      "key_insight": "EchoPed-Agent combines pediatric heart segmentation, explicit LVEF calculation, and multi-agent reasoning to make automated echocardiography assessment more traceable.",
-      "clinical_relevance": "More transparent assessment of left ventricular pumping function could support pediatric echocardiography screening and recognition of systolic dysfunction.",
+      "key_insight": "EchoPed-Agent combines ventricular segmentation, explicit LVEF calculation, and multi-agent reasoning to make pediatric echocardiography analysis more traceable.",
+      "clinical_relevance": "More transparent assessment of left ventricular function could support pediatric cardiac screening and evaluation of systolic dysfunction.",
       "method": [
-        "Use a domain-adapted Segment Anything Model 3 to segment the left ventricle in A4C and PSAX videos.",
-        "Calculate LVEF using the 5/6 Area-Length method, then apply linear calibration for systematic 2D imaging bias.",
-        "Have specialized AI agents analyze measurements and cardiac cycle curves to generate evidence-based reports."
+        "Uses a domain-adapted Segment Anything Model 3 to segment the left ventricle in A4C and PSAX videos.",
+        "Calculates LVEF with the 5/6 Area-Length method and applies data-driven linear calibration.",
+        "Coordinates specialized AI agents to interpret measurements and cardiac cycle curves and generate evidence-based reports."
       ],
       "evidence_signal": "The abstract reports state-of-the-art performance on EchoNet-Pediatric but provides no numerical results or external validation details.",
-      "watch_item": "Generalizability of segmentation and calibration across hospitals, scanners, and pediatric subgroups requires further validation before clinical deployment.",
+      "watch_item": "Segmentation and calibration errors could propagate into LVEF estimates; performance across independent pediatric settings remains to be established.",
       "hashtags": [
         "#PediatricCardiology",
         "#Echocardiography",
@@ -423,7 +635,7 @@
       "paper_title": "EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis",
       "paper_date": "2026-12-09",
       "paper_category": "Diagnostics",
-      "generated_at": "2026-12-12T22:50:22",
+      "generated_at": "2026-12-13T22:25:47",
       "generator": "openai"
     }
   },
@@ -453,22 +665,22 @@
         "url": "https://arxiv.org/pdf/2612.16947v1"
       }
     ],
-    "score": 75,
+    "score": 70,
     "infographic": {
-      "key_insight": "CMed-Eval evaluates Chinese medical LLMs across knowledge extraction, knowledge application, and ethics, with instruction-tuning gains diminishing as task complexity increases.",
-      "clinical_relevance": "The benchmark may help identify medical LLM strengths and gaps, but benchmark performance does not establish safety or effectiveness in clinical care.",
+      "key_insight": "CMed-Eval benchmarks Chinese medical LLMs across knowledge extraction, knowledge application, and ethics, with instruction-tuning gains diminishing as task complexity increases.",
+      "clinical_relevance": "The benchmark can help identify capability gaps relevant to medical AI development, but does not establish safety or effectiveness in clinical care.",
       "method": [
-        "Organized 19 sub-datasets into three progressively challenging task families.",
-        "Included medical ethics evaluation and diagnosis-and-treatment data covering 121 rare diseases.",
-        "Evaluated nine LLMs in zero-shot and few-shot settings; instruction-tuned two representative models."
+        "Organized 19 sub-datasets into explicit knowledge mining, implicit knowledge exploitation, and medical ethics evaluation.",
+        "Included diagnosis and treatment data covering 121 rare diseases.",
+        "Evaluated nine LLMs in zero-shot and few-shot settings and instruction-tuned two representative models."
       ],
-      "evidence_signal": "Across the evaluated models, performance varied substantially by task family, and instruction tuning improved explicit-knowledge tasks most and medical-ethics tasks least.",
-      "watch_item": "The abstract reports no numerical effect sizes or real-world clinical validation, limiting conclusions about improvement magnitude and deployment readiness.",
+      "evidence_signal": "Performance varied substantially across task families; instruction tuning yielded the largest gains on explicit-knowledge tasks and the most limited gains on ethics tasks.",
+      "watch_item": "The abstract reports no prospective clinical validation, so benchmark performance should not be treated as evidence of deployment readiness.",
       "hashtags": [
+        "#CMedEval",
         "#MedicalAI",
         "#ClinicalNLP",
         "#LLMEvaluation",
-        "#ChineseMedicalNLP",
         "#AIEthics"
       ],
       "model": "gpt-6.1-sol",
@@ -477,7 +689,7 @@
       "paper_title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
       "paper_date": "2026-12-10",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-12T22:50:24",
+      "generated_at": "2026-12-13T22:25:49",
       "generator": "openai"
     }
   },
@@ -506,22 +718,22 @@
         "url": "https://arxiv.org/pdf/2612.16769v1"
       }
     ],
-    "score": 75,
+    "score": 70,
     "infographic": {
-      "key_insight": "A counterfactual audit found that an AI triage model assigned lower urgency to older counterparts in two psychiatric presentations, while AMI and stroke showed no net directional shift.",
-      "clinical_relevance": "Age-related triage patterns may vary by condition, so aggregate performance can obscure potentially inequitable urgency assignments.",
+      "key_insight": "A fine-tuned triage model assigned lower urgency to older counterfactual patients with suicidal ideation/self-harm or psychosis/agitation, contrary to the documented age–acuity gradient.",
+      "clinical_relevance": "Age-related triage effects can differ by condition, making condition-specific audits important for assessing equity in emergency care.",
       "method": [
         "Built four condition-specific MIMIC-IV groups of adults aged 18–40.",
-        "Used a Transformer-VAE to generate counterparts 40 years older, preserving vital-sign missingness.",
-        "Compared a fine-tuned acuity model’s assignments using paired notes differing only in age-shifted fields."
+        "Generated counterparts 40 years older using a Transformer-VAE, preserving missing vital-sign readings.",
+        "Compared acuity predictions on paired notes and isolated effects of age labels versus age-typical vital signs."
       ],
-      "evidence_signal": "Lower urgency for older counterparts with suicidal ideation/self-harm and psychosis/agitation persisted in diagnosis-confirmed subsets; AMI and stroke both lost some highest-urgency ESI-1 assignments.",
-      "watch_item": "These generated-counterfactual findings concern one evaluated model and do not establish real-world patient outcomes or generalizability.",
+      "evidence_signal": "Undertriage of older counterparts persisted in diagnosis-confirmed psychiatric subsets; AMI and stroke showed no net directional effect but fewer highest-urgency ESI-1 assignments.",
+      "watch_item": "Synthetic counterfactual findings require real-world validation before informing triage-system changes.",
       "hashtags": [
         "#ClinicalNLP",
         "#EmergencyTriage",
         "#AIFairness",
-        "#CounterfactualAudit",
+        "#CounterfactualAuditing",
         "#HealthEquity"
       ],
       "model": "gpt-6.1-sol",
@@ -530,7 +742,7 @@
       "paper_title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
       "paper_date": "2026-12-10",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-12T22:50:26",
+      "generated_at": "2026-12-13T22:25:50",
       "generator": "openai"
     }
   },
@@ -559,17 +771,17 @@
         "url": "https://arxiv.org/pdf/2612.15949v1"
       }
     ],
-    "score": 75,
+    "score": 70,
     "infographic": {
       "key_insight": "FOLIA combines leaf images and plant-pathology text to support multiple plant disease analysis tasks, reporting best performance in 16 of 19 evaluation settings.",
-      "clinical_relevance": "This is agricultural AI research rather than human clinical research, with potential relevance to crop disease identification and management.",
+      "clinical_relevance": "This is agricultural AI research, not human clinical research; its potential relevance is to plant disease identification and management.",
       "method": [
-        "Vision-language model using a multimodal mixture-of-experts Transformer.",
+        "Vision-language model using a Multimodal Mixture-of-Experts Transformer.",
         "Pretrained on paired leaf images and pathology descriptions with soft-target sigmoid contrastive learning.",
         "Evaluated on retrieval, few-shot classification, visual question answering, and object detection."
       ],
       "evidence_signal": "Pretraining used 268,759 images covering 39 crops and 195 disease or healthy classes; evaluation covered 19 settings across 12 independent benchmark datasets with minimal or no further fine-tuning.",
-      "watch_item": "Benchmark results do not establish field reliability; visually similar symptoms remain a concern requiring real-world validation.",
+      "watch_item": "Benchmark results do not establish reliability under real-world field conditions or effectiveness in guiding disease management.",
       "hashtags": [
         "#PlantDisease",
         "#VisionLanguageModels",
@@ -583,7 +795,7 @@
       "paper_title": "FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis",
       "paper_date": "2026-12-10",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-12T22:50:28",
+      "generated_at": "2026-12-13T22:25:52",
       "generator": "openai"
     }
   },
@@ -612,20 +824,20 @@
         "url": "https://arxiv.org/pdf/2612.14511v1"
       }
     ],
-    "score": 74,
+    "score": 69,
     "infographic": {
-      "key_insight": "A pretrained actigraphy transformer classified mild cognitive impairment comparably to feature-engineered baselines, with interpretable sensitivity to nighttime activity and daytime inactivity.",
-      "clinical_relevance": "Wrist actigraphy could support low-burden cognitive assessment research, but this study does not establish readiness for clinical screening or diagnosis.",
+      "key_insight": "A pretrained actigraphy transformer classified mild cognitive impairment about as well as feature-engineered models, with interpretable sensitivity to nighttime activity and daytime inactivity.",
+      "clinical_relevance": "Wrist actigraphy could support low-burden cognitive assessment research, but these findings do not establish clinical screening readiness.",
       "method": [
-        "Fine-tuned the Pretrained Actigraphy Transformer, pretrained on 29,307 NHANES participants.",
-        "Compared a frozen encoder with ULMFiT-style partial adaptation using six-day wrist recordings.",
-        "Explained predictions using Integrated Gradients, learned attention pooling, and occlusion analysis."
+        "Fine-tuned PAT, pretrained on 29,307 NHANES participants, using six-day wrist-actigraphy recordings.",
+        "Compared frozen-encoder training with ULMFiT-style partial encoder adaptation.",
+        "Interpreted predictions using Integrated Gradients, learned attention pooling, and occlusion analysis."
       ],
-      "evidence_signal": "In 150 clinically characterized ALBION participants, classification of cognitively normal versus MCI status achieved AUC ≈0.70 and Matthews correlation coefficient ≈0.49, comparable to same-cohort feature-engineered baselines.",
-      "watch_item": "This single-cohort proof of concept needs independent validation before its generalizability or clinical utility can be established.",
+      "evidence_signal": "In 150 clinically characterized ALBION participants, classification of normal cognition versus MCI achieved AUC ≈0.70 and Matthews correlation coefficient ≈0.49, comparable to same-cohort feature-engineered baselines.",
+      "watch_item": "This single-cohort proof of concept needs independent validation before clinical implementation.",
       "hashtags": [
-        "#MildCognitiveImpairment",
         "#Actigraphy",
+        "#MildCognitiveImpairment",
         "#TransferLearning",
         "#ExplainableAI",
         "#DigitalHealth"
@@ -636,7 +848,7 @@
       "paper_title": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
       "paper_date": "2026-12-09",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-12T22:50:30",
+      "generated_at": "2026-12-13T22:25:54",
       "generator": "openai"
     }
   },
@@ -665,23 +877,23 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1.full.pdf"
       }
     ],
-    "score": 74,
+    "score": 69,
     "infographic": {
-      "key_insight": "Fine-tuned LLMs outperformed BiomedBERT at detecting four pathology report error types, with Mistral-3.1-24B achieving the highest macro F1 of 0.920.",
-      "clinical_relevance": "Automated error flagging could support pathology report quality assurance, but clinical workflow benefits remain unproven.",
+      "key_insight": "Fine-tuned LLMs outperformed BiomedBERT in pathology report error detection, with Mistral-3.1-24B achieving the highest macro F1 of 0.920.",
+      "clinical_relevance": "Automated error flagging could support pathology documentation quality, but clinical workflow benefits remain unproven.",
       "method": [
-        "Constructed 1,322 paired error-free and error-containing reports using TCGA-derived and synthetic reports.",
+        "Constructed 1,322 paired error-free and error-containing reports from TCGA-derived and synthetic reports.",
         "Targeted left/right, interval change, negation and transcription errors.",
-        "Fine-tuned four LLMs and compared them with fine-tuned BiomedBERT; assessed zero-shot and few-shot prompting."
+        "Compared four fine-tuned LLMs with fine-tuned BiomedBERT and evaluated prompting strategies."
       ],
-      "evidence_signal": "On the study evaluation, LLM macro F1 scores ranged from 0.867 to 0.920 versus 0.788 for BiomedBERT; two reviewers agreed with intended labels for 88.9% of 198 synthetic error-containing reports.",
-      "watch_item": "Performance on constructed report pairs may not generalize to routine clinical reports; prospective real-world validation is needed.",
+      "evidence_signal": "Two pathology reviewers assessed 198 synthetic error-containing reports, showing strong agreement (κ = 0.890) and joint agreement with intended labels in 88.9%.",
+      "watch_item": "Performance on constructed report pairs may not generalize to naturally occurring errors in routine clinical workflows.",
       "hashtags": [
         "#ClinicalNLP",
-        "#PathologyAI",
+        "#DigitalPathology",
         "#LargeLanguageModels",
-        "#ReportQuality",
-        "#AIEvaluation"
+        "#ErrorDetection",
+        "#MedicalAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -689,7 +901,7 @@
       "paper_title": "Generative Large Language Models for Automated Pathology Report Error Detection",
       "paper_date": "2026-12-07",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-12T22:50:32",
+      "generated_at": "2026-12-13T22:25:56",
       "generator": "openai"
     }
   },
@@ -718,23 +930,23 @@
         "url": "https://arxiv.org/pdf/2612.16005v1"
       }
     ],
-    "score": 73,
+    "score": 68,
     "infographic": {
-      "key_insight": "CoMeL is a training-free LLM framework that extracts medical knowledge graphs, reporting improved relation-extraction F1 over baseline models.",
-      "clinical_relevance": "More accurate medical knowledge extraction could support clinical information systems, though clinical benefit was not evaluated in the abstract.",
+      "key_insight": "CoMeL is a training-free framework that combines LLMs with core entity-driven graph expansion to improve medical relationship extraction.",
+      "clinical_relevance": "The approach could support medical knowledge graph construction for downstream clinical applications, but clinical utility was not evaluated in the abstract.",
       "method": [
         "Expand subgraphs iteratively from core entities using multi-path relation retrieval.",
-        "Validate relations through ambiguity resolution, semantic consistency checks, and entity type checks.",
-        "Combine LLMs and clustering to fuse extracted knowledge."
+        "Validate relations through disambiguation, semantic consistency checks, and entity type validation.",
+        "Combine LLMs and clustering to merge extracted knowledge."
       ],
-      "evidence_signal": "Across three public medical datasets and a curated pediatric corpus, CoMeL reported average F1 improvements of 5.82% over baselines and 11.51% on datasets with multiple relation types.",
-      "watch_item": "The abstract does not clarify whether F1 gains are relative percentages or percentage-point increases, and real-world clinical reliability remains unestablished.",
+      "evidence_signal": "Across three public medical datasets and a curated pediatric corpus, CoMeL reported average F1 gains of 5.82% over baselines and 11.51% on datasets with multiple relation types.",
+      "watch_item": "The abstract does not establish performance in clinical deployment or clarify whether reported percentage gains are relative improvements or percentage-point differences.",
       "hashtags": [
         "#ClinicalNLP",
-        "#MedicalKnowledgeGraphs",
+        "#MedicalAI",
+        "#KnowledgeGraphs",
         "#LargeLanguageModels",
-        "#RelationExtraction",
-        "#MedicalAI"
+        "#RelationExtraction"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -742,7 +954,60 @@
       "paper_title": "CoMeL: Core Entity-Driven Medical Knowledge Extraction with Large Language Models",
       "paper_date": "2026-12-10",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-12T22:50:33",
+      "generated_at": "2026-12-13T22:25:57",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-08-medrxiv-diagnostic_accuracy_of_six_large_language_models_in_generating_differential_diagnoses_for",
+    "doi": "10.64898/2026.12.05.26369745",
+    "date": "2026-12-08",
+    "title": "Diagnostic Accuracy of Six Large Language Models in Generating Differential Diagnoses for Real-World Inpatient Infectious-Disease Cases: A Comparative Study",
+    "authors": "Mondal, A.; Haldar, S. N.; Bhattacharjee, B.; Sur, S.; Yadav, N. K.; Bera, H. S.; Saha, B.",
+    "abstract": "BackgroundLarge language models (LLMs) are increasingly utilized for clinical diagnostic support; however, their proficiency in generating and prioritizing differential diagnoses in infectious disease remains to be established. We evaluated the diagnostic accuracy of six contemporary LLMs (Claude Opus 5.5, DeepSeek V4 Pro, Gemini 4 Argon, Llama 4 Maverick, OpenAI GPT-6 Astra, and Qwen 3.8 Max) using real-world inpatient cases. MethodsThis retrospective cross-sectional study included 50 adult patients admitted to a tertiary-care centre in India in 2024. Deidentified clinical summaries were provided to six LLMs, each prompted to generate five ranked differential diagnoses. The primary outcome was Top-5 diagnostic accuracy, defined as the inclusion of the reference diagnosis within the top five suggestions. Secondary outcomes included Top-1 accuracy for single-diagnosis cases (n=38) and Prioritized diagnostic accuracy for both single diagnosis and multiple diagnoses cases (n=50). Model performance was compared using Cochrans Q test and pairwise McNemar tests with Holm adjustment. ResultsTop-5 accuracy ranged from 70% to 86% across models, with significant overall differences (Cochrans Q = 19.257; p = 0.002). Single-diagnosis Top-1 accuracy ranged from 71.1% to 84.2%, with no significant overall difference (Q = 6.279; p = 0.28). Prioritized diagnostic accuracy ranged from 56% to 72%, with significant overall differences (Q = 12.391; p = 0.03). No pairwise comparisons remained significant after adjustment for multiple testing. ConclusionsWhile LLMs frequently included the reference diagnosis among their leading suggestions, their ability to prioritize the correct diagnosis was less consistent. LLMs may serve as adjuncts for generating differential diagnoses, but further evaluations are required to establish their clinical utility.",
+    "category": "Clinical NLP",
+    "source": "medRxiv",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "primary_category": "infectious diseases",
+    "categories": [
+      "infectious diseases"
+    ],
+    "links": [
+      {
+        "title": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369745v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369745v1.full.pdf"
+      }
+    ],
+    "score": 68,
+    "infographic": {
+      "key_insight": "Across six LLMs, reference diagnoses appeared in the top five suggestions in 70–86% of cases, while prioritized diagnostic accuracy was lower at 56–72%.",
+      "clinical_relevance": "The findings suggest potential for differential-diagnosis support, but do not establish clinical utility or readiness for independent diagnostic use.",
+      "method": [
+        "Retrospective study of 50 adult infectious-disease inpatients at one tertiary-care centre in India in 2024.",
+        "Six LLMs received deidentified clinical summaries and generated five ranked differential diagnoses.",
+        "Evaluated Top-5, Top-1 and prioritized accuracy using paired statistical comparisons."
+      ],
+      "evidence_signal": "Overall differences were significant for Top-5 and prioritized accuracy, but not Top-1 accuracy in 38 single-diagnosis cases; no pairwise differences remained significant after multiple-testing adjustment.",
+      "watch_item": "The small, single-centre retrospective sample limits generalizability and does not demonstrate improved patient outcomes.",
+      "hashtags": [
+        "#ClinicalNLP",
+        "#MedicalAI",
+        "#InfectiousDiseases",
+        "#DiagnosticAccuracy",
+        "#LLMEvaluation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-08-medrxiv-diagnostic_accuracy_of_six_large_language_models_in_generating_differential_diagnoses_for",
+      "paper_title": "Diagnostic Accuracy of Six Large Language Models in Generating Differential Diagnoses for Real-World Inpatient Infectious-Disease Cases: A Comparative Study",
+      "paper_date": "2026-12-08",
+      "paper_category": "Clinical NLP",
+      "generated_at": "2026-12-13T22:26:02",
       "generator": "openai"
     }
   },
@@ -772,22 +1037,22 @@
         "url": "https://arxiv.org/pdf/2612.15914v1"
       }
     ],
-    "score": 72,
+    "score": 67,
     "infographic": {
-      "key_insight": "A human-guided LLM agent helped build a competitive molecular activity prediction model during an approximately 12-day blind challenge.",
-      "clinical_relevance": "The workflow may accelerate drug-discovery modeling, but the study does not establish clinical utility or patient benefit.",
+      "key_insight": "A human-guided LLM agent helped develop a competitive QSAR model for predicting PXR induction potency during an approximately 12-day blind challenge.",
+      "clinical_relevance": "The work may support drug-discovery modeling workflows, but it does not establish clinical utility or patient benefit.",
       "method": [
-        "Predicted pregnane X receptor (PXR) induction potency from molecular structures using QSAR modeling.",
-        "Humans framed the problem, prioritized hypotheses, revised evaluation policies, and approved submission.",
+        "Predicted PXR induction potency (pEC50) from molecular structures.",
+        "Humans framed the task, prioritized hypotheses, revised evaluation policies, and approved submission.",
         "An LLM-powered agent implemented, coordinated, and debugged experiments."
       ],
-      "evidence_signal": "The submission ranked 13th of 100 evaluated entries and reached Tier 1, the highest-performing statistical group, with reported MAE 0.4221 ± 0.0285 on 260 AS2 compounds whose structures were visible but labels remained hidden through submission.",
-      "watch_item": "This single challenge case study does not isolate the agent’s contribution or establish generalizability to other drug-discovery tasks.",
+      "evidence_signal": "The submission ranked 13th of 100 entries and reached Tier 1, the highest-performing statistical group, with reported MAE of 0.4221 ± 0.0285 on 260 AS2 compounds whose structures were visible but labels remained hidden through submission.",
+      "watch_item": "This single-challenge case study does not isolate the agent’s contribution or establish generalizability to other drug-discovery tasks.",
       "hashtags": [
         "#HumanAICollaboration",
-        "#DrugDiscovery",
         "#QSAR",
-        "#LLMAgents",
+        "#DrugDiscovery",
+        "#ScientificMachineLearning",
         "#BlindEvaluation"
       ],
       "model": "gpt-6.1-sol",
@@ -796,273 +1061,7 @@
       "paper_title": "Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge",
       "paper_date": "2026-12-09",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-12T22:50:35",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-09-arxiv-medslim_adaptive_routing_of_heterogeneous_2d_foundation_model_features_for_volumetric_repr",
-    "arxiv_id": "2612.14169v1",
-    "date": "2026-12-09",
-    "title": "MedSliM: Adaptive Routing of Heterogeneous 2D Foundation Model Features for Volumetric Representation Learning in Medicine",
-    "authors": "Chia-Hao Chang, Patrick Wienholt, Daniel Truhn, Dennis Eschweiler",
-    "abstract": "Foundation models (FMs) for volumetric medical imaging exist as two-dimensional (2D) image encoders that process slices and three-dimensional (3D) volume encoders that process voxel data directly. Pretraining directly on 3D volumes is computationally demanding, and differences in anisotropy and resolution between pretraining and downstream data can complicate transfer. Many pretrained 2D FMs already provide informative slice features, but choosing which encoder to use for a given diagnostic task remains challenging. We introduce MedSliM, a self-supervised framework that learns volume representations from precomputed slice features of multiple frozen 2D FMs. MedSliM adaptively weights features from different FM subsets at each slice, models the slice sequence, and aligns representations of the same volume through contrastive pretraining. At inference, MedSliM can aggregate features from FMs excluded from pretraining. In this study, we pretrain MedSliM separately by modality and evaluate each model within its respective domain on knee MRI (MRNet, kneeMRI, SKM-TEA) and chest CT (CT-RATE, RadChestCT, COVID-CT-MD). On external RadChestCT, classifiers trained on CT-RATE reach a mean macro area under the receiver operating characteristic curve (AUROC) of 0.702 without refitting, above CT-CLIP and 3DINO and comparable to a supervised slice-based baseline (0.694). On kneeMRI and COVID-CT-MD, MedSliM's highest scores are obtained by aggregating features from an FM excluded from pretraining. MedSliM's best observed results by AUROC show nominally higher mean macro AUROC and lower estimated downstream emissions than 3DINO, a 3D FM baseline, on the same hardware. These findings support feature-space pretraining as a way to reuse existing 2D FMs across volumetric diagnostic tasks.",
-    "category": "Medical Imaging",
-    "source": "arXiv",
-    "published": "2026-12-09T01:53:39Z",
-    "updated": "2026-12-09T01:53:39Z",
-    "primary_category": "cs.CV",
-    "categories": [
-      "cs.CV"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.14169v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.14169v1"
-      }
-    ],
-    "score": 72,
-    "infographic": {
-      "key_insight": "MedSliM learns volumetric medical image representations by adaptively combining slice features from multiple frozen 2D foundation models, including models excluded from pretraining.",
-      "clinical_relevance": "Reusing existing 2D models could support more resource-efficient development of volumetric imaging classifiers, though clinical utility remains unestablished.",
-      "method": [
-        "Precompute slice features using multiple frozen 2D foundation models.",
-        "Adaptively weight model features at each slice and model the slice sequence.",
-        "Use contrastive pretraining to align representations of the same volume."
-      ],
-      "evidence_signal": "Evaluated on three knee MRI and three chest CT datasets, MedSliM achieved 0.702 mean macro AUROC on external RadChestCT without refitting, versus 0.694 for a supervised slice-based baseline.",
-      "watch_item": "Pretraining and evaluation were modality-specific; the reported lower emissions concern downstream computation, not necessarily total lifecycle costs.",
-      "hashtags": [
-        "#MedicalImaging",
-        "#FoundationModels",
-        "#SelfSupervisedLearning",
-        "#VolumetricImaging",
-        "#EfficientAI"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-09-arxiv-medslim_adaptive_routing_of_heterogeneous_2d_foundation_model_features_for_volumetric_repr",
-      "paper_title": "MedSliM: Adaptive Routing of Heterogeneous 2D Foundation Model Features for Volumetric Representation Learning in Medicine",
-      "paper_date": "2026-12-09",
-      "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-12T22:50:37",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-10-arxiv-a_reliable_ai_powered_kaplan_meier_estimator",
-    "arxiv_id": "2612.17321v1",
-    "date": "2026-12-10",
-    "title": "A reliable AI-powered Kaplan-Meier estimator",
-    "authors": "Rebecca Farina, Allen Goodman, Nikita Makarov, Clara Fannjiang",
-    "abstract": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population, who are not in the trial and whose outcomes are unknown. We describe a nonparametric estimator for the population survival function, the AI-powered Kaplan-Meier estimator, that combines the trial data, the covariates of these covariate-only individuals, and any machine-learning predictor of event times. The estimator builds upon the celebrated Kaplan-Meier estimator and inherits its favorable statistical properties: it is a uniformly consistent and asymptotically normal estimator of the population survival function, regardless of the event-time predictor used. At the same time, the AI-powered Kaplan-Meier estimator leverages information contained in the event-time predictions to exhibit a larger effective sample size, and therefore tighter confidence intervals, than the Kaplan-Meier estimator based on the trial data alone. The better the predictions, the greater this boost in effective sample size, which enables investigators to translate machine-learning advances into improved statistical power. The approach naturally yields analogous AI-powered estimators for scalar quantities derived from the survival function, such as the median event time and the restricted mean survival time. We demonstrate the benefits of the AI-powered Kaplan-Meier estimator on tabular, histopathology, and radiography datasets, with a suite of event-time predictors ranging from Cox models to tabular and vision foundation models.",
-    "category": "Medical Imaging",
-    "source": "arXiv",
-    "published": "2026-12-10T18:58:07Z",
-    "updated": "2026-12-10T18:58:07Z",
-    "primary_category": "stat.ML",
-    "categories": [
-      "stat.ML",
-      "cs.LG"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.17321v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.17321v1"
-      }
-    ],
-    "score": 71,
-    "infographic": {
-      "key_insight": "The AI-powered Kaplan–Meier estimator uses machine-learning predictions and additional covariate-only data to improve survival estimation precision while retaining asymptotic statistical guarantees regardless of predictor choice.",
-      "clinical_relevance": "The approach could improve statistical power for clinical studies with time-to-event outcomes without requiring observed outcomes for every additional individual.",
-      "method": [
-        "Combine trial survival data with covariates from additional individuals in the same population.",
-        "Incorporate predictions from any machine-learning event-time model into a nonparametric Kaplan–Meier extension.",
-        "Estimate survival curves and derived measures, including median event time and restricted mean survival time."
-      ],
-      "evidence_signal": "The abstract reports benefits on tabular, histopathology, and radiography datasets using predictors ranging from Cox models to tabular and vision foundation models, but gives no numerical effect sizes.",
-      "watch_item": "Precision gains depend on prediction quality, and implementation must check that the additional covariate-only individuals represent the trial’s target population.",
-      "hashtags": [
-        "#SurvivalAnalysis",
-        "#KaplanMeier",
-        "#AIinMedicine",
-        "#ClinicalTrials",
-        "#MedicalImaging"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-10-arxiv-a_reliable_ai_powered_kaplan_meier_estimator",
-      "paper_title": "A reliable AI-powered Kaplan-Meier estimator",
-      "paper_date": "2026-12-10",
-      "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-12T22:50:39",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-10-arxiv-do_llms_notice_implausible_tabular_values_during_prediction",
-    "arxiv_id": "2612.17152v1",
-    "date": "2026-12-10",
-    "title": "Do LLMs Notice Implausible Tabular Values During Prediction?",
-    "authors": "Hoon Cho, Emily Black",
-    "abstract": "Large language models (LLMs) are increasingly used for decision support in high-stakes domains such as healthcare, where tabular inputs may contain erroneous inputs that show up as out-of-distribution (OOD) values, potentially leading to incorrect diagnoses or other impactful decisions. In this work, we study (1) how well LLMs flag OOD inputs and (2) how such inputs influence predictions. We introduce a controlled perturbation framework for measuring the effects of OOD inputs, and define metrics for three behaviors: explicit flagging of OOD values, ignoring OOD values (no observed impact), and silent shifts, where predictions change as a result of OOD perturbations, but the model does not explicitly flag the abnormal input in its rationale. Across three clinical prediction tasks and eight LLMs, we find that models rarely flag OOD values--in some cases as little as 1% of the time--and frequently exhibit silent shifts. Abnormality-aware prompting partially mitigates these failures but produces inconsistent improvements.",
-    "category": "Health Systems",
-    "source": "arXiv",
-    "published": "2026-12-10T17:27:17Z",
-    "updated": "2026-12-10T17:27:17Z",
-    "primary_category": "cs.AI",
-    "categories": [
-      "cs.AI"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.17152v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.17152v1"
-      }
-    ],
-    "score": 71,
-    "infographic": {
-      "key_insight": "LLMs can change clinical predictions in response to implausible tabular values without explicitly flagging those values.",
-      "clinical_relevance": "Erroneous patient data could silently influence LLM-based decision support, underscoring the need for input validation.",
-      "method": [
-        "Applied controlled out-of-distribution (OOD) perturbations to tabular inputs.",
-        "Measured explicit flagging, no observed prediction impact, and unflagged prediction changes.",
-        "Tested whether abnormality-aware prompting reduced failures."
-      ],
-      "evidence_signal": "Across three clinical prediction tasks and eight LLMs, OOD flagging rates were as low as 1% in some cases, and unflagged prediction changes were frequent.",
-      "watch_item": "Abnormality-aware prompting produced inconsistent improvements and should not be assumed to reliably catch implausible inputs.",
-      "hashtags": [
-        "#AIMedicine",
-        "#ClinicalAI",
-        "#DataQuality",
-        "#LLMEvaluation",
-        "#PatientSafety"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-10-arxiv-do_llms_notice_implausible_tabular_values_during_prediction",
-      "paper_title": "Do LLMs Notice Implausible Tabular Values During Prediction?",
-      "paper_date": "2026-12-10",
-      "paper_category": "Health Systems",
-      "generated_at": "2026-12-12T22:50:41",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-10-arxiv-lingsante_3_1_flash_pushing_the_frontier_of_medical_intelligence",
-    "arxiv_id": "2612.16318v1",
-    "date": "2026-12-10",
-    "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-    "authors": "LingSante Team",
-    "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
-    "category": "Health Systems",
-    "source": "arXiv",
-    "published": "2026-12-10T08:12:49Z",
-    "updated": "2026-12-10T08:12:49Z",
-    "primary_category": "cs.CL",
-    "categories": [
-      "cs.CL"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.16318v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.16318v1"
-      }
-    ],
-    "score": 71,
-    "infographic": {
-      "key_insight": "LingSante-3.1-flash is an open-weight mixture-of-experts model designed to combine medical reasoning, evidence-grounded judgment, and tool-based action while retaining general capabilities.",
-      "clinical_relevance": "The model targets healthcare workflows requiring evidence interpretation and multistep decisions, but the abstract does not establish safety or effectiveness in patient care.",
-      "method": [
-        "560B total parameters, with 25B activated per token.",
-        "Staged training combines medical and general pretraining, diagnostic and tool-use midtraining, and verifiable-task post-training.",
-        "Multi-teacher on-policy distillation integrates specialized capabilities; an exploratory variant preserves valid alternative student solutions."
-      ],
-      "evidence_signal": "Training includes a curated 2.4T-token medical corpus; the abstract reports strong medical and general reasoning and agentic evaluations without naming benchmarks or providing scores.",
-      "watch_item": "Real-world deployment would require independent clinical validation and workflow-specific safety evaluation beyond the results described in the abstract.",
-      "hashtags": [
-        "#MedicalAI",
-        "#OpenWeightModels",
-        "#ClinicalReasoning",
-        "#AgenticAI",
-        "#HealthSystems"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-10-arxiv-lingsante_3_1_flash_pushing_the_frontier_of_medical_intelligence",
-      "paper_title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "paper_date": "2026-12-10",
-      "paper_category": "Health Systems",
-      "generated_at": "2026-12-12T22:50:43",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-07-arxiv-prostcam_interpretable_prostate_cancer_detection_in_micro_ultrasound_under_weak_concept_su",
-    "arxiv_id": "2612.10694v1",
-    "date": "2026-12-07",
-    "title": "ProstCam: Interpretable Prostate Cancer Detection in Micro-Ultrasound under Weak Concept Supervision",
-    "authors": "Obed Dzikunu, Mohamed Harmanani, Zhuoxin Guo, Mohammad Mahdi Abootorabi, Emese Elkind, Hannes Cash",
-    "abstract": "Purpose: Micro-ultrasound (muUS) is a high-resolution, accessible alternative to MRI for guiding prostate biopsies, but its interpretation requires specialized expertise and relies on subjective clinical risk scoring (PRI-MUS). Existing deep learning models for clinically significant prostate cancer (csPCa) detection offer limited interpretability. We propose ProstCam, an interpretable model that predicts csPCa through clinician-defined visual patterns and generates spatial risk maps without manual concept annotations or pathology-based spatial supervision. Methods: ProstCam predicts 11 PRI-MUS visual patterns from each muUS frame, which feed into separate branches for risk scoring and cancer detection. These concepts are learned weakly from routine operator-assigned risk scores. To account for grading uncertainty between adjacent scores, biopsy tumor percentage is used to soften borderline targets. Spatial evidence maps are generated via signed Grad-CAM. ProstCam was evaluated on 2,161 biopsy cores (155 patients) across three medical centers using leave-one-center-out validation. Results: Using images alone, ProstCam matched black-box models and outperformed the strongest interpretable baseline (72.0% vs. 62.9% AUROC, p < 0.001). Incorporating age and PSA yielded the best performance at both core and patient levels. Predicted concepts showed greater clinical agreement than the leading baseline (64.6% vs. 52.7% AUROC, p < 0.01). ProstCam distinguished cancer within identically scored intermediate-risk cores (68.7% AUROC), while target softening improved high-risk core AUROC by 4.5 percentage points.",
-    "category": "Medical Imaging",
-    "source": "arXiv",
-    "published": "2026-12-07T09:36:43Z",
-    "updated": "2026-12-07T09:36:43Z",
-    "primary_category": "cs.CV",
-    "categories": [
-      "cs.CV"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.10694v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.10694v1"
-      }
-    ],
-    "score": 70,
-    "infographic": {
-      "key_insight": "ProstCam detects clinically significant prostate cancer through interpretable ultrasound patterns, matching black-box models and outperforming the strongest interpretable baseline.",
-      "clinical_relevance": "The model could support micro-ultrasound interpretation during prostate biopsy by linking cancer predictions to clinician-defined visual patterns and spatial evidence maps.",
-      "method": [
-        "Predicts 11 PRI-MUS visual patterns from micro-ultrasound frames using routine risk scores as weak supervision.",
-        "Uses predicted patterns in separate risk-scoring and cancer-detection branches, with biopsy tumor percentage softening uncertain targets.",
-        "Generates signed Grad-CAM spatial evidence maps without manual concept labels or pathology-based spatial supervision."
-      ],
-      "evidence_signal": "Leave-one-center-out evaluation on 2,161 biopsy cores from 155 patients across three centers showed image-only AUROC of 72.0% versus 62.9% for the strongest interpretable baseline (p < 0.001).",
-      "watch_item": "Prospective clinical utility and the spatial accuracy of evidence maps remain unestablished by the reported evaluation.",
-      "hashtags": [
-        "#ProstateCancer",
-        "#MicroUltrasound",
-        "#InterpretableAI",
-        "#MedicalImaging",
-        "#WeakSupervision"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-07-arxiv-prostcam_interpretable_prostate_cancer_detection_in_micro_ultrasound_under_weak_concept_su",
-      "paper_title": "ProstCam: Interpretable Prostate Cancer Detection in Micro-Ultrasound under Weak Concept Supervision",
-      "paper_date": "2026-12-07",
-      "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-12T22:50:45",
+      "generated_at": "2026-12-13T22:26:04",
       "generator": "openai"
     }
   }
