@@ -1,19 +1,19 @@
 {
-  "key_insight": "Medical imaging OOD monitors can misfire on new patients when their alarm thresholds are calibrated on patients already seen by the model or scoring method.",
-  "clinical_relevance": "Patient overlap can distort deployment alerts, so apparent calibration on familiar patients may not translate to reliable monitoring of new patients.",
+  "key_insight": "Medical-imaging deployment monitors can miscalibrate when thresholds are set using patients already seen by the model or scoring method.",
+  "clinical_relevance": "On new patients, this overlap can cause excessive or insufficient alarms for in-distribution images, undermining monitoring reliability.",
   "method": [
-    "Evaluated patient-overlap effects on OOD scores and alarm thresholds across medical imaging datasets.",
-    "Separated leakage from score fitting and backbone fine-tuning.",
-    "Tested calibration on patients unseen by both the model and score, including variability across calibration draws."
+    "Evaluated patient overlap in model training, score fitting and threshold calibration.",
+    "Compared frozen foundation models with fine-tuned backbones to distinguish leakage channels.",
+    "Tested calibration on patients unseen by both model and score, including variability across calibration draws."
   ],
-  "evidence_signal": "In capsule endoscopy, a nominal 5% alarm threshold flagged about 37% of new-patient ID frames; patient-held-out calibration achieved median coverage of 94–96% across 16 dataset–backbone–score combinations.",
-  "watch_item": "Near-target median coverage can hide substantial variability: individual calibration draws may fall well short, especially with correlated images from the same patient.",
+  "evidence_signal": "Held-out-patient calibration achieved 94–96% median coverage across 16 dataset–backbone–score combinations, while a capsule-endoscopy monitor calibrated on seen videos flagged about 37% of new in-distribution frames instead of 5%.",
+  "watch_item": "Good median coverage can mask poor individual calibrations; report variability across calibration draws and patients, especially when each patient contributes many correlated images.",
   "hashtags": [
     "#MedicalAI",
     "#MedicalImaging",
     "#OODDetection",
-    "#PatientLevelSplits",
-    "#ModelCalibration"
+    "#PatientLevelCalibration",
+    "#AIValidation"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging",
   "paper_date": "2026-12-10",
   "paper_category": "Medical Imaging",
-  "generated_at": "2026-12-13T22:25:42",
+  "generated_at": "2026-12-15T02:59:41",
   "generator": "openai"
 }

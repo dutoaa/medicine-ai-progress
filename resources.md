@@ -1,33 +1,57 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-12-13
+Generated: 2026-12-15
 Public site: https://dutoaa.github.io/medicine-ai-progress/
 
-## 1. AI-Assisted Pneumonia Detection, Localisation and Report Generation from Chest X-rays
+## 1. Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model
 
-- Date: 2026-12-08
+- Date: 2026-12-12
+- Category: Health Systems
+- Source: arXiv - https://arxiv.org/abs/2612.19656v1
+- PDF: https://arxiv.org/pdf/2612.19656v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-12-arxiv-simulating_patient_trajectories_at_health_system_scale_with_a_generative_ehr_foundation_mo_infographic.json
+
+## 2. REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation
+
+- Date: 2026-12-10
 - Category: Medical Imaging
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.03.20.26348879v2
-- PDF: https://www.medrxiv.org/content/10.64898/2026.03.20.26348879v2.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-08-medrxiv-ai_assisted_pneumonia_detection_localisation_and_report_generation_from_chest_x_rays_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.19192v1
+- PDF: https://arxiv.org/pdf/2612.19192v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-reform_read_only_error_weighted_fusion_of_regional_maps_for_medical_vision_language_segmen_infographic.json
 
-## 2. PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale
+## 3. AI-based classification and prioritization of melanocytic skin lesions from histopathology images
 
-- Date: 2026-12-08
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.12226v1
-- PDF: https://arxiv.org/pdf/2612.12226v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-08-arxiv-pm1_a_multimodal_foundation_model_for_genomes_phenotypes_and_images_at_biobank_scale_infographic.json
+- Date: 2026-12-11
+- Category: Diagnostics
+- Source: arXiv - https://arxiv.org/abs/2612.19220v1
+- PDF: https://arxiv.org/pdf/2612.19220v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-ai_based_classification_and_prioritization_of_melanocytic_skin_lesions_from_histopathology_infographic.json
 
-## 3. BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine
+## 4. The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research
 
-- Date: 2026-12-07
+- Date: 2026-12-12
 - Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.10515v1
-- PDF: https://arxiv.org/pdf/2612.10515v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-07-arxiv-biomedeureka_turning_real_world_patient_journeys_into_a_self_improving_biomedical_discover_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.19727v1
+- PDF: https://arxiv.org/pdf/2612.19727v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-12-arxiv-the_epistemological_ladder_descent_for_scale_ascent_for_understanding_in_ai_enabled_biomed_infographic.json
 
-## 4. OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks
+## 5. A diffusion model based on quantum-channel corruption: Application to oral cancer images
+
+- Date: 2026-12-11
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.18757v1
+- PDF: https://arxiv.org/pdf/2612.18757v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-a_diffusion_model_based_on_quantum_channel_corruption_application_to_oral_cancer_images_infographic.json
+
+## 6. Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding
+
+- Date: 2026-12-11
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.18150v1
+- PDF: https://arxiv.org/pdf/2612.18150v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-cross_modal_heterogeneous_privileged_policy_optimization_for_medical_image_understanding_infographic.json
+
+## 7. OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks
 
 - Date: 2026-12-10
 - Category: Clinical NLP
@@ -35,7 +59,23 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.16976v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-omnipathbench_a_comprehensive_benchmark_for_pathology_mllms_across_visual_modalities_and_c_infographic.json
 
-## 5. The Bonn EEG dataset was never designed for epilepsy diagnosis
+## 8. RACE: Reliability-Aware Clinical Evidence Collaboration for Longitudinal Radiology Report Generation
+
+- Date: 2026-12-12
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.19564v1
+- PDF: https://arxiv.org/pdf/2612.19564v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-12-arxiv-race_reliability_aware_clinical_evidence_collaboration_for_longitudinal_radiology_report_g_infographic.json
+
+## 9. Adversarial Robustness of Capsule Networks for Medical Image Classification
+
+- Date: 2026-12-10
+- Category: Medical Imaging
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.03.09.26347900v4
+- PDF: https://www.medrxiv.org/content/10.64898/2026.03.09.26347900v4.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-medrxiv-adversarial_robustness_of_capsule_networks_for_medical_image_classification_infographic.json
+
+## 10. The Bonn EEG dataset was never designed for epilepsy diagnosis
 
 - Date: 2026-12-09
 - Category: Diagnostics
@@ -43,39 +83,47 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.15061v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-09-arxiv-the_bonn_eeg_dataset_was_never_designed_for_epilepsy_diagnosis_infographic.json
 
-## 6. Clinicians Vibe Coding Their Own Tools to Monitor Patients with Type 1 Diabetes
+## 11. PurCA: a physics-based generative model for cardiac digital twins
 
-- Date: 2026-12-08
+- Date: 2026-12-11
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.19380v1
+- PDF: https://arxiv.org/pdf/2612.19380v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-purca_a_physics_based_generative_model_for_cardiac_digital_twins_infographic.json
+
+## 12. Detecting Lymph Node Metastasis in Micro-CT: Radiomic vs. Foundation-model Representations
+
+- Date: 2026-12-10
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.17503v1
+- PDF: https://arxiv.org/pdf/2612.17503v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-detecting_lymph_node_metastasis_in_micro_ct_radiomic_vs_foundation_model_representations_infographic.json
+
+## 13. ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care
+
+- Date: 2026-12-11
 - Category: Health Systems
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.06.26369507v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.06.26369507v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-08-medrxiv-clinicians_vibe_coding_their_own_tools_to_monitor_patients_with_type_1_diabetes_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.19399v1
+- PDF: https://arxiv.org/pdf/2612.19399v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-extends_empowering_domain_experts_to_build_personalized_ai_proxies_for_asynchronous_patien_infographic.json
 
-## 7. Insomnia, Synucleinopathy Risk, and Orexin Antagonist Treatment
+## 14. Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets
 
-- Date: 2026-12-08
-- Category: Drug Discovery
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.07.26369854v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.07.26369854v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-08-medrxiv-insomnia_synucleinopathy_risk_and_orexin_antagonist_treatment_infographic.json
+- Date: 2026-12-11
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.18696v1
+- PDF: https://arxiv.org/pdf/2612.18696v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-segmento_flexible_in_context_segmentation_of_3d_biomedical_imaging_datasets_infographic.json
 
-## 8. A Modular Multiagent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer's Disease
+## 15. cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction
 
-- Date: 2026-12-08
-- Category: Diagnostics
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.05.26369743v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.05.26369743v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-08-medrxiv-a_modular_multiagent_ai_explanation_framework_and_causal_association_study_for_risk_analys_infographic.json
+- Date: 2026-12-11
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.18908v1
+- PDF: https://arxiv.org/pdf/2612.18908v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-cnode_a_continuous_time_neural_ode_transformer_for_early_sepsis_prediction_infographic.json
 
-## 9. The Association Between Pollution and Hypertrophic Cardiomyopathy Prevalence
-
-- Date: 2026-12-07
-- Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.04.26369602v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.04.26369602v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-07-medrxiv-the_association_between_pollution_and_hypertrophic_cardiomyopathy_prevalence_infographic.json
-
-## 10. Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging
+## 16. Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging
 
 - Date: 2026-12-10
 - Category: Medical Imaging
@@ -83,82 +131,34 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.16298v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-your_ood_monitor_has_seen_these_patients_group_overlap_miscalibrates_deployment_monitors_i_infographic.json
 
-## 11. Sepia: A Public Framework for Evaluating Pathology Foundation Models on Immunohistochemistry
+## 17. Registers Are More Valuable Than You Think: Out-of-Distribution Robustness in Pathology Foundation Models
 
-- Date: 2026-12-10
+- Date: 2026-12-12
 - Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.16520v1
-- PDF: https://arxiv.org/pdf/2612.16520v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-sepia_a_public_framework_for_evaluating_pathology_foundation_models_on_immunohistochemistr_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.19635v1
+- PDF: https://arxiv.org/pdf/2612.19635v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-12-arxiv-registers_are_more_valuable_than_you_think_out_of_distribution_robustness_in_pathology_fou_infographic.json
 
-## 12. EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis
+## 18. Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions
 
-- Date: 2026-12-09
-- Category: Diagnostics
-- Source: arXiv - https://arxiv.org/abs/2612.14933v1
-- PDF: https://arxiv.org/pdf/2612.14933v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-09-arxiv-echoped_agent_a_traceable_multi_agent_framework_for_pediatric_echocardiography_diagnosis_infographic.json
+- Date: 2026-12-11
+- Category: Health Systems
+- Source: arXiv - https://arxiv.org/abs/2612.18852v1
+- PDF: https://arxiv.org/pdf/2612.18852v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-beyond_single_turn_safety_evaluating_privacy_and_documentation_boundaries_in_multi_turn_cl_infographic.json
 
-## 13. CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models
+## 19. SQuARe: Robust Study-Level Radiology Models from Any Frozen Volume Encoder
 
-- Date: 2026-12-10
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.16947v1
-- PDF: https://arxiv.org/pdf/2612.16947v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-cmed_eval_a_systematic_chinese_medical_benchmark_for_evaluating_large_language_models_infographic.json
-
-## 14. Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals
-
-- Date: 2026-12-10
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.16769v1
-- PDF: https://arxiv.org/pdf/2612.16769v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-growing_old_in_latent_space_auditing_condition_specific_reliance_on_age_in_emergency_triag_infographic.json
-
-## 15. FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis
-
-- Date: 2026-12-10
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.15949v1
-- PDF: https://arxiv.org/pdf/2612.15949v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-folia_a_vision_language_foundation_model_for_plant_disease_image_analysis_infographic.json
-
-## 16. Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification
-
-- Date: 2026-12-09
+- Date: 2026-12-11
 - Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.14511v1
-- PDF: https://arxiv.org/pdf/2612.14511v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-09-arxiv-fine_tuning_a_pretrained_actigraphy_transformer_for_interpretable_mild_cognitive_impairmen_infographic.json
+- Source: arXiv - https://arxiv.org/abs/2612.18634v1
+- PDF: https://arxiv.org/pdf/2612.18634v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-square_robust_study_level_radiology_models_from_any_frozen_volume_encoder_infographic.json
 
-## 17. Generative Large Language Models for Automated Pathology Report Error Detection
+## 20. Policy Placement and Evidence Access in Multi-Agent EHR Workflows
 
-- Date: 2026-12-07
-- Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-07-medrxiv-generative_large_language_models_for_automated_pathology_report_error_detection_infographic.json
-
-## 18. CoMeL: Core Entity-Driven Medical Knowledge Extraction with Large Language Models
-
-- Date: 2026-12-10
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.16005v1
-- PDF: https://arxiv.org/pdf/2612.16005v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-comel_core_entity_driven_medical_knowledge_extraction_with_large_language_models_infographic.json
-
-## 19. Diagnostic Accuracy of Six Large Language Models in Generating Differential Diagnoses for Real-World Inpatient Infectious-Disease Cases: A Comparative Study
-
-- Date: 2026-12-08
-- Category: Clinical NLP
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.05.26369745v1
-- PDF: https://www.medrxiv.org/content/10.64898/2026.12.05.26369745v1.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-08-medrxiv-diagnostic_accuracy_of_six_large_language_models_in_generating_differential_diagnoses_for_infographic.json
-
-## 20. Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge
-
-- Date: 2026-12-09
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.15914v1
-- PDF: https://arxiv.org/pdf/2612.15914v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-09-arxiv-accelerating_qsar_modeling_with_human_ai_collaboration_a_case_study_from_a_computational_b_infographic.json
+- Date: 2026-12-11
+- Category: Health Systems
+- Source: arXiv - https://arxiv.org/abs/2612.17996v1
+- PDF: https://arxiv.org/pdf/2612.17996v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-policy_placement_and_evidence_access_in_multi_agent_ehr_workflows_infographic.json
