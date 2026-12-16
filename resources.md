@@ -1,9 +1,49 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-12-15
+Generated: 2026-12-16
 Public site: https://dutoaa.github.io/medicine-ai-progress/
 
-## 1. Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model
+## 1. Self-supervised deep learning methods for medical image analysis
+
+- Date: 2026-12-13
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.20710v1
+- PDF: https://arxiv.org/pdf/2612.20710v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-13-arxiv-self_supervised_deep_learning_methods_for_medical_image_analysis_infographic.json
+
+## 2. MANTA: Medical Answers, Natively from Text And images
+
+- Date: 2026-12-14
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.23439v1
+- PDF: https://arxiv.org/pdf/2612.23439v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-14-arxiv-manta_medical_answers_natively_from_text_and_images_infographic.json
+
+## 3. MRFlow: Autoregressive 3D Brain MRI Generation from Radiology Reports
+
+- Date: 2026-12-14
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.22081v1
+- PDF: https://arxiv.org/pdf/2612.22081v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-14-arxiv-mrflow_autoregressive_3d_brain_mri_generation_from_radiology_reports_infographic.json
+
+## 4. ECHO-AI: An RTMS-Powered Multimodal In-Meeting Assistant with RAG and Vision-Language Grounding for Clinical Tele-Education
+
+- Date: 2026-12-14
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.21374v1
+- PDF: https://arxiv.org/pdf/2612.21374v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-14-arxiv-echo_ai_an_rtms_powered_multimodal_in_meeting_assistant_with_rag_and_vision_language_groun_infographic.json
+
+## 5. Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision
+
+- Date: 2026-12-15
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.23655v1
+- PDF: https://arxiv.org/pdf/2612.23655v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-arxiv-evidence_bottleneck_agent_for_psychiatric_diagnosis_measuring_and_restricting_what_moves_t_infographic.json
+
+## 6. Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model
 
 - Date: 2026-12-12
 - Category: Health Systems
@@ -11,7 +51,23 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.19656v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-12-arxiv-simulating_patient_trajectories_at_health_system_scale_with_a_generative_ehr_foundation_mo_infographic.json
 
-## 2. REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation
+## 7. Visual In-Context Learning for Ophthalmic Diagnosis
+
+- Date: 2026-12-15
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.23613v1
+- PDF: https://arxiv.org/pdf/2612.23613v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-arxiv-visual_in_context_learning_for_ophthalmic_diagnosis_infographic.json
+
+## 8. CSAF: Machine Learning for Survival Analysis in Colon Cancer
+
+- Date: 2026-12-14
+- Category: Health Systems
+- Source: arXiv - https://arxiv.org/abs/2612.22498v1
+- PDF: https://arxiv.org/pdf/2612.22498v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-14-arxiv-csaf_machine_learning_for_survival_analysis_in_colon_cancer_infographic.json
+
+## 9. REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation
 
 - Date: 2026-12-10
 - Category: Medical Imaging
@@ -19,7 +75,15 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.19192v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-reform_read_only_error_weighted_fusion_of_regional_maps_for_medical_vision_language_segmen_infographic.json
 
-## 3. AI-based classification and prioritization of melanocytic skin lesions from histopathology images
+## 10. Domain-Specific Robustness Evaluation of Vision-Language Models
+
+- Date: 2026-12-13
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.20727v1
+- PDF: https://arxiv.org/pdf/2612.20727v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-13-arxiv-domain_specific_robustness_evaluation_of_vision_language_models_infographic.json
+
+## 11. AI-based classification and prioritization of melanocytic skin lesions from histopathology images
 
 - Date: 2026-12-11
 - Category: Diagnostics
@@ -27,7 +91,15 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.19220v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-ai_based_classification_and_prioritization_of_melanocytic_skin_lesions_from_histopathology_infographic.json
 
-## 4. The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research
+## 12. Self-Supervised Hierarchical Representation Learning for Neurological Outcome Prediction from Single-Timepoint EEG After Cardiac Arrest
+
+- Date: 2026-12-14
+- Category: Health Systems
+- Source: arXiv - https://arxiv.org/abs/2612.22095v1
+- PDF: https://arxiv.org/pdf/2612.22095v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-14-arxiv-self_supervised_hierarchical_representation_learning_for_neurological_outcome_prediction_f_infographic.json
+
+## 13. The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research
 
 - Date: 2026-12-12
 - Category: Clinical NLP
@@ -35,130 +107,58 @@ Public site: https://dutoaa.github.io/medicine-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.19727v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-12-arxiv-the_epistemological_ladder_descent_for_scale_ascent_for_understanding_in_ai_enabled_biomed_infographic.json
 
-## 5. A diffusion model based on quantum-channel corruption: Application to oral cancer images
+## 14. Multi-Resolution Generation of Electronic Health Records
+
+- Date: 2026-12-12
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.20196v1
+- PDF: https://arxiv.org/pdf/2612.20196v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-12-arxiv-multi_resolution_generation_of_electronic_health_records_infographic.json
+
+## 15. Understanding Cross-Modal Interaction in Multimodal Deep Learning: A Study in PET/CT Segmentation
+
+- Date: 2026-12-12
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.19794v1
+- PDF: https://arxiv.org/pdf/2612.19794v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-12-arxiv-understanding_cross_modal_interaction_in_multimodal_deep_learning_a_study_in_pet_ct_segmen_infographic.json
+
+## 16. When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials
+
+- Date: 2026-12-14
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.22219v1
+- PDF: https://arxiv.org/pdf/2612.22219v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-14-arxiv-when_can_patient_models_support_virtual_control_arms_a_world_model_and_a_clinical_language_infographic.json
+
+## 17. Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks
+
+- Date: 2026-12-14
+- Category: Medical Imaging
+- Source: arXiv - https://arxiv.org/abs/2612.22116v1
+- PDF: https://arxiv.org/pdf/2612.22116v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-14-arxiv-forgetting_resistant_few_shot_adaptation_in_medical_imaging_via_localized_plasticity_in_ko_infographic.json
+
+## 18. RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding
+
+- Date: 2026-12-14
+- Category: Diagnostics
+- Source: arXiv - https://arxiv.org/abs/2612.21618v1
+- PDF: https://arxiv.org/pdf/2612.21618v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-14-arxiv-rsi_icd_recursive_self_improvement_of_multi_agent_workflows_for_clinical_coding_infographic.json
+
+## 19. BioScout: Agentic Evidence Navigation for Biomedical Knowledge Graph Link Prediction
+
+- Date: 2026-12-13
+- Category: Clinical NLP
+- Source: arXiv - https://arxiv.org/abs/2612.20542v1
+- PDF: https://arxiv.org/pdf/2612.20542v1
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-13-arxiv-bioscout_agentic_evidence_navigation_for_biomedical_knowledge_graph_link_prediction_infographic.json
+
+## 20. A diffusion model based on quantum-channel corruption: Application to oral cancer images
 
 - Date: 2026-12-11
 - Category: Medical Imaging
 - Source: arXiv - https://arxiv.org/abs/2612.18757v1
 - PDF: https://arxiv.org/pdf/2612.18757v1
 - Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-a_diffusion_model_based_on_quantum_channel_corruption_application_to_oral_cancer_images_infographic.json
-
-## 6. Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding
-
-- Date: 2026-12-11
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.18150v1
-- PDF: https://arxiv.org/pdf/2612.18150v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-cross_modal_heterogeneous_privileged_policy_optimization_for_medical_image_understanding_infographic.json
-
-## 7. OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks
-
-- Date: 2026-12-10
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.16976v1
-- PDF: https://arxiv.org/pdf/2612.16976v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-omnipathbench_a_comprehensive_benchmark_for_pathology_mllms_across_visual_modalities_and_c_infographic.json
-
-## 8. RACE: Reliability-Aware Clinical Evidence Collaboration for Longitudinal Radiology Report Generation
-
-- Date: 2026-12-12
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.19564v1
-- PDF: https://arxiv.org/pdf/2612.19564v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-12-arxiv-race_reliability_aware_clinical_evidence_collaboration_for_longitudinal_radiology_report_g_infographic.json
-
-## 9. Adversarial Robustness of Capsule Networks for Medical Image Classification
-
-- Date: 2026-12-10
-- Category: Medical Imaging
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.03.09.26347900v4
-- PDF: https://www.medrxiv.org/content/10.64898/2026.03.09.26347900v4.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-medrxiv-adversarial_robustness_of_capsule_networks_for_medical_image_classification_infographic.json
-
-## 10. The Bonn EEG dataset was never designed for epilepsy diagnosis
-
-- Date: 2026-12-09
-- Category: Diagnostics
-- Source: arXiv - https://arxiv.org/abs/2612.15061v1
-- PDF: https://arxiv.org/pdf/2612.15061v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-09-arxiv-the_bonn_eeg_dataset_was_never_designed_for_epilepsy_diagnosis_infographic.json
-
-## 11. PurCA: a physics-based generative model for cardiac digital twins
-
-- Date: 2026-12-11
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.19380v1
-- PDF: https://arxiv.org/pdf/2612.19380v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-purca_a_physics_based_generative_model_for_cardiac_digital_twins_infographic.json
-
-## 12. Detecting Lymph Node Metastasis in Micro-CT: Radiomic vs. Foundation-model Representations
-
-- Date: 2026-12-10
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.17503v1
-- PDF: https://arxiv.org/pdf/2612.17503v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-detecting_lymph_node_metastasis_in_micro_ct_radiomic_vs_foundation_model_representations_infographic.json
-
-## 13. ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care
-
-- Date: 2026-12-11
-- Category: Health Systems
-- Source: arXiv - https://arxiv.org/abs/2612.19399v1
-- PDF: https://arxiv.org/pdf/2612.19399v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-extends_empowering_domain_experts_to_build_personalized_ai_proxies_for_asynchronous_patien_infographic.json
-
-## 14. Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets
-
-- Date: 2026-12-11
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.18696v1
-- PDF: https://arxiv.org/pdf/2612.18696v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-segmento_flexible_in_context_segmentation_of_3d_biomedical_imaging_datasets_infographic.json
-
-## 15. cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction
-
-- Date: 2026-12-11
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.18908v1
-- PDF: https://arxiv.org/pdf/2612.18908v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-cnode_a_continuous_time_neural_ode_transformer_for_early_sepsis_prediction_infographic.json
-
-## 16. Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging
-
-- Date: 2026-12-10
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.16298v1
-- PDF: https://arxiv.org/pdf/2612.16298v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-10-arxiv-your_ood_monitor_has_seen_these_patients_group_overlap_miscalibrates_deployment_monitors_i_infographic.json
-
-## 17. Registers Are More Valuable Than You Think: Out-of-Distribution Robustness in Pathology Foundation Models
-
-- Date: 2026-12-12
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.19635v1
-- PDF: https://arxiv.org/pdf/2612.19635v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-12-arxiv-registers_are_more_valuable_than_you_think_out_of_distribution_robustness_in_pathology_fou_infographic.json
-
-## 18. Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions
-
-- Date: 2026-12-11
-- Category: Health Systems
-- Source: arXiv - https://arxiv.org/abs/2612.18852v1
-- PDF: https://arxiv.org/pdf/2612.18852v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-beyond_single_turn_safety_evaluating_privacy_and_documentation_boundaries_in_multi_turn_cl_infographic.json
-
-## 19. SQuARe: Robust Study-Level Radiology Models from Any Frozen Volume Encoder
-
-- Date: 2026-12-11
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.18634v1
-- PDF: https://arxiv.org/pdf/2612.18634v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-square_robust_study_level_radiology_models_from_any_frozen_volume_encoder_infographic.json
-
-## 20. Policy Placement and Evidence Access in Multi-Agent EHR Workflows
-
-- Date: 2026-12-11
-- Category: Health Systems
-- Source: arXiv - https://arxiv.org/abs/2612.17996v1
-- PDF: https://arxiv.org/pdf/2612.17996v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-11-arxiv-policy_placement_and_evidence_access_in_multi_agent_ehr_workflows_infographic.json
