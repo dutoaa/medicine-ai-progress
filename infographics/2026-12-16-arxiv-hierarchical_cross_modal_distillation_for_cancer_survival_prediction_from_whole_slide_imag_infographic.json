@@ -1,13 +1,13 @@
 {
-  "key_insight": "Hierarchical Cross-modal Distillation transfers pathology–genomics knowledge into a whole-slide-image-only model to improve cancer survival prediction without genomic inputs at inference.",
-  "clinical_relevance": "This approach could reduce reliance on costly genomic sequencing for prognostic modeling, but clinical utility remains unproven.",
+  "key_insight": "Hierarchical Cross-modal Distillation transfers pathology–genomics knowledge during training to improve survival prediction using whole slide images alone at inference.",
+  "clinical_relevance": "The approach could support image-based cancer risk stratification when genomic sequencing is unavailable, but clinical utility remains unproven.",
   "method": [
-    "Train a pathology-only student using a frozen teacher informed by paired pathology and genomic data.",
-    "Align slide-level representations and reconstruct masked, position-matched teacher patch representations.",
-    "Optimize with survival supervision, then discard the teacher and auxiliary distillation modules for inference."
+    "Train a pathology-only student using paired pathology–genomics data and a frozen multimodal teacher.",
+    "Align slide-level representations through Slide Prognostic Distillation.",
+    "Reconstruct masked, genomics-informed patch representations from visible tissue context; discard distillation modules at inference."
   ],
-  "evidence_signal": "Across five TCGA datasets, HCD reported the highest overall C-index among evaluated WSI-only inference methods (0.6781 versus 0.6573 for TransMIL) and outperformed either distillation component alone on every dataset.",
-  "watch_item": "Training still requires paired pathology–genomics data, and the abstract reports no external or prospective clinical validation.",
+  "evidence_signal": "Across five TCGA datasets, HCD reported the highest overall C-index among evaluated WSI-only inference methods: 0.6781 versus 0.6573 for undistilled TransMIL.",
+  "watch_item": "The abstract reports TCGA evaluation but no external or prospective validation, leaving real-world generalizability uncertain.",
   "hashtags": [
     "#BiomedicalAI",
     "#ComputationalPathology",
@@ -21,6 +21,6 @@
   "paper_title": "Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images",
   "paper_date": "2026-12-16",
   "paper_category": "Biomedical AI",
-  "generated_at": "2026-12-17T13:54:36",
+  "generated_at": "2026-12-18T13:32:42",
   "generator": "openai"
 }
