@@ -1,6 +1,6 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-12-18
+Generated: 2026-12-19
 Public site: https://dutoaa.github.io/medicine-ai-progress/
 
 ## 1. Juno: a Volumetric Foundation Model for Breast MRI
