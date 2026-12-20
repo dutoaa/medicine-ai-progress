@@ -25,23 +25,23 @@
         "url": "https://arxiv.org/pdf/2612.29117v1"
       }
     ],
-    "score": 110,
+    "score": 105,
     "infographic": {
-      "key_insight": "Juno’s 3D breast MRI encoder achieved the highest mean Dice across three frozen-feature segmentation tasks, but 3D processing showed no consistent classification advantage.",
-      "clinical_relevance": "Juno could support development of breast MRI segmentation tools, but the reported benchmark does not establish clinical benefit or deployment readiness.",
+      "key_insight": "Juno’s 3D breast MRI encoder achieved the highest mean Dice across three primary frozen-feature segmentation tasks, but showed no consistent classification advantage.",
+      "clinical_relevance": "Juno could support development of breast MRI segmentation tools, though these results do not establish clinical readiness.",
       "method": [
         "Pretrained a volumetric vision transformer using DINOv2-style self-supervision on unlabeled breast MRI.",
         "Benchmarked frozen representations against general radiology and breast MRI encoders.",
         "Compared 3D and 2D configurations and evaluated whole-volume fine-tuning."
       ],
       "evidence_signal": "Pretraining used 27,732 examinations from 11,260 patients; evaluation covered five datasets spanning segmentation, image attributes, lesion classification and molecular subtype prediction.",
-      "watch_item": "Frozen representations weakly captured lesion detection and characterization, while molecular targets remained challenging across evaluated encoders.",
+      "watch_item": "Frozen representations weakly captured lesion detection and characterization, while molecular targets remained challenging under the primary evaluation protocol.",
       "hashtags": [
         "#BreastMRI",
         "#MedicalImaging",
         "#FoundationModels",
         "#SelfSupervisedLearning",
-        "#AIinMedicine"
+        "#AISegmentation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -49,7 +49,7 @@
       "paper_title": "Juno: a Volumetric Foundation Model for Breast MRI",
       "paper_date": "2026-12-17",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-19T12:53:17",
+      "generated_at": "2026-12-20T12:59:02",
       "generator": "openai"
     }
   },
@@ -78,23 +78,23 @@
         "url": "https://arxiv.org/pdf/2612.28370v1"
       }
     ],
-    "score": 97,
+    "score": 92,
     "infographic": {
-      "key_insight": "MORSE improves 3D medical image diagnosis by starting with disease hypotheses, retrieving expected signs from a medical knowledge graph, and checking those signs in the images.",
-      "clinical_relevance": "This approach could support assessment of acute abdominal conditions by combining volumetric image understanding with explicit hypothesis-verification pathways.",
+      "key_insight": "MORSE improves 3D medical image diagnosis by starting with disease hypotheses and checking their expected signs against volumetric images.",
+      "clinical_relevance": "This approach could support evaluation of acute abdominal conditions by linking model predictions to image-based evidence, but clinical benefit remains unproven.",
       "method": [
         "Train a diagnosis-aware 3D vision tokenizer using organ-level contrastive learning.",
-        "Align the tokenizer with a general-purpose LLM through a lightweight transformer and four progressively complex VQA tasks.",
-        "Retrieve disease-associated signs from a knowledge graph and verify their presence in 3D images."
+        "Align volumetric features with a language model through a lightweight transformer and four progressively complex VQA tasks.",
+        "Use a medical knowledge graph to retrieve signs for disease hypotheses and verify them in images."
       ],
-      "evidence_signal": "The abstract reports the highest average AUC among competing MLLMs across 19 acute abdominal diseases on internal EmergeCT and public Merlin datasets, but provides no numerical results.",
-      "watch_item": "Clinical utility remains unestablished; the abstract does not report prospective evaluation or effects on patient outcomes.",
+      "evidence_signal": "The abstract reports the highest average AUC among evaluated competing MLLMs across 19 acute abdominal diseases on internal EmergeCT and public Merlin datasets, without numerical results.",
+      "watch_item": "Dataset-level performance does not establish prospective clinical safety or the reliability of generated verification pathways.",
       "hashtags": [
         "#MedicalAI",
         "#3DMedicalImaging",
-        "#MultimodalLLM",
-        "#KnowledgeGraphs",
-        "#ClinicalAIResearch"
+        "#MultimodalAI",
+        "#MedicalReasoning",
+        "#AbdominalImaging"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -102,7 +102,7 @@
       "paper_title": "Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning",
       "paper_date": "2026-12-17",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-19T12:53:19",
+      "generated_at": "2026-12-20T12:59:05",
       "generator": "openai"
     }
   },
@@ -133,20 +133,20 @@
         "url": "https://arxiv.org/pdf/2612.27409v1"
       }
     ],
-    "score": 97,
+    "score": 92,
     "infographic": {
-      "key_insight": "Adding similar historical patients’ records and outcomes improved frozen LLMs’ predictions of prolonged hospital stays and ICU transfers over target-patient documentation alone.",
-      "clinical_relevance": "Relevant historical cases may improve risk prediction from longitudinal EHRs, but clinical benefit and deployment safety remain unestablished.",
+      "key_insight": "Adding retrieved records and outcomes from similar historical patients improved two frozen LLMs’ clinical predictions compared with target-patient documentation alone.",
+      "clinical_relevance": "Similar-patient context may support prediction of prolonged hospitalization and ICU transfer, but clinical benefit remains unproven.",
       "method": [
-        "Used longitudinal embeddings to retrieve similar patients from MIMIC-IV v2.2.",
+        "Used longitudinal EHR embeddings to retrieve similar patients from MIMIC-IV v2.2.",
         "Compared target documentation alone, added similar-patient outcomes, and added full similar-patient records with outcomes.",
-        "Evaluated frozen Gemma-4 26B and Nemotron-3-Super 120B on stays of at least seven days and ICU transfer after a 24-hour observation window."
+        "Evaluated frozen Gemma-4 26B and Nemotron-3-Super 120B models after a 24-hour observation window."
       ],
-      "evidence_signal": "Across 4,000 held-out admissions per task, full similar-patient context yielded AUROC/AUPRC of 0.741/0.393 and 0.740/0.396 for prolonged stays, and 0.831/0.446 and 0.827/0.419 for ICU transfer, for Gemma and Nemotron respectively.",
-      "watch_item": "The abstract reports evaluation in one EHR dataset, leaving generalizability and prospective clinical utility unestablished.",
+      "evidence_signal": "On 4,000 held-out admissions per task, full-context AUROC/AUPRC reached 0.741/0.393 and 0.740/0.396 for stays ≥7 days, and 0.831/0.446 and 0.827/0.419 for ICU transfer, for Gemma and Nemotron respectively.",
+      "watch_item": "Results from one EHR dataset do not establish generalizability or clinical utility; external and prospective validation are needed.",
       "hashtags": [
         "#ClinicalNLP",
-        "#AIMedicine",
+        "#MedicalAI",
         "#ElectronicHealthRecords",
         "#RetrievalAugmentedGeneration",
         "#ClinicalPrediction"
@@ -157,7 +157,7 @@
       "paper_title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
       "paper_date": "2026-12-16",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-19T12:53:20",
+      "generated_at": "2026-12-20T12:59:07",
       "generator": "openai"
     }
   },
@@ -187,20 +187,20 @@
         "url": "https://arxiv.org/pdf/2612.28533v1"
       }
     ],
-    "score": 91,
+    "score": 86,
     "infographic": {
-      "key_insight": "Fluent medical answers from LLMs can still fall short in domain specificity, factual consistency, and safety-critical reasoning.",
-      "clinical_relevance": "Patient-facing medication QA systems need domain-grounded evaluation beyond fluency before healthcare deployment.",
+      "key_insight": "Fluent medical answers from LLMs can still lack domain specificity, factual consistency, and safety-critical reasoning.",
+      "clinical_relevance": "Patient-facing medication QA systems need rigorous, domain-grounded evaluation before healthcare deployment.",
       "method": [
-        "Introduced MedicineQuAD using official Therapeutic Goods Administration medication information.",
-        "Evaluated 16 decoder-only and encoder-decoder LLMs with standardized zero-shot prompts.",
-        "Assessed responses using 14 complementary lexical and semantic metrics."
+        "Created MedicineQuAD from official Therapeutic Goods Administration medication information.",
+        "Evaluated 16 decoder-only and encoder-decoder LLMs using standardized zero-shot prompts.",
+        "Assessed responses with 14 complementary lexical and semantic metrics."
       ],
-      "evidence_signal": "The benchmark contains 17,592 QA pairs covering 1,466 medications, with six standardized patient-oriented questions and short and long expert reference answers.",
-      "watch_item": "Benchmark scores alone do not establish clinical safety; the abstract does not report prospective patient-facing validation.",
+      "evidence_signal": "MedicineQuAD contains 17,592 open-ended QA pairs covering 1,466 medications, with six standardized patient-oriented questions and short and long expert reference answers.",
+      "watch_item": "Automated benchmark performance alone does not establish clinical safety or real-world patient benefit.",
       "hashtags": [
         "#ClinicalNLP",
-        "#MedicalQA",
+        "#MedicalAI",
         "#LLMEvaluation",
         "#MedicationSafety",
         "#MedicineQuAD"
@@ -211,7 +211,7 @@
       "paper_title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
       "paper_date": "2026-12-17",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-19T12:53:22",
+      "generated_at": "2026-12-20T12:59:08",
       "generator": "openai"
     }
   },
@@ -240,23 +240,23 @@
         "url": "https://arxiv.org/pdf/2612.27853v1"
       }
     ],
-    "score": 89,
+    "score": 84,
     "infographic": {
-      "key_insight": "SynerFuseCT combines transformer-based global context with CNN-derived local features to improve osteoporosis classification from HR-pQCT images.",
-      "clinical_relevance": "The approach could support automated assessment of bone microarchitecture in specialized HR-pQCT imaging, but clinical utility remains unestablished.",
+      "key_insight": "SynerFuseCT combines transformer-derived global context with CNN-derived local features to improve osteoporosis classification from HR-pQCT images.",
+      "clinical_relevance": "The approach may support automated assessment of bone microarchitecture, but its role in clinical decision-making remains to be established.",
       "method": [
         "Extract global context with pretrained DINOv2 and local features with ResNet-18.",
         "Fuse representations using bidirectional cross-attention.",
-        "Apply consensus-divergence consistency regularization to encourage agreement between branch predictions."
+        "Encourage agreement between branch predictions through consensus-divergence consistency regularization."
       ],
       "evidence_signal": "Across four sites, SynerFuseCT outperformed both standalone branches, achieving mean AUPRCs of 0.864 at the slice level and 0.879 at the patient level.",
-      "watch_item": "The abstract does not report cohort size or prospective validation, limiting assessment of reliability and clinical readiness.",
+      "watch_item": "The abstract does not report cohort size, uncertainty estimates, or prospective validation, limiting assessment of clinical generalizability.",
       "hashtags": [
-        "#MedicalAI",
+        "#MedicalImaging",
         "#Osteoporosis",
         "#HRpQCT",
         "#VisionFoundationModels",
-        "#MedicalImaging"
+        "#MultiscaleLearning"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -264,7 +264,7 @@
       "paper_title": "SynerFuseCT: Synergistic Fusion of Vision Foundation Model and CNN for Osteoporosis Classification in HR-pQCT",
       "paper_date": "2026-12-17",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-19T12:53:24",
+      "generated_at": "2026-12-20T12:59:10",
       "generator": "openai"
     }
   },
@@ -293,17 +293,17 @@
         "url": "https://arxiv.org/pdf/2612.29148v1"
       }
     ],
-    "score": 88,
+    "score": 83,
     "infographic": {
-      "key_insight": "Strong diagnostic accuracy can mask incomplete clinical reasoning: the leading model achieved 76.7% top-5 diagnostic accuracy but only 33.3% reasoning comprehensiveness.",
-      "clinical_relevance": "Evaluating how AI updates hypotheses and proposed actions as evidence accumulates may reveal gaps missed by final-diagnosis benchmarks.",
+      "key_insight": "Strong diagnostic accuracy did not imply comprehensive clinical reasoning: the leading model achieved 76.7% top-5 accuracy but only 33.3% reasoning comprehensiveness.",
+      "clinical_relevance": "Evaluating how AI updates hypotheses and proposed actions as evidence arrives may reveal gaps that final-diagnosis scores miss.",
       "method": [
-        "Converted live, multi-expert case discussions into time-aligned reasoning trajectories.",
-        "Used a physician co-designed taxonomy and audited extraction pipeline to link evidence, interpretations, hypothesis updates, and proposed actions.",
-        "Evaluated 11 LLMs across five longitudinal reasoning tasks and tested supervised fine-tuning."
+        "Converted live, multi-expert case discussions into time-aligned evidence and reasoning trajectories.",
+        "Used a physician co-designed taxonomy and audited extraction pipeline.",
+        "Tested five tasks spanning diagnosis, reasoning, planning, hypothesis tracking, and statement classification."
       ],
-      "evidence_signal": "ClinTRACE includes 1,464 public cases with 84,044 atomic reasoning steps and 184 non-public evaluation cases; fine-tuning improved selected capabilities and diagnostic performance on two external benchmarks.",
-      "watch_item": "Alignment with expert discussion traces does not establish clinical safety or improved patient outcomes.",
+      "evidence_signal": "ClinTRACE includes 1,464 public cases with 84,044 atomic reasoning steps and 184 non-public evaluation cases; the study evaluated 11 general-purpose and medical LLMs.",
+      "watch_item": "Agreement with expert discussion traces does not establish clinical safety or improved patient outcomes.",
       "hashtags": [
         "#ClinicalAI",
         "#ClinicalReasoning",
@@ -317,7 +317,7 @@
       "paper_title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
       "paper_date": "2026-12-17",
       "paper_category": "Diagnostics",
-      "generated_at": "2026-12-19T12:53:26",
+      "generated_at": "2026-12-20T12:59:12",
       "generator": "openai"
     }
   },
@@ -346,23 +346,23 @@
         "url": "https://arxiv.org/pdf/2612.28670v1"
       }
     ],
-    "score": 87,
+    "score": 82,
     "infographic": {
-      "key_insight": "M³-DETECT audits possible benchmark contamination in medical multimodal models using only generated responses, testing whether distinctive report content is tied to a specific image.",
-      "clinical_relevance": "More trustworthy benchmark audits can help distinguish genuine medical AI capability from apparent performance inflated by training-data reuse.",
+      "key_insight": "M³-DETECT audits possible benchmark contamination in medical multimodal models using generated responses, without access to model internals or training data.",
+      "clinical_relevance": "More reliable contamination audits could help evaluators distinguish genuine medical AI performance from apparent gains due to training-data reuse.",
       "method": [
-        "Measure recovery of distinctive content from a candidate report.",
+        "Measure recovery of distinctive content from candidate reports.",
         "Check persistence across prompts and clinical consistency using an external labeler.",
         "Test image–report attribution with matched-image, no-image, and clinical-decoy queries."
       ],
-      "evidence_signal": "Controlled experiments across models and datasets found repeatable attribution with preserved image–report pairings, suppression after shuffling, and no observed false positives on held-out controls using frozen thresholds.",
-      "watch_item": "Detectability varied with exposure strength and model configuration; no observed false positives does not establish a zero false-positive rate.",
+      "evidence_signal": "Controlled experiments across models and datasets found repeatable attribution signals for preserved image–report pairings, suppression after shuffling, and no observed false positives on held-out controls with frozen thresholds.",
+      "watch_item": "Detectability varied with exposure strength and model configuration; no observed false positives does not guarantee error-free auditing in new settings.",
       "hashtags": [
         "#MedicalAI",
         "#MultimodalAI",
         "#BenchmarkContamination",
-        "#AIAuditing",
-        "#MedicalImaging"
+        "#AIEvaluation",
+        "#RadiologyAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -370,7 +370,7 @@
       "paper_title": "$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models",
       "paper_date": "2026-12-17",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-19T12:53:27",
+      "generated_at": "2026-12-20T12:59:14",
       "generator": "openai"
     }
   },
@@ -400,23 +400,23 @@
         "url": "https://arxiv.org/pdf/2612.27408v1"
       }
     ],
-    "score": 85,
+    "score": 80,
     "infographic": {
-      "key_insight": "EviMem separates lessons learned from individual cases from memories qualified for reuse, requiring cross-patient empirical support before activation.",
-      "clinical_relevance": "This approach could help diagnostic AI reuse prior experience more selectively while keeping final diagnoses grounded in current-patient observations.",
+      "key_insight": "EviMem qualifies case-derived memories through cross-patient outcome comparisons before allowing diagnostic agents to reuse them.",
+      "clinical_relevance": "The framework aims to improve diagnostic agents without treating lessons from individual encounters as automatically reliable guidance for future patients.",
       "method": [
         "Reflect on completed diagnostic encounters to generate candidate memories.",
-        "Compare diagnostic outcomes with and without each memory across patient-disjoint eligible cases.",
-        "Activate sufficiently supported memories and apply them only to relevant future cases."
+        "Compare diagnostic outcomes with and without each candidate across patient-disjoint eligible cases.",
+        "Activate sufficiently supported memories; use applicable memories to guide inquiry while grounding diagnoses in current-patient observations."
       ],
       "evidence_signal": "On MedDialogRubrics, EviMem achieved 61.87% diagnostic accuracy, 5.80 percentage points above Raw Experience; a separate accumulation analysis showed accuracy rising from 52.3% with 250 source cases to 57.2% with 1,000.",
-      "watch_item": "Benchmark improvements do not establish real-world clinical safety or generalizability; prospective validation remains necessary.",
+      "watch_item": "The abstract reports benchmark results, not prospective clinical validation, so real-world safety and generalizability remain unestablished.",
       "hashtags": [
+        "#AIMedicine",
+        "#DiagnosticAgents",
+        "#EvidenceGovernedMemory",
         "#ClinicalAI",
-        "#DiagnosticAI",
-        "#AgentMemory",
-        "#EvidenceGovernedAI",
-        "#MedicalAIResearch"
+        "#LLMResearch"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -424,7 +424,7 @@
       "paper_title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
       "paper_date": "2026-12-16",
       "paper_category": "Diagnostics",
-      "generated_at": "2026-12-19T12:53:29",
+      "generated_at": "2026-12-20T12:59:16",
       "generator": "openai"
     }
   },
@@ -456,22 +456,22 @@
         "url": "https://arxiv.org/pdf/2612.24852v1"
       }
     ],
-    "score": 82,
+    "score": 77,
     "infographic": {
-      "key_insight": "A FIWARE-based Internet of Robotic Things platform showed promise for low-latency remote monitoring in virtual healthcare simulations.",
-      "clinical_relevance": "The platform could support continuous remote monitoring of people with neurodegenerative diseases, but clinical benefits remain unvalidated.",
+      "key_insight": "A FIWARE-based Internet of Robotic Things platform showed promise for low-latency remote patient monitoring in virtual simulations, with performance declining under extreme workloads.",
+      "clinical_relevance": "The platform could support continuous remote monitoring of people with neurodegenerative diseases, but clinical benefit has not yet been established.",
       "method": [
         "Integrates wearable sensors, telepresence robots, and gesture recognition.",
-        "Uses edge computing and event-driven communication for efficient data exchange.",
-        "Evaluates latency, data retrieval, and scalability in virtual healthcare scenarios."
+        "Uses edge computing and event-driven communication to support efficient, interoperable data exchange.",
+        "Evaluates latency, data retrieval efficiency, and scalability in simulated healthcare scenarios."
       ],
-      "evidence_signal": "Simulations indicated low latency and high reliability, with performance degradation under extreme workloads; the abstract reports no numerical results or patient-based evaluation.",
-      "watch_item": "Real-world usability, clinical impact, and scalability require validation; AI-driven predictive analytics are planned rather than evaluated.",
+      "evidence_signal": "Virtual simulations indicated low latency and high reliability, but the abstract provides no numerical results or patient-based validation.",
+      "watch_item": "Real-world scalability, privacy protections, and long-term clinical usability require validation before deployment.",
       "hashtags": [
         "#RemoteMonitoring",
-        "#InternetOfRoboticThings",
-        "#FIWARE",
         "#NeurodegenerativeDiseases",
+        "#FIWARE",
+        "#InternetOfRoboticThings",
         "#DigitalHealth"
       ],
       "model": "gpt-6.1-sol",
@@ -480,7 +480,7 @@
       "paper_title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
       "paper_date": "2026-12-15",
       "paper_category": "Health Systems",
-      "generated_at": "2026-12-19T12:53:31",
+      "generated_at": "2026-12-20T12:59:17",
       "generator": "openai"
     }
   },
@@ -509,22 +509,22 @@
         "url": "https://arxiv.org/pdf/2612.28936v1"
       }
     ],
-    "score": 80,
+    "score": 75,
     "infographic": {
       "key_insight": "Hierarchical Structural Uncertainty preserves distinct sources of uncertainty before they are collapsed into a single predictive summary.",
-      "clinical_relevance": "For biomedical prediction, distinguishing uncertainty sources and proximity to decision thresholds may help clarify when model-based decisions are stable.",
+      "clinical_relevance": "For biomedical prediction, distinguishing uncertainty sources and proximity to decision thresholds may clarify when model-based decisions are stable.",
       "method": [
         "Represent epistemic and aleatoric uncertainty hierarchically before marginalisation.",
-        "Use the Window of Possibilities to connect predictive uncertainty with threshold-based decision stability.",
-        "Apply a model-agnostic framework across statistical and machine-learning models."
+        "Apply the model-agnostic framework across statistical and machine-learning models.",
+        "Use the Window of Possibilities to assess threshold-based decision stability."
       ],
-      "evidence_signal": "The abstract reports theoretical properties, simulations, and biomedical applications, but provides no dataset sizes or quantitative performance results.",
-      "watch_item": "Threshold stability does not establish clinical correctness; calibration and validation in the intended setting remain important.",
+      "evidence_signal": "The abstract reports theoretical properties, simulations, and biomedical applications, but provides no dataset sizes or quantitative results.",
+      "watch_item": "Decision stability does not establish clinical correctness; clinical utility and uncertainty estimation require validation.",
       "hashtags": [
         "#MedicalAI",
         "#UncertaintyQuantification",
         "#PredictiveModeling",
-        "#DecisionStability",
+        "#DecisionSupport",
         "#BiomedicalResearch"
       ],
       "model": "gpt-6.1-sol",
@@ -533,7 +533,7 @@
       "paper_title": "Hierarchical Structural Uncertainty: A General Framework for Representing Uncertainty in Predictive Models",
       "paper_date": "2026-12-17",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-19T12:53:33",
+      "generated_at": "2026-12-20T12:59:19",
       "generator": "openai"
     }
   },
@@ -562,23 +562,23 @@
         "url": "https://arxiv.org/pdf/2612.23765v1"
       }
     ],
-    "score": 80,
+    "score": 75,
     "infographic": {
-      "key_insight": "RectalFM learned disease-focused MRI representations that outperformed comparator models across 13 rectal tumour-characterization tasks.",
-      "clinical_relevance": "The model showed potential to support staging and treatment-response assessment, with AI assistance increasing six radiologists’ mean pathological staging accuracy from 75.1% to 82.5%.",
+      "key_insight": "RectalFM learned from routine rectal MRI and reports to support multiple cancer-assessment tasks, outperforming comparison models across internal, external and prospective cohorts.",
+      "clinical_relevance": "AI assistance increased mean pathological staging accuracy among six radiologists from 75.1% to 82.5%, suggesting potential value for interpretation support.",
       "method": [
-        "Pretrained on 21,626 routine rectal MRI examinations and reports.",
-        "Combined multiple MRI sequences using hierarchical aggregation and multimodal supervision.",
+        "Pretrained a disease-focused vision–language model on 21,626 rectal MRI examinations and reports.",
+        "Combined MRI sequences using hierarchical aggregation and multimodal supervision.",
         "Used random sequence dropout to improve robustness to missing sequences."
       ],
-      "evidence_signal": "Evaluation in 1,646 patients across internal, six external and prospective cohorts yielded macro-averaged AUROCs of 0.775, 0.713 and 0.804, respectively, for tumour characterization.",
-      "watch_item": "Lower external-cohort performance highlights the need for local validation and workflow evaluation before clinical deployment.",
+      "evidence_signal": "Evaluation in 1,646 patients across internal, six external and prospective cohorts yielded macro-averaged AUROCs of 0.775, 0.713 and 0.804, respectively, across 13 tumour-characterization tasks.",
+      "watch_item": "Lower external-cohort performance highlights generalizability concerns; effects on patient outcomes and routine clinical workflows remain unestablished in the abstract.",
       "hashtags": [
         "#MedicalAI",
         "#RectalCancer",
         "#MRI",
         "#FoundationModels",
-        "#ClinicalValidation"
+        "#Radiology"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -586,7 +586,7 @@
       "paper_title": "A multi-sequence MRI foundation model for rectal cancer assessment",
       "paper_date": "2026-12-15",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-19T12:53:35",
+      "generated_at": "2026-12-20T12:59:20",
       "generator": "openai"
     }
   },
@@ -616,17 +616,17 @@
         "url": "https://arxiv.org/pdf/2612.28089v1"
       }
     ],
-    "score": 79,
+    "score": 74,
     "infographic": {
-      "key_insight": "Text-guided fusion of local CT patches and global slice features improved multi-label abnormality classification with limited patient-level labels.",
-      "clinical_relevance": "This approach could support label-efficient chest CT screening research, but clinical utility and deployment readiness remain unproven.",
+      "key_insight": "Combining medically guided local patch features with global CT features improved label-efficient abnormality classification over the evaluated MIL and vision-language adapter baselines.",
+      "clinical_relevance": "The approach could reduce annotation needs for chest CT screening research, but clinical utility and deployment readiness remain unproven.",
       "method": [
         "Uses frozen BiomedCLIP with fixed positive and negative medical concept prompts, without patient-specific reports.",
-        "Queries 14×14 spatial patch tokens per slice to capture localized findings.",
+        "Queries 14×14 spatial patch tokens per slice to capture local abnormality features.",
         "Fuses local concept features with global slice priors and zero-initialized visual residuals."
       ],
-      "evidence_signal": "Across 15 paired CT-RATE runs evaluating 1,304 patients and 18 abnormalities, the method led tested baselines with Macro-AUC 0.7206 ± 0.0088 using 48 labeled patients and 0.7381 ± 0.0097 using 120.",
-      "watch_item": "Few-shot results also relied on a 600-patient labeled validation fold, and held-out STOIC2021 findings were single-run estimates.",
+      "evidence_signal": "Across 15 paired CT-RATE runs evaluating 1,304 patients and 18 abnormalities, Macro-AUC reached 0.7206 ± 0.0088 with 48 labeled training patients and 0.7381 ± 0.0097 with 120; additional evaluations used COVID-CT and held-out STOIC2021.",
+      "watch_item": "Retrospective benchmark gains do not establish clinical effectiveness; STOIC2021 results were single-run, and threshold-dependent performance needs independent validation.",
       "hashtags": [
         "#MedicalAI",
         "#ChestCT",
@@ -640,7 +640,7 @@
       "paper_title": "Semantic-Guided Local-Global Multi-Instance Fusion for Label-Efficient 3D Chest CT Diagnosis",
       "paper_date": "2026-12-17",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-19T12:53:37",
+      "generated_at": "2026-12-20T12:59:22",
       "generator": "openai"
     }
   },
@@ -670,23 +670,23 @@
         "url": "https://arxiv.org/pdf/2612.27086v1"
       }
     ],
-    "score": 79,
+    "score": 74,
     "infographic": {
-      "key_insight": "BrainReader’s specialist tools and reading skills improved all five tested models’ first-reading accuracy by 21–26 points, whereas raw 3D access and Python alone generally did not.",
-      "clinical_relevance": "The benchmark evaluates AI on multi-disease, longitudinal brain MRI interpretation and written reports, but does not establish readiness for clinical use.",
+      "key_insight": "BrainReader’s specialized tools and reading workflows improved first-reading accuracy by 21–26 points across five frontier models, whereas raw 3D MRI access and Python alone generally did not.",
+      "clinical_relevance": "The benchmark tests AI on brain MRI interpretation across visits and written reporting, tasks closer to radiology workflows than isolated slice questions.",
       "method": [
-        "Combine routine scans, normal studies, and annotated disease cohorts from 18 datasets.",
+        "Combine routine scans, normal studies, and disease cohorts from 18 datasets.",
         "Compare the same models and patients using 2D slices, a base 3D coding agent, and BrainReader.",
         "Equip BrainReader with 18 specialist tools and 25 clinical reading skills."
       ],
       "evidence_signal": "Evaluation covered 10,262 single-step questions and 35 multi-visit complete readings; four of five models showed no significant first-reading gain with the base 3D agent.",
-      "watch_item": "Only 35 multi-visit complete readings were included, limiting conclusions about longitudinal performance across broader clinical populations.",
+      "watch_item": "Only 35 multi-visit complete readings were evaluated, limiting conclusions about broader clinical reliability and deployment readiness.",
       "hashtags": [
-        "#MedicalAI",
         "#BrainMRI",
+        "#MedicalAI",
         "#VisionLanguageModels",
         "#AgenticAI",
-        "#AIResearch"
+        "#RadiologyResearch"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -694,7 +694,7 @@
       "paper_title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
       "paper_date": "2026-12-16",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-19T12:53:38",
+      "generated_at": "2026-12-20T12:59:24",
       "generator": "openai"
     }
   },
@@ -725,17 +725,17 @@
         "url": "https://arxiv.org/pdf/2612.29308v1"
       }
     ],
-    "score": 78,
+    "score": 73,
     "infographic": {
-      "key_insight": "Teams combining classical machine learning with custom neural networks, without pretrained foundation models, achieved the highest average performance in predicting future cognitive impairment from sleep studies.",
-      "clinical_relevance": "Overnight polysomnography may contain signals of future cognitive impairment, but current performance does not establish reliable clinical screening.",
+      "key_insight": "Classical machine learning combined with custom neural networks outperformed other approaches for predicting future cognitive impairment from sleep studies.",
+      "clinical_relevance": "Sleep-study signals may contain markers of future cognitive impairment, but current performance does not establish reliable screening.",
       "method": [
-        "Compared 41 challenge submissions using code tracing assisted by large language models and manual verification.",
-        "Applied a 26-item rubric covering architecture, training, physiological inputs, annotations, and demographics.",
-        "Related modeling choices and 700 library calls to predictive performance."
+        "Compared 41 challenge submissions using identical data and evaluation.",
+        "Reviewed training and inference code with LLM assistance and manual verification.",
+        "Applied a 26-item modeling rubric and profiled 700 library calls."
       ],
-      "evidence_signal": "Evaluation used age-conditioned AUROC at a held-out institution to predict impairment 1–6 years after polysomnography; classical-plus-custom-neural approaches averaged 0.70 versus 0.61–0.65 for other architecture groups (FDR-adjusted q = 0.018).",
-      "watch_item": "All top submissions scored below 0.75 AC-AUROC, and associations between modeling choices and performance do not establish causation.",
+      "evidence_signal": "On held-out-institution evaluation predicting cognitive impairment 1–6 years after polysomnography, classical ML plus custom neural networks achieved mean age-conditioned AUROC of 0.70 versus 0.61–0.65 for other approaches (FDR-adjusted q = 0.018).",
+      "watch_item": "Even the best submissions scored below 0.75 age-conditioned AUROC; observed modeling associations do not establish causality or clinical readiness.",
       "hashtags": [
         "#AIMedicine",
         "#SleepResearch",
@@ -749,7 +749,7 @@
       "paper_title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
       "paper_date": "2026-12-17",
       "paper_category": "Medical Imaging",
-      "generated_at": "2026-12-19T12:53:40",
+      "generated_at": "2026-12-20T12:59:25",
       "generator": "openai"
     }
   },
@@ -778,22 +778,22 @@
         "url": "https://arxiv.org/pdf/2612.27847v1"
       }
     ],
-    "score": 78,
+    "score": 73,
     "infographic": {
-      "key_insight": "Steering LLMs using examples identified as difficult for each model improved task performance without updating model parameters.",
-      "clinical_relevance": "The approach may improve biomedical and clinical NLP performance, but the abstract does not establish clinical safety or patient benefit.",
+      "key_insight": "Selecting model-relative difficult examples helps DA-ITS steer LLMs more effectively without updating model parameters.",
+      "clinical_relevance": "The approach may improve biomedical and clinical NLP task performance, but the abstract does not establish benefits for patient care.",
       "method": [
-        "Estimate model-relative difficulty using in-context pointwise v-usable information (PVI).",
+        "Estimate example difficulty using in-context pointwise v-usable information (PVI).",
         "Construct steering vectors from selected subsets of difficult examples.",
         "Apply activation steering during inference without updating model parameters."
       ],
-      "evidence_signal": "Across seven general-domain, biomedical, and clinical tasks with 7B–70B-parameter LLMs, DA-ITS outperformed few-shot prompting and achieved higher average Macro-F1 than existing advanced steering approaches.",
-      "watch_item": "Clinical deployment would require validation on local data and workflows; task-level Macro-F1 gains alone do not establish safe use.",
+      "evidence_signal": "Across seven general-domain, biomedical, and clinical tasks and LLMs with 7B–70B parameters, DA-ITS outperformed few-shot prompting and achieved higher average Macro-F1 than advanced steering baselines.",
+      "watch_item": "Clinical deployment would require task-specific validation; the abstract does not report clinical safety or workflow outcomes.",
       "hashtags": [
         "#ClinicalNLP",
         "#BiomedicalAI",
-        "#LargeLanguageModels",
         "#ActivationSteering",
+        "#LargeLanguageModels",
         "#InferenceTimeSteering"
       ],
       "model": "gpt-6.1-sol",
@@ -802,7 +802,7 @@
       "paper_title": "Difficulty-Aware Inference-Time Steering for Large Language Models",
       "paper_date": "2026-12-17",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-19T12:53:42",
+      "generated_at": "2026-12-20T12:59:27",
       "generator": "openai"
     }
   },
@@ -832,22 +832,22 @@
         "url": "https://arxiv.org/pdf/2612.26808v1"
       }
     ],
-    "score": 77,
+    "score": 72,
     "infographic": {
-      "key_insight": "The paper proposes a medical world model that unifies clinical interactions, anatomy and physiology to simulate the consequences of care.",
-      "clinical_relevance": "If validated, this framework could support patient-specific forecasting, clinician training, AI-agent testing and healthcare planning.",
+      "key_insight": "The paper proposes a medical world model combining simulated interactions, anatomy and physiology to model the consequences of care.",
+      "clinical_relevance": "If validated, this framework could support patient-specific treatment forecasting, clinician training, AI-agent testing and care planning.",
       "method": [
         "Organize simulation into interactive, structural and dynamic layers.",
-        "Check each layer against its corresponding medical discipline.",
-        "Couple separate models decision by decision before developing a jointly learned model."
+        "Validate each layer against its corresponding medical discipline.",
+        "Couple separate models decision by decision, then integrate them into a jointly learned model."
       ],
-      "evidence_signal": "The abstract presents an architectural roadmap, not an empirical evaluation, and reports no datasets or quantitative performance results.",
+      "evidence_signal": "The abstract presents a conceptual architecture and roadmap, without reporting datasets, quantitative evaluations or clinical outcomes.",
       "watch_item": "Patient-specific forecasts would require rigorous validation before informing clinical decisions.",
       "hashtags": [
         "#MedicalAI",
         "#WorldModels",
         "#DigitalTwins",
-        "#ClinicalSimulation",
+        "#MedicalSimulation",
         "#HealthSystems"
       ],
       "model": "gpt-6.1-sol",
@@ -856,7 +856,7 @@
       "paper_title": "Towards a medical world model: architecture, roadmap and endgame",
       "paper_date": "2026-12-16",
       "paper_category": "Health Systems",
-      "generated_at": "2026-12-19T12:53:43",
+      "generated_at": "2026-12-20T12:59:28",
       "generator": "openai"
     }
   },
@@ -885,17 +885,17 @@
         "url": "https://arxiv.org/pdf/2612.26724v1"
       }
     ],
-    "score": 77,
+    "score": 72,
     "infographic": {
       "key_insight": "Hierarchical Cross-modal Distillation transfers pathology–genomics knowledge into a pathology-only model to improve cancer survival prediction without genomic inputs at inference.",
-      "clinical_relevance": "This approach could reduce dependence on costly genomic sequencing for prognostic modeling, but clinical utility remains unestablished.",
+      "clinical_relevance": "The approach could support prognostic research where genomic sequencing is unavailable or costly, but clinical utility remains unestablished.",
       "method": [
-        "Train a pathology-only student using a frozen teacher informed by paired pathology and genomics.",
-        "Align slide-level representations through Slide Prognostic Distillation.",
-        "Reconstruct masked, genomics-informed patch representations using visible tissue context."
+        "Train a pathology-only student using a frozen teacher informed by paired pathology and genomic data.",
+        "Align slide-level representations to transfer global prognostic information.",
+        "Reconstruct masked, genomics-informed patch representations from visible tissue context."
       ],
-      "evidence_signal": "Across five TCGA datasets, HCD achieved the highest reported overall C-index among evaluated WSI-only inference methods: 0.6781 versus 0.6573 for the undistilled TransMIL baseline.",
-      "watch_item": "The abstract does not report external or prospective validation, so generalizability beyond the evaluated TCGA datasets is uncertain.",
+      "evidence_signal": "Across five TCGA datasets, HCD reported an overall C-index of 0.6781 versus 0.6573 for the undistilled TransMIL baseline and outperformed either distillation component alone on every dataset.",
+      "watch_item": "The abstract does not report external or prospective validation, leaving generalizability to routine clinical settings uncertain.",
       "hashtags": [
         "#BiomedicalAI",
         "#ComputationalPathology",
@@ -909,7 +909,7 @@
       "paper_title": "Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images",
       "paper_date": "2026-12-16",
       "paper_category": "Biomedical AI",
-      "generated_at": "2026-12-19T12:53:45",
+      "generated_at": "2026-12-20T12:59:30",
       "generator": "openai"
     }
   },
@@ -938,22 +938,22 @@
         "url": "https://arxiv.org/pdf/2612.25603v2"
       }
     ],
-    "score": 76,
+    "score": 71,
     "infographic": {
-      "key_insight": "Model Specializer lets domain experts adapt LLMs through natural language, with verification steps designed to keep training and evaluation methodologically sound.",
-      "clinical_relevance": "The system could make clinical NLP model development more accessible, but the reported results do not establish clinical safety or patient benefit.",
+      "key_insight": "Model Specializer uses verification-guided AI agents to help domain experts adapt LLMs through natural language, improving held-out performance in 76% of evaluated runs.",
+      "clinical_relevance": "The system could make clinical NLP model adaptation more accessible to medical domain experts, but the study does not establish clinical safety or patient benefit.",
       "method": [
         "Automates data analysis, partitioning, metric selection, and baseline evaluation.",
         "Routes tasks to supervised fine-tuning or automated prompt optimization.",
-        "Uses state-gated checks and response auditing to flag unsound requests."
+        "Uses state-gated checks and response auditing to reduce methodological failures."
       ],
-      "evidence_signal": "Evaluated across 14 datasets, the system improved held-out performance in 76% of 50 runs on five primary tasks; auditing reduced failures from 15% to 5% in 150 adversarial simulated-user runs.",
-      "watch_item": "Findings come from a simplified simulated environment; real-world clinical workflows require further validation.",
+      "evidence_signal": "Evaluation covered 14 datasets; across 50 runs on 5 primary tasks, average gains were 11.7 percentage points for open models and 7.5 for API-based models, while auditing reduced failures from 15% to 5% in 150 adversarial simulated-user runs.",
+      "watch_item": "Results come from a simplified simulated environment; real-world clinical workflows require further validation.",
       "hashtags": [
         "#ClinicalNLP",
-        "#MedicalAI",
         "#LLMFineTuning",
         "#AgenticAI",
+        "#MedicalAIResearch",
         "#ModelEvaluation"
       ],
       "model": "gpt-6.1-sol",
@@ -962,7 +962,7 @@
       "paper_title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
       "paper_date": "2026-12-15",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-19T12:53:46",
+      "generated_at": "2026-12-20T12:59:31",
       "generator": "openai"
     }
   },
@@ -991,17 +991,17 @@
         "url": "https://www.medrxiv.org/content/10.64898/2026.03.26.26348580v2.full.pdf"
       }
     ],
-    "score": 76,
+    "score": 71,
     "infographic": {
-      "key_insight": "Adding the first 90 days of neonatal records improved prediction of later morbidity, but a transformer did not outperform regularized logistic regression.",
-      "clinical_relevance": "Early neonatal records may support future risk stratification for neurodevelopmental and sensory morbidity by age seven, but these findings do not establish clinical readiness.",
+      "key_insight": "Adding the first 90 days of neonatal records improved prediction of adverse outcomes by age seven, but a transformer did not outperform regularized logistic regression.",
+      "clinical_relevance": "Early neonatal records may support future risk assessment, but these findings do not establish readiness for clinical decision-making.",
       "method": [
-        "Retrospective cohort of 17,970 at-risk children from one academic medical center.",
-        "Compared STraTS, logistic regression, Random Forest and XGBoost using birth characteristics and early EHR data.",
+        "Retrospective cohort using birth characteristics and longitudinal neonatal electronic health records.",
+        "Compared the STraTS transformer with regularized logistic regression, Random Forest and XGBoost.",
         "Examined predictors using perturbation importance, value-dependent effects and leave-one-out attribution."
       ],
-      "evidence_signal": "With 1,022 outcome cases (5.7%), adding neonatal records raised logistic regression AUPRC from 0.097 to 0.191 (95% CI 0.172–0.219); STraTS achieved 0.183 (0.164–0.210), without a statistically significant difference.",
-      "watch_item": "The single-center, retrospective at-risk cohort limits generalizability; external validation and clinical utility assessment are needed before implementation.",
+      "evidence_signal": "Among 17,970 at-risk children, 1,022 (5.7%) had major neurodevelopmental or sensory morbidity; logistic regression AUPRC rose from 0.097 to 0.191 with neonatal records, versus 0.183 for STraTS (adjusted p = 0.34).",
+      "watch_item": "This single-center retrospective study needs external validation before clinical implementation, and predictor rankings varied across interpretation methods.",
       "hashtags": [
         "#NeonatalHealth",
         "#Neurodevelopment",
@@ -1015,7 +1015,7 @@
       "paper_title": "Predicting long-term adverse outcomes in neonates at risk",
       "paper_date": "2026-12-14",
       "paper_category": "Health Systems",
-      "generated_at": "2026-12-19T12:53:48",
+      "generated_at": "2026-12-20T12:59:33",
       "generator": "openai"
     }
   },
@@ -1045,23 +1045,23 @@
         "url": "https://arxiv.org/pdf/2612.28510v1"
       }
     ],
-    "score": 75,
+    "score": 70,
     "infographic": {
-      "key_insight": "Redundancy-aware reranking reduced repeated content in retrieval-augmented summaries, with modest losses in BERTScore and no consistently superior quantum approach.",
-      "clinical_relevance": "The approach could help biomedical RAG systems use limited context more efficiently, but clinical accuracy and patient benefit were not evaluated.",
+      "key_insight": "Redundancy-aware reranking reduced repetition in retrieval-augmented summaries, with some loss in BERTScore and no single method best across settings.",
+      "clinical_relevance": "For biomedical summarization, reducing duplicate retrieved content may help use limited context windows more efficiently, but clinical accuracy and patient benefit were not established.",
       "method": [
-        "Retrieve candidate passages, then compare a BGE relevance-only baseline with Classical MMR and two quantum-based alternatives.",
-        "QMMR-pure estimates similarities using a SWAP test; QMMR-inspired represents selected passages as a density matrix.",
-        "Evaluate selected passages as extractive summaries or as context for LLM-generated abstractive summaries."
+        "Retrieve candidate passages, then compare a BGE baseline, Classical MMR, SWAP-test QMMR-pure, and density-matrix QMMR-inspired.",
+        "Balance query relevance against redundancy when selecting passages.",
+        "Evaluate selected passages as extractive summaries or context for LLM-generated abstractive summaries."
       ],
-      "evidence_signal": "Across six biomedical, news, scientific, and opinion summarisation datasets, redundancy fell by up to 35.9% for extractive summaries and 46.5% for abstractive summaries versus the relevance-only baseline.",
-      "watch_item": "Lower redundancy does not establish clinical usefulness; quality trade-offs and computational costs require assessment before biomedical deployment.",
+      "evidence_signal": "Across six biomedical, news, scientific, and opinion summarization datasets, redundancy-aware methods reduced semantic redundancy by up to 35.9% in extractive and 46.5% in abstractive summaries versus the relevance-only baseline.",
+      "watch_item": "Lower redundancy came with a moderate BERTScore decline; the abstract does not establish clinical safety or quantify computational overhead.",
       "hashtags": [
         "#RetrievalAugmentedGeneration",
         "#BiomedicalNLP",
-        "#QuantumInspiredAI",
         "#TextSummarization",
-        "#ResponsibleAI"
+        "#QuantumInspiredAI",
+        "#RedundancyControl"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -1069,7 +1069,7 @@
       "paper_title": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
       "paper_date": "2026-12-17",
       "paper_category": "Clinical NLP",
-      "generated_at": "2026-12-19T12:53:50",
+      "generated_at": "2026-12-20T12:59:35",
       "generator": "openai"
     }
   }
