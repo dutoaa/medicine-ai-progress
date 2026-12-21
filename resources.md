@@ -1,164 +1,164 @@
 # AI Medicine Progress Public Resources
 
-Generated: 2026-12-20
+Generated: 2026-12-21
 Public site: https://dutoaa.github.io/medicine-ai-progress/
 
-## 1. Juno: a Volumetric Foundation Model for Breast MRI
-
-- Date: 2026-12-17
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.29117v1
-- PDF: https://arxiv.org/pdf/2612.29117v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-juno_a_volumetric_foundation_model_for_breast_mri_infographic.json
-
-## 2. Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning
-
-- Date: 2026-12-17
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.28370v1
-- PDF: https://arxiv.org/pdf/2612.28370v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-enhancing_3d_medical_mllm_via_reverse_chain_of_thought_reasoning_infographic.json
-
-## 3. Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction
-
-- Date: 2026-12-16
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.27409v1
-- PDF: https://arxiv.org/pdf/2612.27409v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-arxiv-leveraging_similar_patient_context_from_longitudinal_ehrs_to_enhance_llm_clinical_predicti_infographic.json
-
-## 4. A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering
-
-- Date: 2026-12-17
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.28533v1
-- PDF: https://arxiv.org/pdf/2612.28533v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-a_benchmarking_and_evaluation_framework_for_measuring_the_performance_of_large_language_mo_infographic.json
-
-## 5. SynerFuseCT: Synergistic Fusion of Vision Foundation Model and CNN for Osteoporosis Classification in HR-pQCT
-
-- Date: 2026-12-17
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.27853v1
-- PDF: https://arxiv.org/pdf/2612.27853v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-synerfusect_synergistic_fusion_of_vision_foundation_model_and_cnn_for_osteoporosis_classif_infographic.json
-
-## 6. ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates
-
-- Date: 2026-12-17
-- Category: Diagnostics
-- Source: arXiv - https://arxiv.org/abs/2612.29148v1
-- PDF: https://arxiv.org/pdf/2612.29148v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-clintrace_benchmarking_clinical_reasoning_as_evidence_accumulates_infographic.json
-
-## 7. $M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models
-
-- Date: 2026-12-17
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.28670v1
-- PDF: https://arxiv.org/pdf/2612.28670v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-m_3_detect_black_box_auditing_of_benchmark_contamination_in_medical_multimodal_large_langu_infographic.json
-
-## 8. Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents
-
-- Date: 2026-12-16
-- Category: Diagnostics
-- Source: arXiv - https://arxiv.org/abs/2612.27408v1
-- PDF: https://arxiv.org/pdf/2612.27408v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-arxiv-experience_is_not_evidence_toward_evidence_governed_memory_for_clinical_diagnostic_agents_infographic.json
-
-## 9. FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients
-
-- Date: 2026-12-15
-- Category: Health Systems
-- Source: arXiv - https://arxiv.org/abs/2612.24852v1
-- PDF: https://arxiv.org/pdf/2612.24852v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-arxiv-fiware_based_internet_of_robotic_things_iort_platform_for_secure_scalable_and_remote_clini_infographic.json
-
-## 10. Hierarchical Structural Uncertainty: A General Framework for Representing Uncertainty in Predictive Models
-
-- Date: 2026-12-17
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.28936v1
-- PDF: https://arxiv.org/pdf/2612.28936v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-hierarchical_structural_uncertainty_a_general_framework_for_representing_uncertainty_in_pr_infographic.json
-
-## 11. A multi-sequence MRI foundation model for rectal cancer assessment
-
-- Date: 2026-12-15
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.23765v1
-- PDF: https://arxiv.org/pdf/2612.23765v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-arxiv-a_multi_sequence_mri_foundation_model_for_rectal_cancer_assessment_infographic.json
-
-## 12. Semantic-Guided Local-Global Multi-Instance Fusion for Label-Efficient 3D Chest CT Diagnosis
-
-- Date: 2026-12-17
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.28089v1
-- PDF: https://arxiv.org/pdf/2612.28089v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-semantic_guided_local_global_multi_instance_fusion_for_label_efficient_3d_chest_ct_diagnos_infographic.json
-
-## 13. BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI
-
-- Date: 2026-12-16
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.27086v1
-- PDF: https://arxiv.org/pdf/2612.27086v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-arxiv-braintrace_v2_benchmarking_vision_language_models_and_tool_using_agents_on_multi_disease_l_infographic.json
-
-## 14. Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026
-
-- Date: 2026-12-17
-- Category: Medical Imaging
-- Source: arXiv - https://arxiv.org/abs/2612.29308v1
-- PDF: https://arxiv.org/pdf/2612.29308v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-comparing_approaches_to_screening_for_cognitive_impairment_during_sleep_studies_in_the_geo_infographic.json
-
-## 15. Difficulty-Aware Inference-Time Steering for Large Language Models
-
-- Date: 2026-12-17
-- Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.27847v1
-- PDF: https://arxiv.org/pdf/2612.27847v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-difficulty_aware_inference_time_steering_for_large_language_models_infographic.json
-
-## 16. Towards a medical world model: architecture, roadmap and endgame
+## 1. Integrating Multi-Modal Data with Large Language Model (LLM) and Retrieval-Augmented Generation (RAG) for Clinical Decision Support
 
 - Date: 2026-12-16
 - Category: Health Systems
-- Source: arXiv - https://arxiv.org/abs/2612.26808v1
-- PDF: https://arxiv.org/pdf/2612.26808v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-arxiv-towards_a_medical_world_model_architecture_roadmap_and_endgame_infographic.json
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.15.26370449v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.15.26370449v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-medrxiv-integrating_multi_modal_data_with_large_language_model_llm_and_retrieval_augmented_generat_infographic.json
 
-## 17. Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images
+## 2. Defining data-driven synovial pathotypes in psoriatic arthritis through multi-modal histology and machine learning (The PSYNOVIUM Study)
 
 - Date: 2026-12-16
 - Category: Biomedical AI
-- Source: arXiv - https://arxiv.org/abs/2612.26724v1
-- PDF: https://arxiv.org/pdf/2612.26724v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-arxiv-hierarchical_cross_modal_distillation_for_cancer_survival_prediction_from_whole_slide_imag_infographic.json
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.06.26367442v2
+- PDF: https://www.medrxiv.org/content/10.64898/2026.11.06.26367442v2.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-medrxiv-defining_data_driven_synovial_pathotypes_in_psoriatic_arthritis_through_multi_modal_histol_infographic.json
 
-## 18. Model Specializer: An Agentic System to Democratize LLM Fine-Tuning
+## 3. Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR
+
+- Date: 2026-12-16
+- Category: Health Systems
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-medrxiv-who_actually_has_cancer_a_machine_learning_phenotype_for_accurate_identification_of_cancer_infographic.json
+
+## 4. Deep Learning of SEEG High-Frequency Oscillations Predicts Postsurgical Seizure Outcomes Best in Lesional Epilepsy
+
+- Date: 2026-12-16
+- Category: Medical Imaging
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.16.26370483v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.16.26370483v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-medrxiv-deep_learning_of_seeg_high_frequency_oscillations_predicts_postsurgical_seizure_outcomes_b_infographic.json
+
+## 5. A foundation model for generalizable hematologic embeddings of the complete blood count
+
+- Date: 2026-12-15
+- Category: Health Systems
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.13.26370345v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.13.26370345v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-a_foundation_model_for_generalizable_hematologic_embeddings_of_the_complete_blood_count_infographic.json
+
+## 6. Individualised brain signatures in a FTLD clinical cohort: cognitive relevance and disease progression
+
+- Date: 2026-12-15
+- Category: Medical Imaging
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.14.26368977v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.14.26368977v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-individualised_brain_signatures_in_a_ftld_clinical_cohort_cognitive_relevance_and_disease_infographic.json
+
+## 7. Effects of claim-level verification on error detection in medical responses generated by large language models
 
 - Date: 2026-12-15
 - Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.25603v2
-- PDF: https://arxiv.org/pdf/2612.25603v2
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-arxiv-model_specializer_an_agentic_system_to_democratize_llm_fine_tuning_infographic.json
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.13.26370308v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.13.26370308v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-effects_of_claim_level_verification_on_error_detection_in_medical_responses_generated_by_l_infographic.json
 
-## 19. Predicting long-term adverse outcomes in neonates at risk
+## 8. Large Language Models for Statistical Analysis in Electronic Health Record-Based Real-World Evidence Generation
 
-- Date: 2026-12-14
-- Category: Health Systems
-- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.03.26.26348580v2
-- PDF: https://www.medrxiv.org/content/10.64898/2026.03.26.26348580v2.full.pdf
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-14-medrxiv-predicting_long_term_adverse_outcomes_in_neonates_at_risk_infographic.json
-
-## 20. QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation
-
-- Date: 2026-12-17
+- Date: 2026-12-15
 - Category: Clinical NLP
-- Source: arXiv - https://arxiv.org/abs/2612.28510v1
-- PDF: https://arxiv.org/pdf/2612.28510v1
-- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-17-arxiv-qmmr_quantum_inspired_redundancy_control_for_retrieval_augmented_generation_infographic.json
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.11.26370269v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.11.26370269v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-large_language_models_for_statistical_analysis_in_electronic_health_record_based_real_worl_infographic.json
+
+## 9. Cohort profile: the Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD), a self-sustained research cohort in memory care, southern Brazil
+
+- Date: 2026-12-15
+- Category: Medical Imaging
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.13.26370352v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.13.26370352v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-cohort_profile_the_porto_alegre_longitudinal_study_of_aging_and_neurodegenerative_diseases_infographic.json
+
+## 10. Manual, Computer-Assisted, and Fully Automated Measurement of Lumbar Intervertebral Motion: Repeatability and Agreement
+
+- Date: 2026-12-15
+- Category: Medical Imaging
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.11.26370250v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.11.26370250v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-manual_computer_assisted_and_fully_automated_measurement_of_lumbar_intervertebral_motion_r_infographic.json
+
+## 11. OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer
+
+- Date: 2026-12-15
+- Category: Biomedical AI
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-oncoite_machine_learning_to_predict_personalized_treatment_outcomes_in_advanced_non_small_infographic.json
+
+## 12. Common Gaps in Large Language Model Responses to Simulated Japanese Medical Queries: Physician Evaluation and Automated Scoring
+
+- Date: 2026-12-15
+- Category: Clinical NLP
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.13.26370278v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.13.26370278v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-common_gaps_in_large_language_model_responses_to_simulated_japanese_medical_queries_physic_infographic.json
+
+## 13. Sycophancy and Social Role Framing in Large Language Models: A Pilot Evaluation Using Guideline-Contradicting Clinical Vignettes
+
+- Date: 2026-12-15
+- Category: Clinical NLP
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.12.26370294v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.12.26370294v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-sycophancy_and_social_role_framing_in_large_language_models_a_pilot_evaluation_using_guide_infographic.json
+
+## 14. ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes
+
+- Date: 2026-12-16
+- Category: Medical Imaging
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.11.16.26368224v2
+- PDF: https://www.medrxiv.org/content/10.64898/2026.11.16.26368224v2.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-medrxiv-adsmoe_a_mixture_of_experts_based_transformer_autoencoder_for_discovering_multimodal_alzhe_infographic.json
+
+## 15. Frozen brain foundation model representations versus quantitative electroencephalography for predicting neurological outcome after cardiac arrest
+
+- Date: 2026-12-15
+- Category: Health Systems
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.11.26370282v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.11.26370282v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-frozen_brain_foundation_model_representations_versus_quantitative_electroencephalography_f_infographic.json
+
+## 16. AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study
+
+- Date: 2026-12-15
+- Category: Diagnostics
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-ai_based_analysis_of_perioperative_voice_changes_and_detection_of_postoperative_vocal_fold_infographic.json
+
+## 17. Clinical Genetic Testing in Parkinson's Disease: Update from 34,575 PD GENEration Participants
+
+- Date: 2026-12-15
+- Category: Clinical NLP
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.14.26370271v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.14.26370271v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-clinical_genetic_testing_in_parkinson_s_disease_update_from_34_575_pd_generation_participa_infographic.json
+
+## 18. AI chatbots and contraceptive counseling: I can help you decide
+
+- Date: 2026-12-15
+- Category: Clinical NLP
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.11.26370251v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.11.26370251v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-ai_chatbots_and_contraceptive_counseling_i_can_help_you_decide_infographic.json
+
+## 19. PATCH: Patient-specific Archetypal Treatment-effect Contextualization of Heterogeneity in Tuberculosis
+
+- Date: 2026-12-15
+- Category: Medical Imaging
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.12.26370321v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.12.26370321v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-15-medrxiv-patch_patient_specific_archetypal_treatment_effect_contextualization_of_heterogeneity_in_t_infographic.json
+
+## 20. Distinct profiles of ghrelin dysregulation in a cross-sectional study of Parkinson's disease, Lewy body dementias, and Alzheimer's disease
+
+- Date: 2026-12-16
+- Category: Medical Imaging
+- Source: medRxiv - https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1
+- PDF: https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1.full.pdf
+- Infographic JSON: https://dutoaa.github.io/medicine-ai-progress/infographics/2026-12-16-medrxiv-distinct_profiles_of_ghrelin_dysregulation_in_a_cross_sectional_study_of_parkinson_s_disea_infographic.json
