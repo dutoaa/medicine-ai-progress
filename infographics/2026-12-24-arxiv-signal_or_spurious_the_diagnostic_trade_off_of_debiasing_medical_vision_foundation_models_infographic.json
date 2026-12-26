@@ -1,19 +1,19 @@
 {
-  "key_insight": "Accuracy lost after removing age and sex information may reflect demographic shortcuts rather than disease biology.",
-  "clinical_relevance": "Evaluating demographic shortcuts can help distinguish apparent fairness–accuracy trade-offs from loss of diagnostically relevant image features.",
+  "key_insight": "Removing age and sex information reduced diagnostic AUC, but the proposed test found no residual cost above its 0.005-AUC resolution after demographic matching.",
+  "clinical_relevance": "Demographic debiasing may remove shortcuts rather than disease biology, so accuracy losses alone should not be interpreted as evidence of clinically necessary demographic information.",
   "method": [
-    "Match diseased and healthy patients on both age and sex.",
-    "Repeat demographic feature erasure in the matched groups.",
+    "Pair diseased and healthy patients matched on both age and sex.",
+    "Repeat demographic erasure in the matched sample.",
     "Subtract the erasure cost observed with randomly reassigned demographics."
   ],
-  "evidence_signal": "Across six foundation models evaluated on retinal photographs and chest radiographs, erasure reduced AUC by up to 0.09 before matching, but no post-matching cost exceeded the test’s 0.005-AUC resolution.",
-  "watch_item": "Costs below the test’s resolution remain uncertain, and matching on age alone misclassified four sex shortcuts as biological signal.",
+  "evidence_signal": "Known-answer experiments supported the test’s discrimination, while evaluation of six foundation models on retinal photographs and chest radiographs found erasure costs up to 0.09 AUC before matching but none above 0.005 AUC afterward.",
+  "watch_item": "Effects below the test’s resolution remain possible, and matching on age alone misclassified four sex shortcuts as biological signal.",
   "hashtags": [
     "#MedicalAI",
     "#MedicalImaging",
     "#AIFairness",
     "#FoundationModels",
-    "#ShortcutLearning"
+    "#DiagnosticEvaluation"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
   "paper_date": "2026-12-24",
   "paper_category": "Medical Imaging",
-  "generated_at": "2026-12-25T14:25:11",
+  "generated_at": "2026-12-26T13:54:08",
   "generator": "openai"
 }
